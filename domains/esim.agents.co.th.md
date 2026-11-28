@@ -442,6 +442,26 @@ The operator should reconcile its advertised use cases with its contractual elig
 
 The available evidence does not establish that AGENTS has rejected or suspended customers for engaging in these advertised activities.
 
+## Incomplete API Credential Access and Security Documentation
+
+As examined on November 28, 2026, AGENTS' wholesale API documentation describes order-reading permissions that provide access to both commercial transaction records and eSIM activation credentials.[^5]
+
+### Insufficiently Granular Documented Permissions
+
+The documented order-history responses include telecommunications identifiers, telephone numbers and activation credentials.
+
+The published documentation does not identify separate permissions for retrieving activation credentials independently of ordinary transaction records.
+
+This distinction is relevant to commercial partners that require transaction information for accounting, reconciliation or customer support without necessarily requiring access to activation credentials.
+
+### Commercial Security Responsibilities
+
+Although the Privacy Policy describes secure credential storage and access controls, the public integration documentation does not explain credential masking, restricted retrieval or activation credential replacement procedures.[^4][^5]
+
+AGENTS should clarify these safeguards and document how commercial partners can restrict access according to operational requirements.
+
+The available evidence does not establish unauthorized access, credential theft or an exploitable vulnerability in the platform.
+
 ## References
 
 [^1]: `https://esim.agents.co.th/` — Wholesale platform, commercial services, verification claims, and corporate disclosures.
