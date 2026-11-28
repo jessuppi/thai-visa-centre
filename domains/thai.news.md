@@ -70,6 +70,23 @@ Nevertheless, the recurring promotional coverage and direct links to affiliated 
 
 The documented publishing pattern establishes a basis for examining editorial independence without requiring an unverified conclusion about the publisher's legal ownership.
 
+### Ownership and Funding Disclosure Without Identified Ownership
+
+As examined on November 28, 2026, THAI.NEWS publishes a dedicated Ownership and Funding statement asserting editorial independence and denying undisclosed paid placements and external commercial approval of its reporting.[^24]
+
+However, the statement does not identify:
+
+- The publication's legal owner or operating company.
+- Its beneficial ownership.
+- Its current sources of funding.
+- Any financial or organizational relationships with Thai Visa Centre or AGENTS CO., LTD.
+
+These omissions remain significant given the publication's historical promotion of businesses within the same commercial immigration network.
+
+The publication's stated editorial safeguards should be distinguished from independently verified ownership and financial transparency.
+
+The available evidence does not establish that its independence assurances are false or that its historical promotional coverage involved undisclosed payments.
+
 ## Corporate Press-Release Material Presented as Editorial Coverage
 
 A comparison of THAI.NEWS's May 9, 2025 article and The Thaiger's June 13, 2025 press release concerning AGENTS CO., LTD. reveals substantially overlapping commercial messaging.[^3][^7]
@@ -283,3 +300,5 @@ The available evidence does not establish that the article's unidentified source
 [^22]: https://www.thailand.go.th/public/useful-information-detail/travelers-from-33-countries-and-territories-eligible-to-use-thailands-automated-passport-control — November 10, 2026.
 
 [^23]: https://ltr.boi.go.th/page/visa-issuance-info.html — Official BOI visa issuance requirements.
+
+[^24]: https://thai.news/ownership — Ownership and Funding statement, examined November 28, 2026.
