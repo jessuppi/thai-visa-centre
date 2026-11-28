@@ -426,6 +426,32 @@ StampStay should update its embassy recommendations, distinguish historical appl
 
 The available evidence does not establish that particular customers have incurred financial losses as a result.
 
+## Misleading Border-Run Restrictions and Omitted Government Enforcement Measures
+
+StampStay's March 8, 2026 article concerning Thailand's border-run limits repeatedly denies the existence of publicly announced numerical restrictions.[^31]
+
+### November 2025 Immigration Measures
+
+Thailand's Government Public Relations Department published an announcement on November 18, 2025, identifying a two-visa-run threshold applicable at international airports and land border checkpoints.[^32]
+
+The Royal Thai Embassy in The Hague separately confirmed that immigration authorities would consider refusing admission to individuals exceeding two visa runs without a justifiable reason.[^33]
+
+These announcements predate StampStay's publication by several months.
+
+### Misleading Distinction Between Legislation and Enforcement
+
+Although the announced threshold does not constitute an unconditional statutory prohibition on subsequent entries, it represents an expressly documented numerical enforcement measure.
+
+StampStay instead presents three land border runs within six months as a practical threshold derived from community observations.
+
+The publication does not adequately reconcile this recommendation with the government's previously announced enforcement measures.
+
+### Commercial Significance
+
+StampStay promotes its proprietary immigration risk-assessment services alongside this guidance.
+
+The operator should distinguish statutory provisions, published administrative enforcement measures and independently unverified community observations when advising prospective travelers.
+
 ## References
 
 [^1]: `https://www.stampstay.com/`
@@ -479,3 +505,9 @@ The available evidence does not establish that particular customers have incurre
 [^29]: https://consular.mfa.go.th/th/content/28-8-69-00 — Department of Consular Affairs announcement, August 28, 2026.
 
 [^30]: https://thaievisa.go.th/ — Official electronic visa application platform.
+
+[^31]: https://www.stampstay.com/blog/thailand/border-runs/border-run-limit — Published March 8, 2026.
+
+[^32]: https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/444048 — Government Public Relations Department, November 18, 2025.
+
+[^33]: https://hague.thaiembassy.org/th/content/the-new-measures-of-the-immigration-bureau-on-tour — Official embassy announcement concerning revised immigration enforcement measures.
