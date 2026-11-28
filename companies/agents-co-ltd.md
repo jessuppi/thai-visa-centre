@@ -496,6 +496,35 @@ AGENTS should clarify how these commitments are implemented across its different
 
 The available evidence does not establish the original authorship of the shared wording, unauthorized copying, a corporate relationship with Nippon Express or the absence of effective internal safeguards.
 
+## October 2026 Coordinated Reputation Defense Across Commercial Platforms
+
+Multiple commercial websites associated with Thai Visa Centre published identical responses to negative Trustpilot reviews during October 2026.
+
+| Platform | Documented response dates |
+| --- | --- |
+| tdac.in.th | October 17 and 30, 2026 |
+| dtv.in.th | October 17–18, 2026 |
+| 90day.in.th | October 20, 2026 |
+| weed.th | October 17, 2026 |
+
+The responses invoked criminal-case reference BKK-443/2567, alleged the existence of an arrest warrant, attributed criticism to thousands of fraudulent accounts and requested that Trustpilot investigate the reviews as coordinated abuse.[^49][^50][^51][^52]
+
+### Medical Service Complaints Met With Immigration-Related Criminal Allegations
+
+On June 4, 2026, a WEED.TH reviewer alleged that the business failed to deliver both a medical cannabis card and an original prescription, while its automated customer-support system failed to resolve the complaint.
+
+On October 17, WEED.TH responded using the same criminal allegations published by the immigration-related platforms, without individually addressing the alleged failure to deliver medical documentation.[^52]
+
+### Evidence of Shared Reputation Management
+
+The identical wording, concentrated publication dates and common criminal-case reference provide evidence of a shared reputation-defense strategy extending across immigration and medicinal cannabis businesses.
+
+**Businesses presented as separate commercial operations used the same criminal allegations to dismiss materially different complaints.**
+
+The responses do not establish that individual reviewers participated in coordinated abuse, nor do they identify who prepared or distributed the common response.
+
+The documented similarities warrant examination of the businesses' shared management arrangements and responsibility for handling consumer complaints.
+
 ## References
 
 [^1]: https://www.dataforthai.com/company/0115562031107/
@@ -575,3 +604,11 @@ The available evidence does not establish the original authorship of the shared 
 [^47]: https://90day.in.th/policy/data-protection
 
 [^48]: https://card.weed.th/policy/data-protection
+
+[^49]: https://www.trustpilot.com/review/tdac.in.th
+
+[^50]: https://www.trustpilot.com/review/dtv.in.th
+
+[^51]: https://www.trustpilot.com/review/90day.in.th
+
+[^52]: https://www.trustpilot.com/review/weed.th
