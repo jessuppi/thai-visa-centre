@@ -34,6 +34,18 @@ Nevertheless, their presence demonstrates how historical immigration discussions
 
 The original advertisement establishes an advertising relationship with ThaiVisa in September 2020, but does not establish its financial terms or whether the publisher independently investigated the agency's legal status.
 
+## April 2021 Restrictions on Residence Certificate Assistance
+
+On April 22, 2021, a prospective customer reported that Thai Visa Centre refused to assist him because his original visa extension had been obtained elsewhere.
+
+Thai Visa Centre's official forum account confirmed that it restricted residence certificate assistance to individuals processing their visas through the agency.[^2]
+
+This restriction predates the agency's equivalent public statements in April 2022 and provides further historical evidence of a commercial model linking supplementary immigration services to its own visa-processing arrangements.
+
+The restriction is particularly relevant to subsequent reports of customers experiencing difficulties obtaining immigration services independently after extensions were processed outside their province of residence.
+
+The available evidence does not establish that the agency deliberately created those difficulties or prevented customers from obtaining residence certificates independently.
+
 ## References
 
 - `https://thaivisacentre.com/`
@@ -44,3 +56,5 @@ The original advertisement establishes an advertising relationship with ThaiVisa
 - `https://www.raiyai.com/forum/topic/proof-that-thai-visa-centre-is-not-a-real-thailand-company/`
 
 [^1]: `https://aseannow.com/topic/1182571-thai-visa-centre-visa-agent/` — Original September 15, 2020 advertorial and subsequent discussion.
+
+[^2]: https://aseannow.com/topic/1182571-thai-visa-centre-visa-agent/page/7/ — ThaiVisaCentre, April 22, 2021.
