@@ -42,6 +42,28 @@ The exchange occurred within the same discussion where **Thai Visa Centre partic
 
 ASEAN NOW's restrictions on criticism of commercial sponsors substantially predate its sponsorship relationship with Thai Visa Centre and its acquisition by The Thaiger.
 
+### January 2004: Contractual Origins of Advertiser Protection
+
+On January 4, 2004, ThaiVisa's administration published proposed forum rules expressly attributing restrictions on public discussion of advertisements to its commercial contracts.[^18]
+
+The announcement stated:
+
+> Our contracts with our advertisers prohibit comments regarding advertisements which appear on our forums.
+
+The following day, a contributor defending the policy argued that businesses paying substantial advertising fees should not be subjected to unfavorable commentary about their services.
+
+This establishes that restrictions on advertiser criticism were explicitly presented as a contractual commercial obligation during the forum's early development.
+
+### February 2009: Community Objections to Preferential Treatment
+
+On February 10, 2009, forum participants publicly challenged the consequences of these advertising arrangements.[^19]
+
+One participant specifically argued that paying advertisers could benefit from protection against criticism while competing businesses without sponsorship remained exposed to unfavorable public commentary.
+
+These objections anticipated the commercial imbalance subsequently documented in discussions involving Thai Visa Centre.
+
+**The protection of paying advertisers was an established feature of ThaiVisa's commercial model long before its sponsorship relationship with Thai Visa Centre.**
+
 ### November 2010: Advertising Revenue Used to Justify Restrictions
 
 On November 21, 2010, ThaiVisa.com member **fridgemagnet** reported that a post criticizing a commercial sponsor had been removed and publicly challenged the forum's policy.[^10]
@@ -232,3 +254,7 @@ The advertisement does not independently establish that Thai Visa Centre circumv
 [^16]: https://aseannow.com/topic/1402094-hua-hin-visa-agent/ — Thai Visa Centre's sponsored post dated October 10, 2026.
 
 [^17]: https://www.thailand.go.th/public/useful-information-detail/001-01-044 — Official government guidance concerning in-country conversion to Non-Immigrant O status for retirement purposes.
+
+[^18]: https://aseannow.com/topic/4922-the-bear-pit-and-new-forum-rules/ — January 4–5, 2004, original administrative announcement and subsequent discussion.
+
+[^19]: https://aseannow.com/topic/241750-goodbye-to-a-one-nice-forum/page/2/ — February 10, 2009, community objections concerning preferential treatment of advertisers.
