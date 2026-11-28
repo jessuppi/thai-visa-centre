@@ -1019,6 +1019,34 @@ The investigation does not establish whether the inaccuracies arise from automat
 
 Individual examples, original publications, and supporting legal sources are documented in the [tvc.co.th investigation](../domains/tvc.co.th.md).
 
+## 2021 Refund Guarantees and Subsequent Contractual Limitations
+
+On April 28, 2021, Thai Visa Centre advertised a 100% refund guarantee for unsuccessful visa services through its sponsored ThaiVisa.com discussion.[^97]
+
+On September 24, 2021, the agency reiterated its commercial assurances in response to criticism of its pricing on ASEAN NOW, promising:
+
+- No price increases after accepting payment, provided existing immigration issues had been disclosed.
+- Immediate full refunds for unsuccessful immigration extensions.
+- An objective of providing official immigration receipts within 72 hours.[^98]
+
+These assurances formed part of the agency's justification for its comparatively expensive immigration services.
+
+### Current Refund Policy
+
+As examined on November 29, 2026, Thai Visa Centre's published Refund Policy distinguishes between refundable agency service fees and non-refundable government application fees.[^118]
+
+However, the policy primarily describes applications submitted to embassies and consulates rather than immigration extensions processed within Thailand.
+
+It does not clearly establish whether the historical promise of immediate full reimbursement for unsuccessful domestic extensions remains applicable.
+
+### Commercial Significance
+
+**Thai Visa Centre historically differentiated its services from competing immigration agencies through comprehensive refund assurances, while its current published policy leaves important aspects of those protections unresolved.**
+
+Customers purchasing domestic immigration assistance should be able to determine which fees are refundable, when reimbursement becomes due and whether unsuccessful applications result in additional deductions.
+
+The historical advertisements do not establish that the same contractual guarantees remain in force today. The available evidence also does not establish that the agency has improperly withheld particular customer refunds.
+
 ## References
 
 [^1]: `https://aseannow.com/topic/1359413-fake-tdac-website-emerges-as-new-system-debuts-in-thailand/`
@@ -1177,3 +1205,5 @@ Individual examples, original publications, and supporting legal sources are doc
 [^116]: https://thailand.prd.go.th/en/content/category/detail/id/2078/iid/444048 — Government Public Relations Department, November 18, 2025.
 
 [^117]: https://aseannow.com/topic/1378770-new-rules-issued-for-visa-extensions-and-visa-exempt-entries/page/4/ — ThaiVisaCentre, November 19, 2025.
+
+[^118]: https://tvc.co.th/policy/refund — Published Refund Policy, examined November 29, 2026.
