@@ -276,6 +276,16 @@ Given THAI.NEWS's documented promotion of Thai Visa Centre and associated commer
 
 The available evidence does not establish an unauthorized domain acquisition, trademark infringement or institutional affiliation with Asia News Network.
 
+### Documented Institutional Continuity of Asia News Network
+
+On July 13, 2017, The Kathmandu Post reported that Asia News Network operated editorial support offices in Delhi, Bangkok and Phnom Penh and maintained its publishing website at asianews.network.[^28]
+
+Asia News Network's own institutional history confirms that its members formally registered Asia News Network Ltd as a company limited by guarantee in Singapore in February 2020.[^29]
+
+These records establish the continued operation and institutional development of the original newspaper consortium independently of THAI.NEWS's account of its domain history.
+
+THAI.NEWS does not identify any organizational succession agreement or editorial relationship with that consortium.
+
 ## References
 
 [^1]: `https://thai.news/news/thailand/how-to-select-a-trustworthy-visa-agency-in-thailand`
@@ -326,3 +336,7 @@ The available evidence does not establish an unauthorized domain acquisition, tr
 [^26]: https://www.thedailystar.net/old-site/2007/04/17/d70417060984.htm — The Daily Star, April 17, 2007.
 
 [^27]: https://asianews.network/ — Asia News Network's current publishing website.
+
+[^28]: https://kathmandupost.com/national/2017/07/13/phnom-penh-post-joins-asia-news-network — The Kathmandu Post, July 13, 2017.
+
+[^29]: https://asianews.network/about-us/ — Asia News Network's official institutional history.
