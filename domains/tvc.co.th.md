@@ -11120,6 +11120,49 @@ This omission is particularly consequential for former permanent residents evalu
 
 The available evidence does not establish that customers have relied on these instructions or incurred unexpected expenses. The precise statutory basis for the separately advertised 1,900-baht TM.14 application fee also remains unverified.
 
+## Address Reporting Guidance Omits Statutory Exemptions Introduced in 2020
+
+Thai Visa Centre's guide to important immigration forms recommends that foreigners obtain receipts for both TM.28 and TM.30 notifications when moving apartments.[^101]
+
+Its dedicated TM.28 documentation also identifies the form as applicable to permanent changes of residential address under Section 37(2) of the Immigration Act.[^716]
+
+However, these instructions fail to explain important regulatory changes introduced in January 2020.
+
+### Royal Thai Police Exempted 22 Categories
+
+The Royal Thai Police regulation published in the Royal Gazette on January 31, 2020, repealed the previous reporting regulation dating from 1979.[^717]
+
+Clause 6 exempts 22 categories of foreigners from the police notification requirements concerning residential moves and stays in other provinces under Clauses 2.2 and 2.3.
+
+These categories include:
+
+- Tourists.
+- Business visitors.
+- Students.
+- Skilled workers and specialists.
+- Qualifying family members.
+- Retirees.
+
+These exemptions do not eliminate the separate address notification obligation under Clause 2.1 or the accommodation provider's TM.30 responsibilities under Section 38.
+
+### Confusing TM.27 and TM.28
+
+The 2020 regulation includes Form TM.27 for notifying immigration authorities when a foreign national cannot reside at the previously declared address.
+
+Thai Visa Centre separately publishes TM.27 documentation describing this procedure.[^718]
+
+Nevertheless, its TM.28 page attributes the Section 37(2) notification procedure to TM.28 without adequately distinguishing the two forms.
+
+### TVC Archives the Applicable Regulation
+
+Thai Visa Centre's own legal archive reproduces the January 2020 regulation, including the exemptions established under Clause 6.[^719]
+
+**The agency therefore possesses and publishes the regulatory information necessary to correct its immigration forms guidance, yet continues recommending potentially unnecessary reporting procedures to foreign residents.**
+
+Although immigration offices continue making TM.28 available, its availability does not establish a universal filing obligation.[^720]
+
+The available evidence does not establish that customers have paid for unnecessary reporting assistance as a result of these instructions.
+
 [^1]: Correspondence between Jesse Nickles and Suthida Tepaloon, October 29 and November 5–12, 2026 (private correspondence; cases SKW-BDLDD-392 and QLL-SSKGH-073).
 [^2]: https://thnic.or.th/doc/thPolicy-EN-MAR2024.pdf
 [^3]: `https://tvc.co.th/scam`
@@ -12361,3 +12404,13 @@ The available evidence does not establish that customers have relied on these in
 [^714]: https://phrae.immigration.go.th/wp-content/uploads/2024/06/Immigration_Act_B.E._2522.pdf — Immigration Act B.E. 2522, Section 51, pages 26–27 of the English translation.
 
 [^715]: https://www.immigration.go.th/wp-content/uploads/2023/01/14-Public-Handbook-Application-for-Certificate-of-Residence-TM.16.pdf — Immigration Bureau handbook specifying residence certificate issuance fees.
+
+[^716]: https://tvc.co.th/law/documents/form-tm28 — Thai Visa Centre's TM.28 instructions.
+
+[^717]: https://phrae.immigration.go.th/wp-content/uploads/2024/06/1.10-%E0%B8%A3%E0%B8%B0%E0%B9%80%E0%B8%9A%E0%B8%B5%E0%B8%A2%E0%B8%9A-%E0%B8%A1.37.pdf — Royal Thai Police regulation published January 31, 2020.
+
+[^718]: https://tvc.co.th/law/documents/form-tm27 — Thai Visa Centre's TM.27 instructions.
+
+[^719]: https://tvc.co.th/law/documents/rtp37 — Thai Visa Centre's archived translation of the 2020 regulation.
+
+[^720]: https://www.samutprakanimmigration.go.th/download-forms/ — Official immigration forms directory.
