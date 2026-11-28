@@ -362,6 +362,26 @@ This distinction is particularly relevant when customers disclose additional tra
 
 The available evidence does not establish that AGENTS' software actually requires these optional fields or that the company has improperly collected vaccination records.
 
+## Incomplete Group Submission Privacy and Document Access Assurances
+
+AGENTS promotes individual arrival-card delivery as a privacy advantage over the official government TDAC system.[^15]
+
+However, its commercial documentation also describes functionality allowing travel agents and tour operators to download all group arrival cards together and modify individual travelers' submissions.
+
+### Individual Delivery Versus Individual Control
+
+Sending separate documents to individual email addresses does not necessarily establish exclusive control over those documents.
+
+The published guidance does not clearly explain whether travelers can independently revoke a group organizer's access to their immigration records after submission.
+
+This distinction is particularly relevant because the platform also supports retaining and reusing previously submitted traveler information.[^17]
+
+### Commercial Accountability
+
+AGENTS should distinguish individual document delivery from individual access control and clarify the continuing permissions granted to commercial intermediaries.
+
+The available evidence does not establish that group organizers have accessed information without authorization or misused travelers' immigration records.
+
 ## References
 
 [^1]: `https://aseannow.com/topic/1359413-fake-tdac-website-emerges-as-new-system-debuts-in-thailand/`
