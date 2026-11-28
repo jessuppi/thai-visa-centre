@@ -11085,6 +11085,41 @@ These discrepancies reinforce the previously documented concerns regarding the a
 
 The available evidence does not establish that customers have paid excessive replacement fees, been refused endorsements at airports, or lost permanent residence after relying on these instructions.
 
+### Misleading Financial and Procedural Guidance for Restoring Permanent Residence
+
+Thai Visa Centre's TM.14 documentation identifies 1,900 baht as the official government fee associated with restoring previously granted permanent residence.[^713]
+
+However, the instructions omit substantial statutory requirements and financial obligations associated with the restoration procedure.
+
+#### Restoration Requires Discretionary Government Approval
+
+Section 51 of the Immigration Act establishes a restoration procedure for former permanent residents who either departed Thailand without the necessary departure endorsement or failed to return within the permitted period.[^714]
+
+Restoration requires:
+
+- Acceptance of the applicant's reasons by the Immigration Commission.
+- Satisfaction of applicable statutory eligibility requirements.
+- Approval by the Minister of Interior.
+- Application for a new residence certificate.
+
+Restoration is therefore not an ordinary administrative renewal of an existing immigration document.
+
+#### Mandatory Residence Certificate Fee Omitted
+
+The Immigration Bureau's published handbook expressly identifies 95,700 baht as the applicable residence certificate fee for individuals successfully restoring their previous permanent-residence status outside the ordinary nationality quota.[^715]
+
+Thai Visa Centre's separately archived government fee schedule confirms this amount.[^707]
+
+Nevertheless, its TM.14 documentation identifies only a 1,900-baht government fee without explaining the substantially greater financial obligation arising upon successful restoration.
+
+#### Financial and Legal Significance
+
+**The agency's instructions fail to distinguish a restoration application from the discretionary approval process and mandatory issuance of a new residence certificate.**
+
+This omission is particularly consequential for former permanent residents evaluating their options after losing residency status.
+
+The available evidence does not establish that customers have relied on these instructions or incurred unexpected expenses. The precise statutory basis for the separately advertised 1,900-baht TM.14 application fee also remains unverified.
+
 [^1]: Correspondence between Jesse Nickles and Suthida Tepaloon, October 29 and November 5–12, 2026 (private correspondence; cases SKW-BDLDD-392 and QLL-SSKGH-073).
 [^2]: https://thnic.or.th/doc/thPolicy-EN-MAR2024.pdf
 [^3]: `https://tvc.co.th/scam`
@@ -12320,3 +12355,9 @@ The available evidence does not establish that customers have paid excessive rep
 [^711]: https://tvc.co.th/law/documents/form-tm13 — Thai Visa Centre's permanent-residence departure endorsement instructions.
 
 [^712]: https://thailand.go.th/public/visit-thailand-detail/001_01_085 — Official Immigration Bureau endorsement procedure.
+
+[^713]: https://tvc.co.th/law/documents/form-tm14 — Thai Visa Centre's permanent-residence restoration instructions.
+
+[^714]: https://phrae.immigration.go.th/wp-content/uploads/2024/06/Immigration_Act_B.E._2522.pdf — Immigration Act B.E. 2522, Section 51, pages 26–27 of the English translation.
+
+[^715]: https://www.immigration.go.th/wp-content/uploads/2023/01/14-Public-Handbook-Application-for-Certificate-of-Residence-TM.16.pdf — Immigration Bureau handbook specifying residence certificate issuance fees.
