@@ -437,6 +437,42 @@ The available evidence does not establish unauthorized AI training, unlawful dat
 
 Nevertheless, the expansion warrants scrutiny of contributor permissions, personal-data safeguards and the distinction between original community discussions and commercially controlled editorial content.
 
+## July–August 2021 Insurance Affiliate Marketing and Customer Rejection
+
+### Undisclosed Commercial Referral Incentives
+
+On July 27, 2021, an ASEAN NOW participant reproduced guidance from ASQ.in.th promoting SafetyWing as a low-cost source of mandatory COVID-19 travel insurance.[^17]
+
+The reproduced insurance referral URL contained the following tracking parameters:
+
+- `referenceID=24794034`
+- `utm_source=24794034`
+- `utm_medium=Ambassador`
+
+SafetyWing operates an Ambassador program through which registered affiliates receive financial compensation for completed insurance purchases attributed to their referral links.[^36]
+
+The reproduced ASQ.in.th recommendation did not disclose this potential financial incentive.
+
+### Subsequent Application Rejection
+
+On July 30–31, 2021, Thai Visa Centre's Forum Sponsor account provided personalized insurance purchasing guidance to the same traveler, despite acknowledging previous reports of SafetyWing policies not being accepted and the absence of coverage for asymptomatic COVID-19 cases.[^17]
+
+On August 3, the traveler reported that his entry application had been rejected after purchasing SafetyWing insurance.
+
+The traveler subsequently purchased alternative insurance and reported receiving preliminary approval after revising his application.[^37]
+
+Thai Visa Centre explained that SafetyWing's dedicated immigration insurance letter could take several hours to become available. This limitation had not been explained in its earlier responses to the traveler.
+
+The rejection also identified deficiencies unrelated to insurance, and the available evidence does not establish that the SafetyWing policy itself was ineligible.
+
+### Commercial Significance
+
+**ASQ.in.th incorporated affiliate-tracked insurance recommendations into immigration guidance without disclosing the potential financial incentive in the reproduced material.**
+
+This represents an early documented example of potential conflicts between the network's commercial insurance referrals and its role as a provider of immigration advice.
+
+The identity of the affiliate account holder, historical commission rates, and actual compensation received remain unverified.
+
 ## References
 
 - `https://asq.in.th/policy/terms-and-conditions`
@@ -504,3 +540,7 @@ Nevertheless, the expansion warrants scrutiny of contributor permissions, person
 [^34]: https://asq.in.th/policy/terms-and-conditions — Terms & Conditions identifying AGENTS CO., LTD. as the operator.
 
 [^35]: https://asq.in.th/mcp-docs — Ask Thailand's published MCP and programmatic access documentation, examined November 29, 2026.
+
+[^36]: https://www.safetywing.com/ambassador — SafetyWing's official affiliate compensation program.
+
+[^37]: https://aseannow.com/topic/1226267-need-help-i-bought-safetywing-insurance-as-suggested-on-this-forum-and-received-notice-royal-thai-consulate-general-los-angeles-has-rejected-your-registrationapplication-what-can-i-do-next/ — August 3, 2021, subsequent application rejection and alternative insurance purchase.
