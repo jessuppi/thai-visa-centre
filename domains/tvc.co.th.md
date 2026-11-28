@@ -11196,6 +11196,42 @@ Administrative settlement amounts should be distinguished from statutory maximum
 
 The available evidence does not establish that hotel operators have incurred additional penalties after relying on these instructions.
 
+## Temporary-Stay Acknowledgement Guidance Omits Protections for Surviving Family Members
+
+As examined on November 29, 2026, Thai Visa Centre's immigration forms directory and dedicated STM.2 documentation describe the immediate termination of temporary permission to stay when the qualifying reason for an extension ceases.[^721][^725]
+
+However, these explanations omit an important exception expressly established within the official immigration form.
+
+### Exception Following the Death of a Qualifying Family Member
+
+Clause 2 of Form STM.2 provides an exception to the immediate termination rule when permission to stay was granted on the basis of a family relationship and the qualifying family member subsequently dies.
+
+This protection applies to qualifying family relationships with:
+
+- Thai nationals.
+- Permanent residents of Thailand.
+- Other foreign nationals.
+
+The exception appears in both the Thai and English versions of the official form.[^726]
+
+It does not establish an automatic entitlement to subsequent extensions or permanent residence.
+
+### Thai Visa Centre Archives the Correct Requirements
+
+The agency's separately archived Immigration Committee determination No. 1/2568 also correctly identifies the exception concerning deceased family members.[^727]
+
+Furthermore, the revised STM.2 form hosted by Thai Visa Centre, annexed to an Immigration Bureau order dated December 12, 2025, retains this protection.
+
+Nevertheless, the accompanying explanatory guidance fails to distinguish bereavement from other circumstances that terminate immigration permission.
+
+### Consequences for Surviving Family Members
+
+**Thai Visa Centre's simplified explanation could lead surviving spouses and other qualifying family members to incorrectly conclude that their existing permission to stay terminates immediately following a death in the family.**
+
+Such misunderstandings could result in unnecessary departures, premature immigration applications or avoidable commercial assistance expenses during an already difficult period.
+
+The available evidence does not establish that individual customers have experienced these consequences.
+
 [^1]: Correspondence between Jesse Nickles and Suthida Tepaloon, October 29 and November 5–12, 2026 (private correspondence; cases SKW-BDLDD-392 and QLL-SSKGH-073).
 [^2]: https://thnic.or.th/doc/thPolicy-EN-MAR2024.pdf
 [^3]: `https://tvc.co.th/scam`
@@ -12455,3 +12491,9 @@ The available evidence does not establish that hotel operators have incurred add
 [^723]: https://www.samutprakanimmigration.go.th/downloads/Immigration_Act.pdf — Immigration Act B.E. 2522, Section 77.
 
 [^724]: https://tvc.co.th/law/tm30 — Thai Visa Centre's separate legal guide explaining notification requirements and statutory penalties.
+
+[^725]: https://tvc.co.th/law/documents/form-stm2 — Thai Visa Centre's STM.2 explanatory guidance.
+
+[^726]: https://tvc.co.th/api/law-pdf/form-stm2-stay-conditions-2026.pdf — Revised bilingual STM.2 form, particularly Clause 2.
+
+[^727]: https://tvc.co.th/law/documents/comm1 — Archived Immigration Committee determination No. 1/2568.
