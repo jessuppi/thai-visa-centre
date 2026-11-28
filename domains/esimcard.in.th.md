@@ -231,6 +231,16 @@ AGENTS should reconcile its privacy assurances with its authorized disclosures a
 
 The available evidence does not establish that unauthorized disclosures have occurred or that these contractual waivers are enforceable in every circumstance.
 
+## Shared Telecommunications and Cannabis Website Infrastructure
+
+As examined on November 28, 2026, AGENTS' retail eSIM storefront serves several commercial image assets through `i.weed.th`, a subdomain of the associated WEED.TH cannabis marketplace.[^1][^17]
+
+The same image-hosting infrastructure is used by the eSIM website's privacy policy and the cannabis marketplace itself.[^5][^17]
+
+This establishes a direct technical connection between the telecommunications and cannabis platforms, supplementing their previously documented commercial and organizational relationships.
+
+The shared infrastructure does not independently establish that the businesses share customer databases, authentication systems or confidential personal information.
+
 ## References
 
 [^1]: `https://esimcard.in.th/en` — Retail eSIM website and corporate disclosures.
@@ -264,3 +274,5 @@ The available evidence does not establish that unauthorized disclosures have occ
 [^15]: https://support.google.com/wallet/answer/12098871 — Google's payment-method verification instructions.
 
 [^16]: https://applepaypartners.apple.com/issuers/features/card-verification-methods — Apple's official card verification documentation.
+
+[^17]: https://weed.th/ — Cannabis marketplace and associated image infrastructure, examined November 28, 2026.
