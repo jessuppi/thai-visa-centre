@@ -209,6 +209,30 @@ The operators should identify the contracting party for each service, clarify re
 
 The involvement of separate commercial and medical entities is not inherently improper. The available evidence establishes uncertainty in their published allocation of responsibilities, rather than unauthorized medical practice or unlawful data processing.
 
+## Commercial Discount Advertising Despite Government Prohibition
+
+As of November 29, 2026, OG.TH continued promoting its affiliated medical cannabis card with an exclusive, permanent 30% discount on cannabis products.[^6]
+
+The promotion presents discounted cannabis purchases as a financial incentive for obtaining medical certification through WEED.TH.
+
+### Explicit Government Advertising Restrictions
+
+Thailand's June 2025 controlled-herb regulations prohibit commercial cannabis advertising.[^3]
+
+On June 22, 2026, the Department of Thai Traditional and Alternative Medicine announced enforcement guidelines identifying commercial advertising as grounds for a 30-day licence suspension.[^10]
+
+### Contradiction With Affiliated Legal Archives
+
+Thai Visa Centre's own legal archive reproduces government guidance expressly acknowledging the prohibition on commercial cannabis advertising.[^18]
+
+WEED.TH's medical cannabis platform similarly publishes a July 2025 Senate Secretariat briefing documenting the advertising restrictions.[^19]
+
+Nevertheless, OG.TH continues using substantial retail discounts to promote cannabis purchases through the affiliated medical certification program.
+
+**The business network simultaneously publishes government restrictions on commercial cannabis advertising and promotes financial incentives for purchasing cannabis products.**
+
+The available evidence does not establish that regulators have examined or sanctioned this particular advertisement.
+
 ## References
 
 [^1]: `https://og.th/policy/terms-and-conditions`
@@ -230,3 +254,7 @@ The involvement of separate commercial and medical entities is not inherently im
 [^16]: `https://og.th/policy/data-protection` — Data Protection Policy, last updated June 9, 2022.
 
 [^17]: `https://og.th/policy/refund` — Resolution, Exchange & Refund Policy, last updated February 25, 2024.
+
+[^18]: https://tvc.co.th/th/law/documents/rules-tat-cannabis-flower-strictly-regulated-2025 — Thai Visa Centre's reproduction of Tourism Authority of Thailand guidance.
+
+[^19]: https://card.weed.th/law/documents/parl-senate-controlled-herb-2025 — WEED.TH's reproduction of the July 4, 2025 Senate Secretariat briefing.
