@@ -153,6 +153,20 @@ As of November 2026, `dtv.in.th` correctly describes the DTV's multiple-entry va
 
 The article provides another example of THAI.NEWS directing readers seeking government immigration information toward commercially connected websites without identifying the underlying business relationship.
 
+### Embedded Email Collection and Commercial Audience Acquisition
+
+As examined on November 28, 2026, the THAI.NEWS article directly embeds an email subscription form hosted at `dtv.in.th/embed`, inviting readers to submit their email addresses for future DTV updates.[^8][^34]
+
+Neither the surrounding editorial coverage nor the embedded form visibly identifies AGENTS CO., LTD. as the operator of the subscription service. The form also lacks a visible link to its Privacy Policy.
+
+The Privacy Policy published separately on `dtv.in.th` identifies AGENTS CO., LTD. as the contracting company and describes several purposes for processing personal information, including service updates, customer feedback and testimonials.[^35]
+
+**This integration extends beyond ordinary editorial referrals by incorporating an email collection mechanism operated by a commercially connected immigration business directly within ostensibly independent news coverage.**
+
+The arrangement raises additional questions concerning editorial independence, commercial audience acquisition and transparency surrounding the collection of readers' personal information.
+
+The available evidence does not establish whether submitted email addresses are subsequently used for commercial solicitations, shared with Thai Visa Centre or associated with referral compensation.
+
 ### Contradiction With Published Editorial Corrections Policy
 
 As examined on November 28, 2026, THAI.NEWS maintains a Corrections Policy promising prompt correction of factual errors and outdated information, accompanied by publicly accessible revision histories.[^33]
@@ -388,3 +402,7 @@ The available evidence does not establish common ownership or undisclosed financ
 [^32]: https://thai.news/news/thailand/interactive-platform-maps-out-thailands-thriving-cannabis-landscape — May 8, 2023.
 
 [^33]: https://thai.news/corrections — Published Corrections Policy, examined November 28, 2026.
+
+[^34]: https://dtv.in.th/embed — Embedded email subscription form.
+
+[^35]: https://dtv.in.th/policy/privacy — AGENTS CO., LTD. Privacy Policy.
