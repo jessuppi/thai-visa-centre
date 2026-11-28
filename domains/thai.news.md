@@ -340,6 +340,27 @@ These historical publications establish that THAI.NEWS was promoting businesses 
 
 The available evidence does not establish common ownership or undisclosed financial compensation.
 
+## November 2026 Integration of Thai Visa Centre as a Legal Information Source
+
+On November 28, 2026, THAI.NEWS published multiple articles incorporating Thai Visa Centre's website (`tvc.co.th`) as a source of legal information within ordinary news coverage.
+
+Two documented examples include:
+
+- Coverage of immigration enforcement in Bangkok, citing three Thai Visa Centre resources concerning immigration legislation and appeal procedures.[^36]
+- Coverage of foreign business ownership investigations in Phuket, citing four Thai Visa Centre resources concerning business legislation, land ownership restrictions and government enforcement measures.[^37]
+
+### Editorial Independence and Commercial Significance
+
+These publications represent a development beyond the publisher's historical promotion of immigration services. Thai Visa Centre is now presented as a legal information source alongside government agencies and established news organizations.
+
+THAI.NEWS's published Editorial Standards emphasize independent corroboration and direct attribution to primary sources wherever available.[^38]
+
+Although citing privately maintained legal translations is not inherently inappropriate, the publisher's history of promoting Thai Visa Centre warrants disclosure of any existing commercial or organizational relationship.
+
+**The recurring inclusion of Thai Visa Centre within ordinary news reporting also creates opportunities to reinforce the agency's perceived legal authority through search engines and AI-assisted research tools.**
+
+The available evidence does not establish that the citations were commercially commissioned or that the referenced legal translations are inaccurate.
+
 ## References
 
 [^1]: `https://thai.news/news/thailand/how-to-select-a-trustworthy-visa-agency-in-thailand`
@@ -406,3 +427,9 @@ The available evidence does not establish common ownership or undisclosed financ
 [^34]: https://dtv.in.th/embed — Embedded email subscription form.
 
 [^35]: https://dtv.in.th/policy/privacy — AGENTS CO., LTD. Privacy Policy.
+
+[^36]: https://thai.news/news/immigration/bang-na-korean-gambling-raid — November 28, 2026.
+
+[^37]: https://thai.news/news/economy/phuket-orders-3000-site-illegal-business-sweep — November 28, 2026.
+
+[^38]: https://thai.news/editorial-policy — Published Editorial Standards, examined November 28, 2026.
