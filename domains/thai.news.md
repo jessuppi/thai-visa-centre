@@ -286,6 +286,32 @@ These records establish the continued operation and institutional development of
 
 THAI.NEWS does not identify any organizational succession agreement or editorial relationship with that consortium.
 
+## Historical Telecommunications and Cannabis Cross-Promotion
+
+THAI.NEWS's promotion of businesses associated with Thai Visa Centre extends beyond immigration services.
+
+### January 2023 Telecommunications Promotion
+
+On January 31, 2023, THAI.NEWS published an article recommending esimcard.in.th as a convenient and affordable telecommunications provider for international travelers.[^30]
+
+The publication explicitly encouraged purchases, advertised commercial pricing and promoted the website's payment methods without comparing competing providers.
+
+The storefront currently identifies AGENTS CO., LTD. as its operator and explicitly advertises its association with Thai Visa Centre.[^31]
+
+### May 2023 Cannabis Industry Promotion
+
+On May 8, 2023, THAI.NEWS published an article promoting WEED.TH's commercial cannabis directory and industry research platform.[^32]
+
+The article reproduced company-reported adoption statistics and favorable assessments of its data reliability without identifying independent corroboration.
+
+### Editorial Significance
+
+Both publications appeared under the generic Editorial Team byline without explicit advertising or sponsorship disclosures.
+
+These historical publications establish that THAI.NEWS was promoting businesses within the broader commercial network before its subsequent TDAC and immigration-service advertising campaigns.
+
+The available evidence does not establish common ownership or undisclosed financial compensation.
+
 ## References
 
 [^1]: `https://thai.news/news/thailand/how-to-select-a-trustworthy-visa-agency-in-thailand`
@@ -340,3 +366,9 @@ THAI.NEWS does not identify any organizational succession agreement or editorial
 [^28]: https://kathmandupost.com/national/2017/07/13/phnom-penh-post-joins-asia-news-network — The Kathmandu Post, July 13, 2017.
 
 [^29]: https://asianews.network/about-us/ — Asia News Network's official institutional history.
+
+[^30]: https://thai.news/news/thailand/esims-the-future-of-mobile-connectivity-for-traveling-to-thailand — January 31, 2023.
+
+[^31]: https://esimcard.in.th/en — Current commercial storefront and operator disclosures.
+
+[^32]: https://thai.news/news/thailand/interactive-platform-maps-out-thailands-thriving-cannabis-landscape — May 8, 2023.
