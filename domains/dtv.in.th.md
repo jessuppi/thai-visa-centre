@@ -422,6 +422,40 @@ These inconsistencies demonstrate that reproducing official announcements does n
 
 AGENTS should reconcile its eligibility summaries with the cited official instructions and distinguish general transitional arrangements from embassy-specific conditions.
 
+## Australian Application Guide Omits Consular Jurisdiction and Mandatory Application Conditions
+
+As examined on November 29, 2026, AGENTS' Australian DTV application guide lists the Royal Thai Embassy in Canberra and the Royal Thai Consulate-General in Sydney without explaining their respective consular jurisdictions.[^27]
+
+### Different Application Jurisdictions
+
+The Royal Thai Embassy in Canberra expressly requires residents of New South Wales to submit their applications through the Sydney consulate.
+
+Residents of Australia's other states and territories fall within Canberra's jurisdiction.[^28]
+
+The commercial guide does not explain this distinction.
+
+### Physical Presence Throughout Application Processing
+
+The Sydney consulate requires electronic visa applicants to remain physically present in Australia throughout the application process.[^29]
+
+AGENTS explains that applicants cannot submit their DTV applications from within Thailand but does not identify this continuing physical-presence requirement.
+
+### Automatic Cancellation of Incomplete Applications
+
+The Sydney consulate also specifies that applications are automatically cancelled without a refund when applicants fail to provide required or requested documentation within 45 days of submission.[^29]
+
+Its published instructions warn that processing may take four to six weeks in certain circumstances.
+
+These conditions are absent from AGENTS' Australian application guide, despite its identification of a non-refundable 600 Australian dollar visa fee.
+
+### Commercial Significance
+
+**The country-specific guide largely reproduces national DTV requirements without adequately explaining the local consular procedures applicable to Australian applicants.**
+
+These omissions could affect application timing, international travel arrangements and the risk of forfeiting government application fees.
+
+The available evidence does not establish that applicants have suffered financial losses because of these omissions.
+
 ## References
 
 [^1]: `https://dtv.in.th/`
@@ -466,6 +500,12 @@ AGENTS should reconcile its eligibility summaries with the cited official instru
 [^25]: https://warsaw.thaiembassy.org/en/page/visa-information — Royal Thai Embassy, Warsaw, official visa application requirements, updated September 15, 2026.
 
 [^26]: https://vientiane.thaiembassy.org/en/page/applying-for-a-visa — Official application requirements, updated August 28, 2026.
+
+[^27]: https://dtv.in.th/country/australia — AGENTS' Australian DTV application guide.
+
+[^28]: https://canberra.thaiembassy.org/en/content/visa?cate=642fb1178ffa2f6c386e04c3 — Royal Thai Embassy, Canberra, official visa application procedures.
+
+[^29]: https://sydney.thaiembassy.org/en/content/visa-information-visa-fees?cate=5d847bbc15e39c21b8005f3b — Royal Thai Consulate-General, Sydney, official visa application conditions.
 
 ### Additional Existing Sources
 
