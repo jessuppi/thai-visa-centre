@@ -110,6 +110,31 @@ The company should clarify applicable statutory remedies, responsibility for its
 
 The available evidence does not establish that the jurisdiction clause is unenforceable, that customers have been denied statutory remedies or that the application has experienced data loss.
 
+## Contradictory Location Privacy and Advertising Disclosures
+
+The Thaiger's November 25, 2026 Privacy Policy states that the city selected by an application user is used exclusively to personalize weather and local news content.[^4]
+
+However, the publisher's privacy disclosures on Apple's App Store identify approximate location information linked to users' identities as being collected for several purposes:[^7]
+
+- Third-party advertising.
+- Analytics.
+- Product personalization.
+- Application functionality.
+
+### Commercial Use of Location Information
+
+The App Store disclosures also identify email addresses linked to customer identities as information used for the developer's own marketing activities.
+
+These disclosures are particularly relevant following the publisher's expansion into immigration record management, insurance referrals and deadline-based commercial promotions.
+
+**The publisher's website describes a narrower purpose for location processing than its own App Store disclosures.**
+
+Apple expressly states that these privacy declarations are supplied by the developer and have not been independently verified.[^7]
+
+The discrepancy does not establish that immigration or medical records are shared with advertisers. Nor does it establish that the application's actual location-processing practices exceed those described in its Privacy Policy.
+
+The publisher should reconcile its disclosures and clarify whether selected cities or other approximate location information are used for advertising and commercial customer segmentation.
+
 ## References
 
 [^1]: `https://thethaiger.com/terms-of-use` — Terms of Use, particularly Sections 2–4.
@@ -121,3 +146,5 @@ The available evidence does not establish that the jurisdiction clause is unenfo
 [^5]: https://mdes.go.th/law/detail/1905-Personal-Data-Protection-Act--B-E--2562--2019- — Thailand's Personal Data Protection Act, particularly Section 77.
 
 [^6]: https://mdes.go.th/mission/detail/2320- — Ministry of Digital Economy and Society, official explanation of the expert committee's statutory complaint-handling responsibilities.
+
+[^7]: https://apps.apple.com/us/app/thaiger/id1557472749 — Developer-supplied App Privacy disclosures, examined November 29, 2026.
