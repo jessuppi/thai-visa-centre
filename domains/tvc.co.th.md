@@ -11043,6 +11043,42 @@ The incorrect TM.12 guidance has also appeared within THAI.NEWS editorial covera
 
 The available evidence does not establish that applicants have missed appeal deadlines or suffered adverse immigration consequences because of these instructions.
 
+### TM.11 Guidance Omits Statutory Appeal Restrictions and Procedural Protections
+
+Thai Visa Centre's dedicated TM.11 documentation describes the procedure for appealing an immigration officer's departure order to the Minister of Interior within 48 hours under Section 22 of the Immigration Act.[^739]
+
+However, its explanatory guidance omits important statutory restrictions and protections governing this procedure.
+
+#### Certain Immigration Decisions Cannot Be Appealed Under Section 22
+
+Section 22 expressly excludes appeals concerning two grounds of inadmissibility:
+
+- Section 12(1): Absence of valid travel documents or required visa authorization.
+- Section 12(10): Entry prohibited by the Minister under Section 16.
+
+Thai Visa Centre's instructions do not identify either exception.[^740]
+
+#### Mandatory Suspension of Removal and Seven-Day Decision Period
+
+Section 22 also establishes important procedural protections for eligible appellants:
+
+- Immigration authorities must defer removal while the appeal awaits the Minister's decision.
+- If the Minister issues no decision within seven days of submission, the applicant is deemed not to be prohibited from entering under Section 12.
+
+The appeal must be submitted to the competent official within 48 hours of becoming aware of the departure order.
+
+These protections and filing requirements are not adequately explained within the agency's TM.11 instructions.
+
+#### Contradictory Coverage Within the Legal Archive
+
+Thai Visa Centre's separately archived translation of the Immigration Act correctly identifies these statutory exceptions and procedural protections.[^741]
+
+**The agency's simplified appeal instructions omit both restrictions on eligibility and important legal protections available to qualifying foreign nationals facing removal from Thailand.**
+
+These omissions compound the previously documented inaccuracies concerning government appeal fees and the separate TM.12 appeal procedure.
+
+The available evidence does not establish that individual applicants have lost appeal rights or experienced removal as a consequence of these instructions.
+
 ## Permanent-Residence Forms Archive Misstates Replacement and Departure Procedures
 
 As examined on November 29, 2026, Thai Visa Centre's legal archive contains misleading instructions concerning the maintenance of permanent-residence documentation and the preservation of residency during international travel.
@@ -12600,3 +12636,9 @@ The available evidence does not establish that applicants have made unnecessary 
 [^737]: https://tvc.co.th/law/documents/form-tm89 — Thai Visa Centre's TM.89 application instructions.
 
 [^738]: https://tvc.co.th/th/law/documents/mfa-consular-non-ox — Archived Ministry of Foreign Affairs guidance.
+
+[^739]: https://tvc.co.th/th/law/documents/form-tm11 — Thai Visa Centre's TM.11 instructions.
+
+[^740]: https://phrae.immigration.go.th/wp-content/uploads/2024/06/Immigration_Act_B.E._2522.pdf — Immigration Act B.E. 2522, Sections 12 and 22.
+
+[^741]: https://tvc.co.th/id/law/documents/act2522k — Thai Visa Centre's archived consolidated Immigration Act.
