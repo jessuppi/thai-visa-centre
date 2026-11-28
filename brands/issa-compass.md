@@ -342,6 +342,42 @@ These publications also create contradictory information that may be reproduced 
 
 The company should distinguish legitimate government certification from government impersonation and identify the professional credentials underlying its own licensing claims.
 
+## Commercial Referral Codes and Community Recommendations
+
+Issa Compass's commercial customer-acquisition activities extend beyond its documented paid social media content program.
+
+### External Referral Campaigns
+
+Several external publications have distributed identifiable promotional or referral codes:
+
+| Publication | Code |
+| --- | --- |
+| The Startup Booster | `YVANFRIEND` |
+| Thailand Starter Kit | `THAILANDSTARTERKIT` |
+| Next Chapter Nomads | `78ZDPHCV` |
+
+On January 2, 2025, The Startup Booster published an extensively favorable assessment of Issa Compass alongside an exclusive promotional code waiving its service fees. The article separately labeled an accommodation promotion as sponsored but did not apply an equivalent disclosure to its Issa Compass recommendation.[^21]
+
+Thailand Starter Kit explicitly identifies its Issa Compass recommendations as sponsored, while Next Chapter Nomads publishes a general affiliate disclosure alongside a direct link to Issa Compass's invitation system.[^22][^23]
+
+### Referral Codes Within Republished Community Discussions
+
+An August 19, 2026 discussion republished by Ask Thailand promoted Issa Compass's purported 98% approval rate and discounted application fees.
+
+Another participant subsequently supplied the referral code `GUNTWS7I`.
+
+When challenged about whether the original testimonial constituted advertising, its author denied that it was an advertisement while acknowledging his professional marketing background.[^24]
+
+A separate republished discussion also contains an Issa Compass recommendation accompanied by a request to use the contributor's personal referral code before making payment.[^25]
+
+### Commercial Significance
+
+**Issa Compass recommendations circulate through sponsored publications, individually identifiable referral links and community testimonials that do not consistently disclose whether contributors receive commercial benefits.**
+
+The republication of these recommendations through Thai Visa Centre's affiliated discussion platform further complicates the distinction between independent consumer experiences and commercial promotion.
+
+The available evidence does not establish that the individual contributors received compensation or that their reported customer experiences were fabricated.
+
 ## References
 
 [^1]: `https://www.issacompass.com/`
@@ -374,6 +410,16 @@ The company should distinguish legitimate government certification from governme
 [^19]: https://thailand.go.th/public/useful-information-detail/006_068?hl=en — Thai government, official LTR certified-agent qualification criteria.
 
 [^20]: `https://www.issacompass.com/insights/how-to-read-thailand-visa-service-reviews-without-being-misled-a-practical-check` — Consumer guidance acknowledging verifiable government designations and the absence of a universal visa-service licence.
+
+[^21]: https://yconsulting.substack.com/p/thailands-digital-nomad-visa-an-opportunity — January 2, 2025.
+
+[^22]: https://www.thailandstarterkit.com/visas/destination-thailand-visa-dtv/ — Disclosed sponsored recommendations and promotional code.
+
+[^23]: https://www.nextchapternomads.com/travel-tools-deals — Affiliate disclosure and invitation link.
+
+[^24]: https://asq.in.th/question/how-was-your-experience-with-dtv-approval-in-vientiane-laos-and-what-can-you-share-about-the-process — August 19, 2026.
+
+[^25]: https://asq.in.th/question/what-is-the-experience-like-applying-for-a-dtv-from-the-new-zealand-thai-embassy
 
 ## Additional Sources
 
