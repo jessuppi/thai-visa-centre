@@ -528,6 +528,30 @@ Similar questions concerning refund eligibility and responsibility remain releva
 
 The available evidence does not establish that AQ.in.th or the hotel improperly withheld this customer's payment.
 
+## February–May 2022 Insurance Coverage Disclosures and Misleading Advertising
+
+### Prior Knowledge of Insurance Exclusions
+
+On February 10, 2022, Thai Visa Centre publicly reproduced an insurance provider's revised conditions restricting reimbursement for asymptomatic COVID-19 isolation.[^23]
+
+The agency acknowledged uncertainty concerning whether travelers would require a doctor's authorization to obtain reimbursement.
+
+On February 14, Thai Visa Centre also claimed to have contacted AXA directly concerning inaccurate representations made by TQM and the Thailand Pass platform regarding insurance coverage for high-risk contacts.[^24]
+
+The agency stated that these representations had generated numerous inquiries from confused travelers.
+
+### Subsequent Commercial Advertising
+
+Despite its previous acknowledgment of significant coverage limitations, AQ.in.th's May 25, 2022 press release published through The Thaiger presented COVID-19 insurance as ensuring that travelers could pay for all associated costs arising from infection or death.[^10]
+
+The advertisement recommended several insurance products primarily on the basis of price, immediate document issuance and acceptance for Thailand Pass registration.
+
+It did not adequately distinguish immigration documentation requirements from the actual financial protection provided by individual insurance policies.
+
+**Thai Visa Centre had already publicly acknowledged the importance of insurance exclusions before its affiliated booking platform published broader coverage assurances in commercial advertising.**
+
+The available evidence does not establish that the specific policies advertised in May retained the same exclusions discussed in February, or that individual customers suffered rejected insurance claims.
+
 ## References
 
 - `https://tvc.co.th/scam`
@@ -571,3 +595,7 @@ The available evidence does not establish that AQ.in.th or the hotel improperly 
 [^21]: https://aseannow.com/topic/1224249-sandbox-model/ — Thai Visa Centre's July 16, 2021 explanation of direct hotel payments.
 
 [^22]: `https://tvc.co.th/` — Homepage, Our Promise section, examined November 29, 2026.
+
+[^23]: https://aseannow.com/topic/1249642-visa-application-requires-covid-insurance-asq-hotel/ — ThaiVisaCentre, February 10, 2022.
+
+[^24]: https://aseannow.com/topic/1250209-thailandpass-requires-insurance-that-covers-quarantine-of-close-contacts/page/3/ — ThaiVisaCentre, February 14, 2022.
