@@ -361,6 +361,30 @@ Although citing privately maintained legal translations is not inherently inappr
 
 The available evidence does not establish that the citations were commercially commissioned or that the referenced legal translations are inaccurate.
 
+### Reproduction of Incorrect Immigration Appeal Guidance
+
+The November 28, 2026 article concerning immigration enforcement in Bangkok provides a specific example of inaccurate legal guidance appearing in both THAI.NEWS and Thai Visa Centre's legal library.
+
+THAI.NEWS states:
+
+> A TM.12 appeal to the minister must be filed within 48 hours.[^36]
+
+Thai Visa Centre's corresponding TM.12 documentation similarly describes the procedure as an appeal to the Minister of Interior under Section 36 of the Immigration Act.[^39]
+
+However, Section 36 expressly establishes a different procedure:
+
+- Revocation orders issued by the Director-General may be appealed to the Immigration Commission.
+- Appeals must be submitted through the competent official within 48 hours of acknowledgment of the revocation order.
+- Revocation orders issued directly by the Immigration Commission are final under Section 36.[^40]
+
+Appeals to the Minister instead concern a separate immigration procedure established under Section 22.
+
+**THAI.NEWS reproduces the same legal error found within the commercial immigration agency's documentation, demonstrating that its citation practices do not necessarily provide independent verification of Thai Visa Centre's legal guidance.**
+
+The distinction is particularly consequential because affected foreign nationals face a statutory appeal deadline of just 48 hours.
+
+The available evidence does not establish whether any individual relied upon this incorrect guidance or suffered adverse immigration consequences.
+
 ## References
 
 [^1]: `https://thai.news/news/thailand/how-to-select-a-trustworthy-visa-agency-in-thailand`
@@ -433,3 +457,7 @@ The available evidence does not establish that the citations were commercially c
 [^37]: https://thai.news/news/economy/phuket-orders-3000-site-illegal-business-sweep — November 28, 2026.
 
 [^38]: https://thai.news/editorial-policy — Published Editorial Standards, examined November 28, 2026.
+
+[^39]: https://tvc.co.th/law/documents/form-tm12 — Thai Visa Centre's TM.12 documentation.
+
+[^40]: https://phrae.immigration.go.th/wp-content/uploads/2024/06/Immigration_Act_B.E._2522.pdf — Immigration Act B.E. 2522, English translation hosted by Phrae Immigration, Sections 22 and 36.
