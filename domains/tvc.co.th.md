@@ -11163,6 +11163,39 @@ Although immigration offices continue making TM.28 available, its availability d
 
 The available evidence does not establish that customers have paid for unnecessary reporting assistance as a result of these instructions.
 
+### TM.30 Documentation Understates Statutory Penalties for Hotel Operators
+
+As examined on November 29, 2026, Thai Visa Centre's immigration forms directory and dedicated TM.30 documentation identify late notification penalties ranging from 800 to 2,000 baht.[^721][^722]
+
+The documentation expressly includes hotel operators among those responsible for submitting accommodation notifications.
+
+However, Section 77 of the Immigration Act establishes different penalties depending on the responsible party.[^723]
+
+| Responsible party | Statutory fine |
+| --- | ---: |
+| Householders, owners and other responsible persons | Up to 2,000 baht |
+| Hotel managers | 2,000–10,000 baht |
+
+The maximum statutory penalty applicable to hotel managers is five times the maximum amount identified in Thai Visa Centre's forms directory.
+
+#### Contradictory Guidance Within the Legal Archive
+
+Thai Visa Centre's separate legal guide concerning TM.30 notifications correctly identifies the higher statutory penalties applicable to hotel managers.[^724]
+
+It also correctly explains that qualifying temporary absences followed by a return to the same accommodation do not require another notification under the June 2020 Royal Thai Police regulation.
+
+Neither distinction is adequately explained within the dedicated TM.30 form instructions.
+
+#### Commercial Significance
+
+The discrepancies are particularly relevant given AGENTS CO., LTD.'s documented commercial partnerships with hotels and other tourism businesses.
+
+**Thai Visa Centre publishes an incomplete description of immigration compliance obligations and financial penalties despite correctly explaining those same requirements elsewhere within its legal archive.**
+
+Administrative settlement amounts should be distinguished from statutory maximum penalties.
+
+The available evidence does not establish that hotel operators have incurred additional penalties after relying on these instructions.
+
 [^1]: Correspondence between Jesse Nickles and Suthida Tepaloon, October 29 and November 5–12, 2026 (private correspondence; cases SKW-BDLDD-392 and QLL-SSKGH-073).
 [^2]: https://thnic.or.th/doc/thPolicy-EN-MAR2024.pdf
 [^3]: `https://tvc.co.th/scam`
@@ -12414,3 +12447,11 @@ The available evidence does not establish that customers have paid for unnecessa
 [^719]: https://tvc.co.th/law/documents/rtp37 — Thai Visa Centre's archived translation of the 2020 regulation.
 
 [^720]: https://www.samutprakanimmigration.go.th/download-forms/ — Official immigration forms directory.
+
+[^721]: https://tvc.co.th/law/documents?tab=forms — Immigration forms directory.
+
+[^722]: https://tvc.co.th/law/documents/form-tm30 — Thai Visa Centre's TM.30 instructions.
+
+[^723]: https://www.samutprakanimmigration.go.th/downloads/Immigration_Act.pdf — Immigration Act B.E. 2522, Section 77.
+
+[^724]: https://tvc.co.th/law/tm30 — Thai Visa Centre's separate legal guide explaining notification requirements and statutory penalties.
