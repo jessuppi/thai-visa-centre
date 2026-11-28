@@ -11005,6 +11005,44 @@ These errors can result in unnecessary travel, delayed applications, wasted non-
 
 **Thai Visa Centre presents itself as a specialist in preventing immigration application mistakes while repeatedly publishing those same mistakes in its own consular guides.**
 
+## Immigration Appeals Directory Misstates Government Fees and Statutory Procedures
+
+As examined on November 29, 2026, Thai Visa Centre's legal archive publishes a dedicated directory of official immigration forms associated with appeals and nationality verification.[^703]
+
+Every government fee listed within this category contradicts the Immigration Bureau's published fee schedule.
+
+| Form | TVC's stated fee | Official fee |
+| --- | ---: | ---: |
+| TM.10 — Proof of nationality | Free | 800 baht |
+| TM.11 — Appeal under Section 22 | 500 baht | 1,900 baht |
+| TM.12 — Appeal under Section 36 | 500 baht | 1,900 baht |
+
+The applicable government fees are established under Ministerial Regulation No. 27 B.E. 2546 (2003) and confirmed by the Immigration Bureau.[^661][^704]
+
+### Downloadable Government Form Contradicts TVC's Instructions
+
+Thai Visa Centre's dedicated TM.12 page incorrectly identifies the Minister of Interior as the authority responsible for hearing appeals under Section 36 of the Immigration Act.[^705]
+
+However, the downloadable government form hosted by Thai Visa Centre explicitly addresses the Immigration Commission.[^706]
+
+The agency's own transcription of the form also identifies the Immigration Commission, directly contradicting the explanatory instructions appearing above it.
+
+### TVC Archives the Correct Government Fees
+
+Thai Visa Centre's separately archived Immigration Bureau fee schedule correctly identifies the Section 36 appeal fee as 1,900 baht.[^707]
+
+Nevertheless, its dedicated forms directory and individual TM.12 documentation continue identifying the applicable fee as 500 baht.
+
+### Commercial and Editorial Significance
+
+**Thai Visa Centre publishes inaccurate procedural instructions and government fees alongside the very official documents necessary to identify and correct those errors.**
+
+These discrepancies are particularly serious because immigration appeals are subject to strict statutory deadlines.
+
+The incorrect TM.12 guidance has also appeared within THAI.NEWS editorial coverage, as documented in the [thai.news investigation](thai.news.md).
+
+The available evidence does not establish that applicants have missed appeal deadlines or suffered adverse immigration consequences because of these instructions.
+
 [^1]: Correspondence between Jesse Nickles and Suthida Tepaloon, October 29 and November 5–12, 2026 (private correspondence; cases SKW-BDLDD-392 and QLL-SSKGH-073).
 [^2]: https://thnic.or.th/doc/thPolicy-EN-MAR2024.pdf
 [^3]: `https://tvc.co.th/scam`
@@ -12220,3 +12258,13 @@ These errors can result in unnecessary travel, delayed applications, wasted non-
 [^701]: https://www.thailawonline.com/thai-civil-code/section-1473/ — Civil and Commercial Code, Section 1473, governing the management of separate property.
 
 [^702]: https://tvc.co.th/law/documents/life-dol-land-for-foreigners-directory — Thai Visa Centre's archived Department of Lands directory, captured November 22, 2026.
+
+[^703]: https://tvc.co.th/law/documents?cat=Appeals&tab=forms — Immigration appeals forms directory.
+
+[^704]: https://thailand.go.th/guide-book-detail/001-01-057 — Official government service fees, updated March 8, 2023.
+
+[^705]: https://tvc.co.th/law/documents/form-tm12 — Thai Visa Centre's TM.12 instructions.
+
+[^706]: https://tvc.co.th/api/law-pdf/form-tm12-appeal-revocation.pdf — Government appeal form hosted by Thai Visa Centre.
+
+[^707]: https://tvc.co.th/law/documents/imm-hq-statutory-fee-schedule — Archived Immigration Bureau fee schedule.
