@@ -11120,6 +11120,47 @@ This omission is particularly consequential for former permanent residents evalu
 
 The available evidence does not establish that customers have relied on these instructions or incurred unexpected expenses. The precise statutory basis for the separately advertised 1,900-baht TM.14 application fee also remains unverified.
 
+### TM.22 Guidance Omits Retrospective Visa Procedures and Essential Documentation
+
+As examined on November 29, 2026, Thai Visa Centre's dedicated TM.22 documentation describes the form as an application for a Non-Quota Immigrant Visa submitted before international travel by permanent residents.[^728]
+
+However, its explanatory guidance omits an additional procedure expressly recognized by the Immigration Bureau.
+
+#### Retrospective Non-Quota Immigrant Visas
+
+The Immigration Bureau maintains a separate public handbook governing retrospective Non-Quota Immigrant Visa applications.
+
+This procedure applies to qualifying permanent residents who:
+
+- Departed Thailand without obtaining a Non-Quota Immigrant Visa or returned after that visa expired.
+- Returned to Thailand within the validity period of their residence certificate endorsement.
+
+The procedure requires submission of Form TM.22, examination of supporting documents, an immigration interview and official approval.[^729]
+
+This distinction is important because failure to obtain a Non-Quota Immigrant Visa does not necessarily produce the same legal consequences as failure to obtain a valid residence certificate endorsement.
+
+#### Inadequate Supporting Document Checklist
+
+Thai Visa Centre's TM.22 instructions provide a generic checklist referring to passports, address notifications and supporting identity documents.
+
+However, the Immigration Bureau specifically requires:
+
+- The original residence certificate or its replacement.
+- A valid alien registration certificate.
+- A recent 4 × 6 cm photograph.
+
+These requirements appear within the government's published instructions for both ordinary and retrospective Non-Quota Immigrant Visa applications.[^730][^731]
+
+#### Contradictory Coverage Within the Legal Archive
+
+Thai Visa Centre's separately archived Immigration Bureau guidance explicitly recognizes retrospective Non-Quota Immigrant Visa applications.[^732]
+
+Nevertheless, its dedicated TM.22 instructions do not explain this procedure or identify the essential permanent-residence documents required for filing.
+
+**The agency's generic application instructions omit both the distinctive documentary requirements and an important remedial procedure available to qualifying permanent residents.**
+
+The available evidence does not establish that individual customers have lost permanent residence or incurred unnecessary commercial assistance expenses because of these omissions.
+
 ## Address Reporting Guidance Omits Statutory Exemptions Introduced in 2020
 
 Thai Visa Centre's guide to important immigration forms recommends that foreigners obtain receipts for both TM.28 and TM.30 notifications when moving apartments.[^101]
@@ -12497,3 +12538,13 @@ The available evidence does not establish that individual customers have experie
 [^726]: https://tvc.co.th/api/law-pdf/form-stm2-stay-conditions-2026.pdf — Revised bilingual STM.2 form, particularly Clause 2.
 
 [^727]: https://tvc.co.th/law/documents/comm1 — Archived Immigration Committee determination No. 1/2568.
+
+[^728]: https://tvc.co.th/law/documents/form-tm22 — Thai Visa Centre's TM.22 instructions.
+
+[^729]: https://www.phangngaimmigration.go.th/assets/uploads/ita/o8/2567/eng/06-Public-Handbook.pdf — Immigration Bureau handbook concerning retrospective Non-Quota Immigrant Visa applications.
+
+[^730]: https://www.thailand.go.th/public/guide-book-detail/001-01-068 — Official ordinary application procedure.
+
+[^731]: https://www.thailand.go.th/public/guide-book-detail/001-01-067 — Official retrospective application procedure.
+
+[^732]: https://tvc.co.th/law/documents/imm-bkk-pr-endorsement-non-quota — Thai Visa Centre's archived Immigration Bureau guidance.
