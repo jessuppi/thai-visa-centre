@@ -272,6 +272,34 @@ The agency's financial arrangements with the recommended insurers, including pot
 
 The available evidence also does not establish that the disputed policy was purchased through Thai Visa Centre, that the insurer ultimately refused a refund, or that the agency itself was responsible for the reported amendment restrictions.
 
+## February 2022 Application Resubmissions and Government Processing Difficulties
+
+On February 3, 2022, Thai Visa Centre publicly explained its procedure for handling apparently corrupted Thailand Pass applications through its commercial TP.in.th service.[^12]
+
+The agency described resubmitting affected applications and coordinating their approval again, claiming that this approach allowed it to manage its customer workload successfully.
+
+Within the same discussion, the agency advertised guaranteed approvals starting at 3,000 baht.
+
+### Government Concerns About Duplicate Registrations
+
+On November 11, 2021, the Ministry of Foreign Affairs had identified repeated registrations and inconsistent information submitted for the same travelers as factors complicating application processing.[^20]
+
+The ministry also announced improvements allowing applicants to monitor existing applications and provide additional documentation without registering again.
+
+### Apparent Application Failure Did Not Necessarily Require Resubmission
+
+On February 7, 2022, a participant in the same discussion reported receiving approval for two separate registrations, including an earlier application that the government status interface had incorrectly indicated was not registered.[^12]
+
+This account illustrates how an apparent registration failure could occur even when an application remained in the government's processing system.
+
+### Historical Commercial Significance
+
+Thai Visa Centre's publicly described resubmission procedure provides additional context for the duplicate-application difficulties documented in the separate [AQ.in.th investigation](aq.in.th.md).
+
+**The agency marketed guaranteed approvals and paid intervention during government system disruptions, although apparent technical failures did not necessarily require additional submissions or commercial assistance.**
+
+The available evidence does not establish that the agency knowingly submitted unnecessary duplicate applications or contributed materially to government system disruptions.
+
 ## References
 
 [^1]: `https://tvc.co.th/scam`
@@ -301,3 +329,5 @@ The available evidence also does not establish that the disputed policy was purc
 [^18]: https://aseannow.com/topic/1258654-thailandpass/ — May 5–7, 2022, insurance recommendations, reported policy amendment restrictions and Thai Visa Centre's responses.
 
 [^19]: https://www.mfa.go.th/en/content/entry-measures-into-thailand-by-air-travel-0105202 — Ministry of Foreign Affairs, official entry requirements effective May 1, 2022.
+
+[^20]: https://mfa.go.th/th/content/weeklypressbriefing11112564 — Ministry of Foreign Affairs press briefing, November 11, 2021, concerning duplicate registrations and Thailand Pass system improvements.
