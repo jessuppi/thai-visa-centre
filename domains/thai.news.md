@@ -385,6 +385,44 @@ The distinction is particularly consequential because affected foreign nationals
 
 The available evidence does not establish whether any individual relied upon this incorrect guidance or suffered adverse immigration consequences.
 
+## November 2026 Newsroom Expansion and Unresolved AI Editorial Accountability
+
+As examined on November 29, 2026, THAI.NEWS advertises a newsroom comprising 25 Thai and foreign reporters and contributors based across several regions of Thailand.[^41]
+
+The publication provides individual author profiles containing professional biographies, geographic assignments, reporting specializations and article archives.
+
+However, the reviewed newsroom documentation does not clearly identify the senior editors responsible for supervising these contributors or independently verifying their published reporting.
+
+### Ambiguous AI Usage Disclosures
+
+THAI.NEWS acknowledges using automation and language technology for research, translation, information synthesis and editorial production.[^42]
+
+Its AI Usage Disclosure emphasizes editorial accountability but does not explicitly explain:
+
+- Whether complete articles may be generated automatically.
+- Whether every article receives individual human review before publication.
+- Whether published author identities represent individual journalists, pseudonyms or editorial personas.
+
+These distinctions are particularly relevant given the publication's detailed presentation of individual journalistic credentials.
+
+### Unsubstantiated Community Consensus
+
+A November 27, 2026 article concerning the suspension of Norse Atlantic Airways flights presents purported consensus among Reddit users regarding passenger compensation and airline operating costs.[^43]
+
+However, its supporting links lead to general Reddit search results rather than the individual discussions establishing those conclusions.
+
+The same article attributes specific aviation statistics to Aviation Week while linking to the publication's homepage rather than the relevant report.
+
+These practices conflict with THAI.NEWS's stated fact-checking methodology, which promises direct source attribution and clear distinctions between verified facts and community sentiment.[^44]
+
+### Editorial and Commercial Significance
+
+**The presentation of an extensive professional newsroom alongside increasingly automated publishing infrastructure warrants greater transparency concerning authorship, human supervision and source verification.**
+
+This is especially significant given THAI.NEWS's historical promotion of Thai Visa Centre and its associated commercial businesses.
+
+The available evidence does not establish that the advertised journalists are fictitious, that articles are published without human review or that reader contributions are artificially generated.
+
 ## References
 
 [^1]: `https://thai.news/news/thailand/how-to-select-a-trustworthy-visa-agency-in-thailand`
@@ -461,3 +499,11 @@ The available evidence does not establish whether any individual relied upon thi
 [^39]: https://tvc.co.th/law/documents/form-tm12 — Thai Visa Centre's TM.12 documentation.
 
 [^40]: https://phrae.immigration.go.th/wp-content/uploads/2024/06/Immigration_Act_B.E._2522.pdf — Immigration Act B.E. 2522, English translation hosted by Phrae Immigration, Sections 22 and 36.
+
+[^41]: https://thai.news/authors — Published newsroom directory, examined November 29, 2026.
+
+[^42]: https://thai.news/ai-policy — AI Usage Disclosure.
+
+[^43]: https://thai.news/news/tourism/norse-atlantic-suspends-flights-bankruptcy-warning-bangkok-phuket — November 27, 2026.
+
+[^44]: https://thai.news/fact-checking — Published Fact-Checking Methodology.
