@@ -258,6 +258,24 @@ These improvements are particularly relevant given the website's promotion of ma
 
 The available evidence does not establish that the article's unidentified sources or published reader experiences are fabricated.
 
+## Historical Domain Provenance and Unverified Editorial Continuity
+
+THAI.NEWS identifies asianewsnet.net as its previous publishing domain in its About statement.[^25]
+
+However, historical reporting published by The Daily Star on April 17, 2007, identifies asianewsnet.net as the website of Asia News Network, an international consortium established in 1999 comprising prominent Asian newspapers.[^26]
+
+Asia News Network continues operating through asianews.network.[^27]
+
+THAI.NEWS does not explain when or under what circumstances it acquired the former domain or whether any organizational relationship exists between the two publications.
+
+### Editorial Accountability
+
+The historical reputation of a domain should be distinguished from the editorial history and institutional credibility of its subsequent operators.
+
+Given THAI.NEWS's documented promotion of Thai Visa Centre and associated commercial services, clarification of its publishing history and ownership would help readers assess its claims of editorial independence.
+
+The available evidence does not establish an unauthorized domain acquisition, trademark infringement or institutional affiliation with Asia News Network.
+
 ## References
 
 [^1]: `https://thai.news/news/thailand/how-to-select-a-trustworthy-visa-agency-in-thailand`
@@ -302,3 +320,9 @@ The available evidence does not establish that the article's unidentified source
 [^23]: https://ltr.boi.go.th/page/visa-issuance-info.html — Official BOI visa issuance requirements.
 
 [^24]: https://thai.news/ownership — Ownership and Funding statement, examined November 28, 2026.
+
+[^25]: https://thai.news/about — About statement, Domain History section.
+
+[^26]: https://www.thedailystar.net/old-site/2007/04/17/d70417060984.htm — The Daily Star, April 17, 2007.
+
+[^27]: https://asianews.network/ — Asia News Network's current publishing website.
