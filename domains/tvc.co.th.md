@@ -11273,6 +11273,46 @@ Such misunderstandings could result in unnecessary departures, premature immigra
 
 The available evidence does not establish that individual customers have experienced these consequences.
 
+## O-X Retirement Visa Forms Omit Alternative Financial Qualifications and Continuing Obligations
+
+As examined on November 29, 2026, Thai Visa Centre's STM.5 documentation describes a mandatory 3-million-baht Thai bank deposit for applicants seeking the Non-Immigrant O-X retirement visa.[^733]
+
+However, its explanation fails to distinguish initial financial qualifications from subsequent balance-maintenance requirements.
+
+### Alternative Financial Qualifications
+
+The Immigration Bureau expressly recognizes two financial qualification methods for O-X applicants:
+
+- A fixed deposit of at least 3 million baht.
+- A fixed deposit of at least 1.8 million baht combined with annual income of at least 1.2 million baht.
+
+Applicants qualifying through the second method must accumulate the required 3-million-baht deposit within one year.[^734]
+
+The Royal Thai Embassy in London reaffirmed these requirements in its guidance updated November 26, 2026.[^735]
+
+### Continuing Financial and Immigration Obligations
+
+The official STM.5 form hosted by Thai Visa Centre identifies additional conditions concerning:
+
+- Minimum bank balances during the first and second years.
+- Restrictions on how withdrawn funds may be spent.
+- Termination of dependent immigration permissions when the principal applicant's permission terminates.
+- Annual examination of supporting documents and continuing eligibility.[^736]
+
+These requirements are not explained in the agency's accompanying STM.5 summary.
+
+Its dedicated TM.89 application instructions likewise provide a generic document checklist without identifying the specific financial qualifications.[^737]
+
+### Commercial Significance
+
+Thai Visa Centre's separately archived Ministry of Foreign Affairs guidance correctly identifies both financial qualification methods.[^738]
+
+**The agency's simplified forms documentation therefore omits an important initial qualification alternative while inadequately explaining the subsequent financial obligations applicable to O-X retirement visa holders.**
+
+The distinction is particularly relevant given the agency's commercial retirement visa and banking assistance services.
+
+The available evidence does not establish that applicants have made unnecessary deposits or incurred additional expenses because of these omissions.
+
 [^1]: Correspondence between Jesse Nickles and Suthida Tepaloon, October 29 and November 5–12, 2026 (private correspondence; cases SKW-BDLDD-392 and QLL-SSKGH-073).
 [^2]: https://thnic.or.th/doc/thPolicy-EN-MAR2024.pdf
 [^3]: `https://tvc.co.th/scam`
@@ -12548,3 +12588,15 @@ The available evidence does not establish that individual customers have experie
 [^731]: https://www.thailand.go.th/public/guide-book-detail/001-01-067 — Official retrospective application procedure.
 
 [^732]: https://tvc.co.th/law/documents/imm-bkk-pr-endorsement-non-quota — Thai Visa Centre's archived Immigration Bureau guidance.
+
+[^733]: https://tvc.co.th/th/law/documents/form-stm5 — Thai Visa Centre's STM.5 explanatory guidance.
+
+[^734]: https://bangkok.immigration.go.th/wp-content/uploads/2022C1_20.pdf — Immigration Division 1, official O-X qualifications and application requirements.
+
+[^735]: https://london.thaiembassy.org/en/page/non-o-x-visa-for-retirement — Royal Thai Embassy, updated November 26, 2026.
+
+[^736]: https://tvc.co.th/api/law-pdf/form-stm5-non-ox-conditions.pdf — Official bilingual STM.5 acknowledgement form.
+
+[^737]: https://tvc.co.th/law/documents/form-tm89 — Thai Visa Centre's TM.89 application instructions.
+
+[^738]: https://tvc.co.th/th/law/documents/mfa-consular-non-ox — Archived Ministry of Foreign Affairs guidance.
