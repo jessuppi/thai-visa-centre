@@ -153,6 +153,20 @@ As of November 2026, `dtv.in.th` correctly describes the DTV's multiple-entry va
 
 The article provides another example of THAI.NEWS directing readers seeking government immigration information toward commercially connected websites without identifying the underlying business relationship.
 
+### Contradiction With Published Editorial Corrections Policy
+
+As examined on November 28, 2026, THAI.NEWS maintains a Corrections Policy promising prompt correction of factual errors and outdated information, accompanied by publicly accessible revision histories.[^33]
+
+Nevertheless, its May 29, 2024 DTV article continues publishing incorrect restrictions concerning annual stays and visa expiration after two uses.[^8]
+
+Official consular guidance published on July 23, 2024, expressly confirms five-year multiple-entry validity and a permitted stay of 180 days per entry.[^11]
+
+No corresponding correction or revision history was visible on the examined article.
+
+The continued publication of these inaccuracies demonstrates a discrepancy between the publisher's stated editorial standards and its historical immigration coverage.
+
+The date on which the Corrections Policy was introduced remains unverified.
+
 ## Misleading Immigration Reporting Requirements and Commercial Assurances
 
 On October 18, 2025, THAI.NEWS published an article promoting AGENTS CO., LTD.'s paid immigration reporting service under its generic Editorial Team byline.[^5]
@@ -372,3 +386,5 @@ The available evidence does not establish common ownership or undisclosed financ
 [^31]: https://esimcard.in.th/en — Current commercial storefront and operator disclosures.
 
 [^32]: https://thai.news/news/thailand/interactive-platform-maps-out-thailands-thriving-cannabis-landscape — May 8, 2023.
+
+[^33]: https://thai.news/corrections — Published Corrections Policy, examined November 28, 2026.
