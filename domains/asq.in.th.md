@@ -402,6 +402,41 @@ The operator should update its commercial pricing information, qualify its devic
 
 The available evidence does not establish deliberate bait-and-switch advertising, improper refund refusals or actual customer losses.
 
+## November 2026 AI-Oriented Distribution of Republished Community Discussions
+
+As examined on November 29, 2026, Ask Thailand advertises an expanded technical infrastructure providing programmatic access to more than 79,430 immigration and expatriate discussion threads.[^35]
+
+The published documentation identifies several distribution mechanisms:
+
+- A Model Context Protocol (MCP) server.
+- Full-text search interfaces.
+- Markdown and JSON representations of discussions.
+- Structured access to historical comments and threaded replies.
+- Machine-readable citations for individual contributions.
+- Dedicated content discovery documentation for AI systems.
+
+### Expanded Distribution of Community Contributions
+
+These developments extend the platform's activities beyond the republication and search-engine indexing of historical Facebook discussions.
+
+Third-party applications are now encouraged to retrieve and process community contributions through dedicated programmatic interfaces.
+
+However, the operator's published Privacy Policy, last updated July 16, 2024, does not specifically explain this additional distribution mechanism or the corresponding treatment of historical community contributions.[^4]
+
+This omission is particularly significant given the previously documented republication of discussions involving sensitive personal information.
+
+### Commercial and Editorial Significance
+
+**Thai Visa Centre now maintains an AI-oriented information resource built partly upon historical community contributions, while simultaneously promoting its own immigration services and associated commercial businesses.**
+
+This infrastructure creates opportunities for both community-generated advice and commercially influenced editorial summaries to be incorporated into third-party AI responses.
+
+Technical citation capabilities establish the location of published statements but do not independently establish their accuracy, authenticity or editorial independence.
+
+The available evidence does not establish unauthorized AI training, unlawful data transfers or deliberate manipulation of AI-generated recommendations.
+
+Nevertheless, the expansion warrants scrutiny of contributor permissions, personal-data safeguards and the distinction between original community discussions and commercially controlled editorial content.
+
 ## References
 
 - `https://asq.in.th/policy/terms-and-conditions`
@@ -467,3 +502,5 @@ The available evidence does not establish deliberate bait-and-switch advertising
 [^33]: https://news.samsung.com/global/introducing-the-samsung-galaxy-s20-change-the-way-you-experience-the-world — Samsung's official Galaxy S20 specifications and eSIM availability restrictions.
 
 [^34]: https://asq.in.th/policy/terms-and-conditions — Terms & Conditions identifying AGENTS CO., LTD. as the operator.
+
+[^35]: https://asq.in.th/mcp-docs — Ask Thailand's published MCP and programmatic access documentation, examined November 29, 2026.
