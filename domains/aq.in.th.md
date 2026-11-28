@@ -327,6 +327,22 @@ The policy retains `contact@aq.in.th` as its contact address.
 
 However, this later document does not establish which privacy disclosures or marketing-consent arrangements applied to AQ.in.th customers during 2021 and 2022.
 
+### November 2026 Acknowledgment of Quarantine Customer Conversion
+
+As of November 29, 2026, Thai Visa Centre's homepage claimed that its pandemic-era ASQ accommodation service handled more than 250,000 requests, expressly acknowledging that:
+
+> many of those users later became visa clients too.[^22]
+
+This statement provides additional commercial context for the unsolicited immigration marketing reported by quarantine customers in October 2021 and May 2022.[^7][^15]
+
+The company's acknowledgment is particularly significant when examined alongside its February 2022 promise to remove customer information within 14 days of hotel checkout.[^13]
+
+**Thai Visa Centre now publicly identifies its historical quarantine-booking platform as a source of customers for its immigration business.**
+
+The company does not quantify how many users became visa clients or explain whether their conversion resulted from voluntary inquiries, targeted marketing using historical booking information, or other referral arrangements.
+
+The acknowledgment corroborates the commercial relationship described in historical customer complaints but does not independently establish unauthorized data retention or processing.
+
 ### Unresolved Commercial Use of Historical Customer Records
 
 The documented accounts raise questions about whether information obtained through quarantine accommodation bookings was incorporated into a broader immigration-services marketing database.
@@ -553,3 +569,5 @@ The available evidence does not establish that AQ.in.th or the hotel improperly 
 [^20]: https://www.tatnews.org/2022/04/thailand-lifts-rt-pcr-testing-requirement-for-international-arrivals-from-1-may-2022/ — Tourism Authority of Thailand, April 22, 2022.
 
 [^21]: https://aseannow.com/topic/1224249-sandbox-model/ — Thai Visa Centre's July 16, 2021 explanation of direct hotel payments.
+
+[^22]: `https://tvc.co.th/` — Homepage, Our Promise section, examined November 29, 2026.
