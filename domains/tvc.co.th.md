@@ -11043,6 +11043,48 @@ The incorrect TM.12 guidance has also appeared within THAI.NEWS editorial covera
 
 The available evidence does not establish that applicants have missed appeal deadlines or suffered adverse immigration consequences because of these instructions.
 
+## Permanent-Residence Forms Archive Misstates Replacement and Departure Procedures
+
+As examined on November 29, 2026, Thai Visa Centre's legal archive contains misleading instructions concerning the maintenance of permanent-residence documentation and the preservation of residency during international travel.
+
+### Confusing Residence Certificate Replacement With Initial Approval
+
+Thai Visa Centre's TM.18 documentation identifies the form as applicable both to newly approved permanent residents and existing residents whose residence certificate booklets have no remaining blank pages.[^708]
+
+The page identifies the applicable government charge as the statutory permanent-residence approval fee.
+
+However, the Immigration Bureau establishes different procedures for initial issuance and subsequent replacement:
+
+| Procedure | Application form | Government fee |
+| --- | --- | ---: |
+| Initial residence certificate issuance (TM.16) | TM.18 | 95,700 or 191,400 baht |
+| Replacement of a full or damaged certificate (TM.17) | TM.20 | 1,900 baht |
+
+The government's published instructions explicitly identify TM.20 as the application form for replacing a residence certificate with no remaining blank pages.[^709][^710]
+
+Thai Visa Centre's instructions therefore associate an ordinary document replacement procedure with a substantially more expensive initial residence approval process.
+
+### Misleading Airport Departure Instructions
+
+Thai Visa Centre's TM.13 documentation advises permanent residents that they may obtain their residence certificate endorsement at an international airport re-entry desk.[^711]
+
+Its checklist also omits two essential documents:
+
+- The original residence certificate or its replacement.
+- A valid alien registration certificate.
+
+Both documents are expressly required under the Immigration Bureau's published instructions, which direct applicants to the Residence Certificate Division in Bangkok or an appropriate provincial immigration office.[^712]
+
+The official instructions do not identify international airport re-entry desks as an application channel for this procedure.
+
+### Commercial and Legal Significance
+
+**Thai Visa Centre continues publishing instructions that confuse ordinary temporary-stay immigration procedures with the distinct legal requirements applicable to permanent residents.**
+
+These discrepancies reinforce the previously documented concerns regarding the agency's permanent-residency travel guidance.
+
+The available evidence does not establish that customers have paid excessive replacement fees, been refused endorsements at airports, or lost permanent residence after relying on these instructions.
+
 [^1]: Correspondence between Jesse Nickles and Suthida Tepaloon, October 29 and November 5–12, 2026 (private correspondence; cases SKW-BDLDD-392 and QLL-SSKGH-073).
 [^2]: https://thnic.or.th/doc/thPolicy-EN-MAR2024.pdf
 [^3]: `https://tvc.co.th/scam`
@@ -12268,3 +12310,13 @@ The available evidence does not establish that applicants have missed appeal dea
 [^706]: https://tvc.co.th/api/law-pdf/form-tm12-appeal-revocation.pdf — Government appeal form hosted by Thai Visa Centre.
 
 [^707]: https://tvc.co.th/law/documents/imm-hq-statutory-fee-schedule — Archived Immigration Bureau fee schedule.
+
+[^708]: https://tvc.co.th/law/documents/form-tm18 — Thai Visa Centre's residence certificate application instructions.
+
+[^709]: https://thailand.go.th/public/guide-book-detail/001-0-063 — Official residence certificate replacement procedure.
+
+[^710]: https://thailand.go.th/public/issue-focus-detail/001-01-066 — Official initial residence certificate issuance procedure.
+
+[^711]: https://tvc.co.th/law/documents/form-tm13 — Thai Visa Centre's permanent-residence departure endorsement instructions.
+
+[^712]: https://thailand.go.th/public/visit-thailand-detail/001_01_085 — Official Immigration Bureau endorsement procedure.
