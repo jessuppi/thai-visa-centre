@@ -104,6 +104,44 @@ WEED.TH should reconcile its promotional material with its more detailed prescri
 
 The available evidence does not establish that WEED.TH has issued invalid prescriptions or that participating dispensaries have improperly accepted digital copies.
 
+## Medical Confidentiality Assurances and Inadequate Privacy Disclosures
+
+As examined on November 29, 2026, WEED.TH's medical prescription platform advertises a confidential consultation process in which access to patients' sensitive medical information is restricted to licensed medical practitioners.[^8]
+
+The application process involves medical questionnaires, identity information and video responses submitted through a telemedicine system.[^6]
+
+However, the company's published legal policies do not adequately reflect the sensitive nature of these activities.
+
+### Repurposed Travel Industry Data Protection Policy
+
+WEED.TH's Data Protection Policy describes its corporate responsibilities as arising from business activities centered on travel and accommodation.[^15]
+
+This language is substantially similar to policies used elsewhere within the commercial network associated with Thai Visa Centre.
+
+The policy does not specifically address medical confidentiality, patient records or the division of data protection responsibilities between WEED.TH and participating healthcare professionals.
+
+### Commercial Processing Versus Medical Confidentiality
+
+The prescription platform's Privacy Policy identifies ordinary account, contact and demographic information among its collection categories.[^16]
+
+It also permits various commercial uses, including product updates, customer feedback and testimonials, without expressly distinguishing medical records from other customer information.
+
+The policy does not identify a specific retention period for medical questionnaires, consultation videos or prescription records.
+
+### Enhanced Statutory Protection for Medical Information
+
+Sections 23 and 26 of Thailand's Personal Data Protection Act establish disclosure obligations and additional safeguards applicable to sensitive health information.[^17]
+
+Medical processing may qualify for statutory exceptions to explicit consent requirements, subject to applicable conditions. These exceptions do not automatically authorize unrelated commercial processing.
+
+### Commercial Accountability
+
+**WEED.TH advertises specialized medical confidentiality while publishing generic commercial privacy policies that retain language associated with the travel industry.**
+
+The company should clearly distinguish medical records from ordinary customer information, identify the responsible healthcare data controllers and explain the applicable retention periods and restrictions on commercial reuse.
+
+The available evidence does not establish that medical information has been disclosed to marketing partners, shared with Thai Visa Centre or accessed by unauthorized personnel.
+
 ## References
 
 [^1]: https://www.dataforthai.com/company/0115566005267/
@@ -123,3 +161,9 @@ The available evidence does not establish that WEED.TH has issued invalid prescr
 [^13]: https://www.chiangmaihealth.go.th/document/251002175939036533.pdf — Department of Thai Traditional and Alternative Medicine, September 2025 regulatory guidance, page 2, concerning original prescription retention.
 
 [^14]: https://card.weed.th/law/patient-buy — WEED.TH's legal archive explaining original prescriptions and subsequent digital copies.
+
+[^15]: https://card.weed.th/policy/data-protection — Published Data Protection Policy.
+
+[^16]: https://card.weed.th/policy/privacy — Medical prescription platform Privacy Policy.
+
+[^17]: https://library.siam-legal.com/thai-law/personal-data-collection-sections-22-26/ — Thailand's Personal Data Protection Act, particularly Sections 23 and 26.
