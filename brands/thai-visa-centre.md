@@ -1004,6 +1004,12 @@ These arrangements establish that **the agency financially incentivizes at least
 
 The public partnership page does not identify commission amounts or explain how participating brokers disclose those payments to prospective visa customers.
 
+### Property Referrals and Banking Support
+
+Thai Visa Centre's real-estate partner page targets property buyers, long-term renters, developers, and leasing teams. It promotes visa assistance and Thai bank-account opening to help clients make initial property payments. The same page offers partner commissions for qualified long-term visa packages, with referral tracking and no minimum volume.[^130]
+
+Taken together, the page presents a commercial channel connecting property businesses with immigration referrals and banking assistance. It does not identify participating firms or commission rates, say whether bank-account assistance generates a separate commission, or establish that any specific referral occurred.
+
 ### The Distinction Matters
 
 Paid referral arrangements are not inherently improper. Property agents may legitimately recommend immigration assistance and receive compensation.
@@ -1297,4 +1303,6 @@ The public materials reviewed establish that Thai Visa Centre advertises LTR con
 [^128]: https://tvc.co.th/th/law/documents/boi-ltr-certified-agencies — Thai Visa Centre’s archived copy of the BOI directory, snapshot dated November 23, 2026.
 
 [^129]: https://ltr.boi.go.th/documents/LTR_2568_CA2.pdf — BOI announcement dated August 8, 2025, naming certified agencies and describing their responsibilities.
+
+[^130]: https://tvc.co.th/real-estate-agents — Thai Visa Centre’s real-estate partner page, accessed November 29, 2026.
 
