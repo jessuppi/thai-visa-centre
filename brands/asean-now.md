@@ -227,6 +227,24 @@ This provides additional commercial context for the previously documented discus
 
 The advertisement does not independently establish that Thai Visa Centre circumvents financial requirements, makes improper payments, or obtains immigration approvals unlawfully.
 
+## February 2021: Commercial Sponsorship Invoked as Evidence of Legality
+
+On February 27, 2021, during a ThaiVisa.com discussion titled *Dealing with Extortion*, forum contributor DrJack54 responded to concerns about immigration-related bribery by stating:
+
+> If it's illegal why do agent companies operate all over Thailand and in fact some are thaivisa sponsors.
+
+Another participant subsequently shared The Nation's August 2020 report concerning the police investigation involving Thai Visa Centre.
+
+DrJack54 dismissed the report and recommended evaluating agencies through their historical track records and customer reviews.[^20]
+
+### Commercial Significance
+
+**The existence of commercial sponsorship was invoked as evidence of the legitimacy of immigration-agent practices, despite sponsorship not constituting government authorization or legal accreditation.**
+
+This exchange predates the same contributor's subsequently documented immigration advice and favorable Thai Visa Centre recommendations as an ASEAN NOW global moderator.
+
+The surviving discussion does not establish that DrJack54 held moderation authority in February 2021, received compensation from immigration agencies, or had any financial relationship with Thai Visa Centre.
+
 ## References
 
 [^1]: https://thethaiger.com/news/national/aseannow-joins-the-thaiger-in-strategic-acquisition-to-expand-digital-reach-in-thailand
@@ -258,3 +276,5 @@ The advertisement does not independently establish that Thai Visa Centre circumv
 [^18]: https://aseannow.com/topic/4922-the-bear-pit-and-new-forum-rules/ — January 4–5, 2004, original administrative announcement and subsequent discussion.
 
 [^19]: https://aseannow.com/topic/241750-goodbye-to-a-one-nice-forum/page/2/ — February 10, 2009, community objections concerning preferential treatment of advertisers.
+
+[^20]: https://aseannow.com/topic/1207676-dealing-with-extortion/page/2/ — February 27, 2021, discussion concerning immigration-related bribery, commercial sponsorship and the Thai Visa Centre police investigation.
