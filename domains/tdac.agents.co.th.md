@@ -128,6 +128,16 @@ The available evidence does not establish that AGENTS provides unauthorized immi
 
 The company's commercial comparison is significant because it promotes fast-track availability as a measure of service superiority without explaining the regulatory distinctions highlighted by its associated media platforms.
 
+## Forum Account of Individualized Airport Entry Quotes (July 2025)
+
+In a July 23, 2025 ASEAN NOW discussion, Global Moderator BrandonJT described a paid airport-entry service in which the provider would request every page of a traveler’s passport, send the details to airport contacts for review, and provide a price. BrandonJT said that, if the traveler accepted, an immigration officer would meet them and escort them to a counter. In the same post, BrandonJT directed readers to Thai Visa Centre’s TDAC application and told them to select the VIP/Fast Track option.[^31]
+
+On July 24, another moderator, DrJack54, wrote that the price depended on a traveler’s history and estimated approximately 4,000–5,000 baht for the original poster.[^31]
+
+These are forum participants’ descriptions, not independently verified accounts. The thread does not establish that Thai Visa Centre operated the described airport-contact process, that an immigration officer participated in any particular customer’s case, or that entry was guaranteed. However, it publicly connects Thai Visa Centre’s VIP/Fast Track option with a claimed passport-review and individualized-quotation process, which is more specific than the general airport-assistance descriptions reviewed above.
+
+[^31]: https://aseannow.com/topic/1367646-cant-apply-for-dtv-yet-what-are-my-best-options-to-stay-here/ — ASEAN NOW discussion, July 23–25, 2025; see the posts by BrandonJT and DrJack54.
+
 ## Omitted Government Assistance and Contradictory Group Submission Limits
 
 As examined on November 26, 2026, AGENTS CO., LTD.'s commercial TDAC guide contains incomplete information concerning government assistance, reporting exemptions, and the capabilities of its own submission platform.[^17]
