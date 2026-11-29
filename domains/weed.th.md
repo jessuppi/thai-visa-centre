@@ -142,6 +142,26 @@ The company should clearly distinguish medical records from ordinary customer in
 
 The available evidence does not establish that medical information has been disclosed to marketing partners, shared with Thai Visa Centre or accessed by unauthorized personnel.
 
+## Inconsistent Medical Consultation Refund Protections
+
+WEED.TH's patient-facing prescription platform expressly states that appointment and prescription-processing fees are refunded when a medical professional declines to approve a patient.[^6][^8]
+
+However, the same company's eRx remote consultation platform publishes different refund conditions.[^18]
+
+Its Refund Policy, dated June 20, 2025, establishes that consultation fees become non-refundable following a completed consultation resulting in a medical opinion or prescription.
+
+The policy also excludes refunds for identity verification fees once the verification process has commenced.
+
+### Commercial Accountability
+
+**The same registered company publishes materially different refund protections across its medical consultation platforms.**
+
+This distinction is particularly significant for patients accessing medical consultations through participating cannabis dispensaries rather than directly through WEED.TH's consumer-facing website.
+
+The company should clarify which refund conditions govern dispensary-assisted applications and whether unsuccessful applicants remain responsible for consultation or identity verification charges.
+
+The published documents establish differing contractual protections but do not establish that the company has improperly refused any particular refund.
+
 ## References
 
 [^1]: https://www.dataforthai.com/company/0115566005267/
@@ -167,3 +187,5 @@ The available evidence does not establish that medical information has been disc
 [^16]: https://card.weed.th/policy/privacy — Medical prescription platform Privacy Policy.
 
 [^17]: https://library.siam-legal.com/thai-law/personal-data-collection-sections-22-26/ — Thailand's Personal Data Protection Act, particularly Sections 23 and 26.
+
+[^18]: https://erx.weed.th/policy/refund — eRx Remote Consultation Service Refund Policy, updated June 20, 2025, examined November 29, 2026.
