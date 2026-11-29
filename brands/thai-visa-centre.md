@@ -1067,6 +1067,22 @@ Customers purchasing domestic immigration assistance should be able to determine
 
 The historical advertisements do not establish that the same contractual guarantees remain in force today. The available evidence also does not establish that the agency has improperly withheld particular customer refunds.
 
+## Retirement Visa Promotion Through Gaming and Expatriate Lifestyle Websites
+
+As examined on November 29, 2026, the PapaThaiGG expatriate lifestyle website promotes Thai Visa Centre as its recommended immigration services partner.
+
+Its retirement visa guide explicitly states:
+
+> 800,000 baht in a bank not required.
+
+The recommendation appears alongside Thai Visa Centre's contact information, website link and LINE QR code.[^121]
+
+Although Thailand's retirement extension requirements provide alternative income-based and combined financial qualification methods, the recommendation does not explain which alternative requirements customers must satisfy when using the agency.[^64]
+
+This provides another example of Thai Visa Centre's services being promoted through external lifestyle publications emphasizing relief from ordinary immigration financial requirements.
+
+The available evidence does not establish a formal commercial partnership, referral compensation or unlawful immigration processing.
+
 ## References
 
 [^1]: `https://aseannow.com/topic/1359413-fake-tdac-website-emerges-as-new-system-debuts-in-thailand/`
@@ -1231,3 +1247,5 @@ The historical advertisements do not establish that the same contractual guarant
 [^119]: https://developers.line.biz/en/docs/messaging-api/receiving-messages/ — Official documentation concerning retrieval and expiration of submitted content.
 
 [^120]: https://help2.line.me/official_account_th/android/pc?contentId=200001087&lang=en — LINE Thailand's Official Account chat-history retention and download provisions.
+
+[^121]: https://papathaigg.com/expat.html — Retirement Visa Roadmap, examined November 29, 2026.
