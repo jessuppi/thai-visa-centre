@@ -306,6 +306,29 @@ The publishers should distinguish review-source verification from verification o
 
 The available evidence does not establish that the review was fabricated, commissioned by Thai Visa Centre or intentionally retained to manipulate its aggregate rating.
 
+## Separate Trustpilot Profiles and Inconsistent Reputation Statistics
+
+As examined on November 29, 2026, Thai Visa Centre maintained separate claimed Trustpilot profiles associated with two domains:
+
+| Domain | TrustScore | Reviews |
+| --- | ---: | ---: |
+| tvc.co.th | 4.9 | 582 |
+| tvc.in.th | 3.2 | 7 |
+
+Both domains direct visitors to the same commercial immigration website.[^19][^20]
+
+Trustpilot identifies the primary tvc.co.th profile as having previously incorporated reviews from other profiles through its merging procedure.
+
+However, the tvc.in.th profile remains separate.
+
+Trustpilot expressly permits businesses operating multiple domains that redirect to the same website to request consolidation of their review profiles.[^21]
+
+### Commercial Significance
+
+The existence of separate review profiles complicates comprehensive assessments of Thai Visa Centre's customer reputation.
+
+The available evidence does not establish deliberate review segregation, selective merging or manipulation of TrustScore calculations.
+
 ## References
 
 [^1]: `https://www.thaivisacentrereviews.com/`
@@ -337,3 +360,9 @@ The available evidence does not establish that the review was fabricated, commis
 [^17]: https://support.google.com/contributionpolicy/answer/7400114 — Google's official restrictions concerning fake engagement and misleading reviews.
 
 [^18]: https://tvc.co.th/reviews?page=8 — Thai Visa Centre's verified review archive, examined November 28, 2026. Pagination may change as additional reviews are published.
+
+[^19]: https://www.trustpilot.com/review/tvc.co.th
+
+[^20]: https://www.trustpilot.com/review/tvc.in.th
+
+[^21]: https://help.trustpilot.com/s/article/Why-are-some-business-profiles-and-reviews-marked-Merged?language=en_US
