@@ -306,7 +306,7 @@ The publishers should distinguish review-source verification from verification o
 
 The available evidence does not establish that the review was fabricated, commissioned by Thai Visa Centre or intentionally retained to manipulate its aggregate rating.
 
-## Separate Trustpilot Profiles and Inconsistent Reputation Statistics
+## Separate Trustpilot Profiles
 
 As examined on November 29, 2026, Thai Visa Centre maintained separate claimed Trustpilot profiles associated with two domains:
 
