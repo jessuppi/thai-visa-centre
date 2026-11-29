@@ -1099,6 +1099,15 @@ The agency's stated approach involved screening prospective customers for their 
 
 However, the response does not identify the insurer, explain the policy's coverage, disclose potential commissions or establish why insurance is necessary for banking assistance.
 
+
+### Current Banking Service Fees and Unresolved Insurance Requirement
+
+As reviewed on November 29, 2026, Thai Visa Centre’s current “Retirement Bank Services” page advertises bank-account-opening assistance for retirement visa holders facing account-opening difficulties. It says staff accompany customers to the bank and coordinate the process. The page lists TVC service fees of 7,000 or 8,000 baht, with documentation, bank coordination, and appointment assistance included. It also lists a 15,000-baht retirement-extension service and a 7,000-baht optional bank-account-opening add-on.[^131]
+
+The page does not mention the approximately 5,900-baht insurance purchase attributed to Thai Visa Centre in a March 2025 public discussion.[^122][^131] The available materials therefore do not establish whether that insurance requirement still applies to the current service, is included in its listed fee, or no longer applies. The current page also does not identify a bank or describe any bank’s role in approving an account.
+
+[^131]: `https://tvc.co.th/retirement-bank-services` — Thai Visa Centre, “Retirement Bank Services - Bangkok,” examined November 29, 2026.
+
 ### Financial Consumer Protection
 
 The Bank of Thailand's published consumer rights guidance emphasizes customers' freedom to select financial products independently, including opening deposit accounts without purchasing life insurance distributed by their financial institution.[^123]
