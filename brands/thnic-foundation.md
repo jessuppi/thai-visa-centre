@@ -142,6 +142,28 @@ Although the conference primarily addressed the protection of children and young
 
 The recommendations do not constitute binding domain registration rules or establish that THNIC was legally obligated to suspend the reported domains.
 
+## September 2025 Safe Web Forum and Domain Credibility Assurances
+
+On September 13, 2025, the THNIC Foundation co-hosted the Thailand Safe Web Forum alongside the Thai Webmaster and Online Media Association and the Online News Producers Association.
+
+The panel included representatives of the Foundation and the Technology Crime Suppression Division (TCSD).[^15]
+
+Discussing fraudulent websites, THNIC executive director Dr. Pensri Arunwatanamongkol described choosing a Thai domain as choosing a "stamp of credibility" that helps users distinguish legitimate websites from fraudulent ones.
+
+She also recommended greater adoption of .go.th domains by government agencies.
+
+### Relevance to Previously Reported Immigration Websites
+
+The conference occurred several months after complaints concerning Thai Visa Centre's immigration-related domains had been submitted to THNIC and TCSD.[^3]
+
+These complaints concerned privately operated websites resembling government immigration services, potentially misleading commercial representations and the collection of sensitive traveler information.
+
+**By publicly encouraging consumers to associate Thai domain registrations with credibility, the Foundation increases the importance of consistent registrant verification and effective abuse investigations.**
+
+Domain-holder verification alone does not establish the legitimacy of advertised services or authorization to represent a government program.
+
+The available evidence does not establish whether the conference participants discussed Thai Visa Centre or examined the previously submitted complaints.
+
 [^1]: https://thnic.or.th/en/registryregistrar-eng/
 [^2]: https://thnic.or.th/doc/thPolicy-EN-MAR2024.pdf
 [^3]: THNIC correspondence, April 13–18, 2025 and October 21–November 12, 2026 (private correspondence; cases QWK-ZGJNX-001, VRK-ZLCQS-392, SKW-BDLDD-392, and QLL-SSKGH-073).
@@ -160,3 +182,5 @@ The recommendations do not constitute binding domain registration rules or estab
 [^13]: https://thnic.or.th/en/news-mou-dct-2/ — THNIC Foundation, April 5, 2023, announcement concerning its partnership with the Digital Council of Thailand.
 
 [^14]: https://thnic.or.th/en/news-stop-cyberbullying-day-2025_/ — THNIC Foundation, June 19, 2025, *THNIC Joins Efforts to Stop Online Bullying in Age of AI*.
+
+[^15]: https://thnic.or.th/en/news-thailand-safe-web-forum_/ — THNIC Foundation, September 19, 2025, reporting on the September 13 Thailand Safe Web Forum.
