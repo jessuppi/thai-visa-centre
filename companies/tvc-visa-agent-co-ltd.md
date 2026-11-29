@@ -18,6 +18,16 @@ Thai Visa Centre's own website identifies its physical visa operation as **Thai 
 
 No Thai company registered under the exact legal name Thai Visa Centre has been identified in this investigation.
 
+### The Domain Suffix Does Not Identify the Visa-Service Counterparty
+
+On its public `/scam` page, Thai Visa Centre says `.co.th` domains are issued only to legally recognized entities after verification of Department of Business Development documentation. It presents an active `.co.th` domain as independent confirmation that an entity is legally recognized under Thai law.[^10]
+
+THNIC's published rules list several `.co.th` eligibility bases, including Thai-registered trademark owners and foreign business or trademark owners using authorized representatives. THNIC's category overview also lists VAT-registered persons or entities and state enterprises.[^11][^12] The suffix alone therefore does not reveal which eligibility basis was used or identify the legal entity responsible for services advertised through the domain.
+
+That distinction matters here: the corporate record identifies **TVC. Visa Agent Co., Ltd.** as a registered company, while the published customer Terms & Conditions name only **“THAI VISA CENTRE”** and do not identify that company as the contracting party.[^1][^4]
+
+These sources do not show that either domain was registered improperly. They show that the domain suffix alone does not resolve the separate question of which legal entity accepts responsibility for the visa services.
+
 ## Unidentified Contracting Company
 
 The Terms & Conditions published on `tvc.co.th`, updated February 9, 2025, explicitly describe the agreement as a legally binding contract between customers and **"THAI VISA CENTRE."**[^4]
@@ -142,6 +152,9 @@ This differs from the company’s broad registered business category for commiss
 [^8]: https://mdes.go.th/law/detail/1905-Personal-Data-Protection-Act--B-E--2562--2019- — Ministry of Digital Economy and Society, unofficial English translation of the Personal Data Protection Act B.E. 2562 (2019), particularly Sections 23, 25 and 32.
 
 [^9]: https://data.creden.co/company/general/0115563017485 — Company profile citing Department of Business Development data; reviewed November 29, 2026.
+[^10]: https://tvc.co.th/scam — Thai Visa Centre, “Clarification on Company Registration and Domain Verification,” examined November 29, 2026.
+[^11]: https://thnic.or.th/doc/thPolicy-EN-MAR2024.pdf — THNIC, *Policy .th and .ไทย*, revised March 2024, Section 5.3.2.2.
+[^12]: https://thnic.or.th/en/domain-name/ — THNIC Foundation, .co.th domain-category eligibility overview, accessed November 29, 2026.
 
 ### Additional Sources
 
