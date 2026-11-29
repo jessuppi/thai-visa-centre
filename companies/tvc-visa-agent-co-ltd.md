@@ -124,6 +124,12 @@ On November 10, THNIC maintained that the domain complied with registration requ
 
 The correspondence is documented in the [tvc.co.th domain investigation](../domains/tvc.co.th.md).
 
+## Latest Filed Business Classification
+
+Public company-record services report that TVC. Visa Agent Co., Ltd.’s latest filed business category is **73101: advertising agency activities**. The business description associated with that filing refers to digital advertising, document services, translation, and agency services.[^9]
+
+This differs from the company’s broad registered business category for commission-agent services described above. The filing description does not identify the company’s revenue sources or establish whether it provided visa services, held any particular licence, or acted improperly. It documents the business category and description reported in its latest filing.
+
 ## References
 
 [^1]: https://www.dataforthai.com/company/0115563017485/
@@ -134,6 +140,8 @@ The correspondence is documented in the [tvc.co.th domain investigation](../doma
 [^6]: `https://tvc.co.th/policy/data-protection`
 [^7]: `https://tvc.co.th/policy/refund`
 [^8]: https://mdes.go.th/law/detail/1905-Personal-Data-Protection-Act--B-E--2562--2019- — Ministry of Digital Economy and Society, unofficial English translation of the Personal Data Protection Act B.E. 2562 (2019), particularly Sections 23, 25 and 32.
+
+[^9]: https://data.creden.co/company/general/0115563017485 — Company profile citing Department of Business Development data; reviewed November 29, 2026.
 
 ### Additional Sources
 
