@@ -747,6 +747,22 @@ These classifications appear alongside the original customer testimonials.[^49][
 
 The United States K-1 fiancé visa is distinct from Thailand's marriage-based immigration arrangements. Similarly, Thailand Privilege membership and the Long-Term Resident visa are separate immigration programs.
 
+### Disputed Tourism Reviews Classified as Immigration Experiences
+
+The directory's Discover Thailand profile provides another example of unreliable review analysis.[^58]
+
+Several testimonials concerning sightseeing, airport transfers and holiday itineraries are classified as Visa Consultation reviews.
+
+More significantly, a one-star complaint concerning a speedboat excursion in Ang Thong National Marine Park receives the same immigration-service classification.
+
+Discover Thailand's published response disputes the attribution of the booking, stating that it could not locate the customer's reservation or payment and suggesting that another similarly named operator may have supplied the service.
+
+Despite this unresolved attribution dispute, the review remains displayed within the directory's immigration agency profile.
+
+**The directory's claim to verify genuine immigration customer experiences is undermined by its inclusion and classification of unrelated tourism reviews, including a disputed customer relationship.**
+
+The underlying excursion complaint remains unverified. The documented concern relates to the directory's review-verification methodology rather than misconduct by Discover Thailand.
+
 ### General Ratings Presented Alongside Specialist Recommendations
 
 The directory's individual visa guides recommend agencies as specialists while displaying general UserScore ratings and aggregate review totals.[^23][^51]
@@ -939,3 +955,5 @@ The available evidence does not establish that any applicant has incurred unnece
 [^56]: https://osos.boi.go.th/s/faq-group/10/Cancelling-Visa--Work-permit/ — Official BOI guidance distinguishing employment and immigration requirements.
 
 [^57]: https://kamphaengphet.immigration.go.th/wp-content/uploads/2025/04/คำสั่ง-สตม.-ที่-12.68-เรื่อง-การอนุญาตให้คนต่าง.pdf — Immigration Bureau Order 12/2568, January 23, 2025, Annex A.
+
+[^58]: https://thaivisareviews.com/agency/discover-thailand — Indexed agency profile and published customer responses examined November 29, 2026.
