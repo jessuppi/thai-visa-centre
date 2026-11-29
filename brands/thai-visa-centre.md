@@ -1083,6 +1083,24 @@ This provides another example of Thai Visa Centre's services being promoted thro
 
 The available evidence does not establish a formal commercial partnership, referral compensation or unlawful immigration processing.
 
+## Mandatory Insurance Purchases for Banking Assistance
+
+A community discussion dated March 28, 2025, archived on Ask Thailand, contains a response attributed to Thai Visa Centre acknowledging that its banking assistance requires customers to purchase an insurance package costing approximately 5,900 baht.[^122]
+
+The response also acknowledges increasing scrutiny of bank branches following fraudulent account activity.
+
+The agency's stated approach involved screening prospective customers for their intention to remain in Thailand long-term, alongside the required insurance purchase.
+
+However, the response does not identify the insurer, explain the policy's coverage, disclose potential commissions or establish why insurance is necessary for banking assistance.
+
+### Financial Consumer Protection
+
+The Bank of Thailand's published consumer rights guidance emphasizes customers' freedom to select financial products independently, including opening deposit accounts without purchasing life insurance distributed by their financial institution.[^123]
+
+Although this guidance addresses financial institutions rather than immigration intermediaries directly, the agency's stated insurance purchase requirement raises questions concerning commercial incentives and bundled financial services.
+
+The available evidence does not establish whether the insurance requirement originated with Thai Visa Centre, its banking partners or another intermediary.
+
 ## References
 
 [^1]: `https://aseannow.com/topic/1359413-fake-tdac-website-emerges-as-new-system-debuts-in-thailand/`
@@ -1249,3 +1267,7 @@ The available evidence does not establish a formal commercial partnership, refer
 [^120]: https://help2.line.me/official_account_th/android/pc?contentId=200001087&lang=en — LINE Thailand's Official Account chat-history retention and download provisions.
 
 [^121]: https://papathaigg.com/expat.html — Retirement Visa Roadmap, examined November 29, 2026.
+
+[^122]: https://asq.in.th/question/can-foreigners-open-a-bank-account-in-pattaya-with-a-90-day-visa — Community discussion dated March 28, 2025.
+
+[^123]: https://www.bot.or.th/th/satang-story/rights-responsibility/rights.html — Bank of Thailand, financial consumer rights and freedom of choice.
