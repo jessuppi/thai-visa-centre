@@ -402,6 +402,12 @@ An established parent domain does not independently establish the reliability of
 
 These assessments and complaints provide additional historical evidence of publicly expressed concerns about the platform. They do not constitute independent proof of phishing, malware distribution or unauthorized collection of personal information.
 
+## User-Reported eSIM Service Failure
+
+A user comment displayed on the commercial TDAC website reported that three eSIMs showed no service despite troubleshooting. The same user later said they bought True eSIMs at the same location and considered the TDAC eSIMs wasted.[^30] AGENTS promotes eSIMs as an optional add-on to its TDAC submission service.[^15]
+
+This is an individual user-submitted report, not independently verified evidence of a widespread service problem. It does not establish the eSIM provider, the cause of the reported failure, whether the user sought or received a refund, or whether AGENTS was responsible for the network or activation issue.
+
 ## References
 
 [^1]: `https://aseannow.com/topic/1359413-fake-tdac-website-emerges-as-new-system-debuts-in-thailand/`
@@ -454,3 +460,5 @@ These assessments and complaints provide additional historical evidence of publi
 [^28]: https://gridinsoft.com/online-virus-scanner/url/tdac-agents-co-th
 
 [^29]: https://www.scam-detector.com/validator/agents-co-th-review/
+
+[^30]: `https://tdac.agents.co.th/zh-CN?page=9` — Commercial TDAC page displaying user comments about eSIM service failures; reviewed November 29, 2026.
