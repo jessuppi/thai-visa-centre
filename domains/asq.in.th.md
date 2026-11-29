@@ -473,6 +473,28 @@ This represents an early documented example of potential conflicts between the n
 
 The identity of the affiliate account holder, historical commission rates, and actual compensation received remain unverified.
 
+## Selective Editorial Summaries and Commercial Immigration Referrals
+
+A republished community discussion concerning retirement visa assistance in Udon Thani illustrates the commercial significance of Ask Thailand's editorial summaries.[^38]
+
+The summary highlights recommendations for immigration agencies, including Thai Visa Centre.
+
+Its suggested next steps explicitly direct readers to contact Thai Visa Centre, accompanied by promotional testimonials and advertising identifying the agency as Thailand's leading visa service.
+
+However, the original applicant subsequently stated:
+
+> I have decided to do it myself now
+
+The editorial summary omits this decision despite retaining the corresponding contribution within the discussion archive.
+
+### Commercial Significance
+
+The omission illustrates how an editorial summary can create a materially different impression from the outcome described by the original participant.
+
+Other published discussions do acknowledge community recommendations to apply independently, demonstrating that this omission is not universal across the platform.[^39]
+
+The evidence does not establish deliberate manipulation of the summary, but illustrates the potential commercial consequences of incomplete summaries published by a visa agency's affiliated website.
+
 ## References
 
 - `https://asq.in.th/policy/terms-and-conditions`
@@ -544,3 +566,7 @@ The identity of the affiliate account holder, historical commission rates, and a
 [^36]: https://www.safetywing.com/ambassador — SafetyWing's official affiliate compensation program.
 
 [^37]: https://aseannow.com/topic/1226267-need-help-i-bought-safetywing-insurance-as-suggested-on-this-forum-and-received-notice-royal-thai-consulate-general-los-angeles-has-rejected-your-registrationapplication-what-can-i-do-next/ — August 3, 2021, subsequent application rejection and alternative insurance purchase.
+
+[^38]: https://asq.in.th/question/what-are-the-best-options-and-agencies-for-applying-for-a-non-o-retirement-visa-in-udon-thani-thailand
+
+[^39]: https://ask.in.th/question/what-are-the-best-options-and-costs-for-applying-for-a-retirement-visa-in-thailand
