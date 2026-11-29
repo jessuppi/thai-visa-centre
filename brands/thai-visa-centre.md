@@ -1135,9 +1135,7 @@ The matching price identifies a possible product for further verification. The a
 
 ### Financial Consumer Protection
 
-The Bank of Thailand's published consumer rights guidance emphasizes customers' freedom to select financial products independently, including opening deposit accounts without purchasing life insurance distributed by their financial institution.[^123]
-
-Although this guidance addresses financial institutions rather than immigration intermediaries directly, the agency's stated insurance purchase requirement raises questions concerning commercial incentives and bundled financial services.
+The Bank of Thailand's consumer-rights guidance says customers may choose financial products independently and gives life insurance sold by a bank as one example.[^123] The insurance package required by Thai Visa Centre was not identified; a separate Bangkok Bank product at the same price is personal-accident insurance, but the available evidence does not establish that it was the required package.[^136] The Bank of Thailand guidance therefore provides context about consumer choice at financial institutions, not a direct rule governing an immigration intermediary's service conditions or evidence that this particular insurance purchase was improper.
 
 The available evidence does not establish whether the insurance requirement originated with Thai Visa Centre, its banking partners or another intermediary.
 
