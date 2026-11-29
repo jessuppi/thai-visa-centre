@@ -960,6 +960,17 @@ Both testimonials also appear in the review archive published by [thaivisacentre
 
 The available evidence does not establish the precise financial arrangements, immigration offices, or applicable exceptions involved in these cases. Nevertheless, the accounts reinforce existing questions concerning how the agency satisfies published immigration requirements while offering expedited and remotely managed retirement services.
 
+### October 2026 Bank-Opening Testimonial and Screening Context
+
+On October 27, 2026, Thai Visa Centre’s reviews page republished a five-star review attributed to Darren Holmes. It described the agency arranging a trip to a bank and immigration and said “no questions was asked when opening your bank account.”[^132]
+
+The Bank of Thailand’s June 13, 2024 guidance specifically addresses foreign nationals. It says that when banks have doubts or identify risk indicators, they may impose additional conditions—such as a daily transaction limit—and may refuse to open an account if they cannot verify the customer’s circumstances or suspect criminal use.[^133]
+
+The review documents the customer’s perception and Thai Visa Centre’s choice to publish it as a verified review. It does not show what questions the bank asked, what checks it performed, whether the customer had risk indicators, or that Thai Visa Centre bypassed bank controls. In the context of Thai Visa Centre’s separate offer to accompany clients and coordinate account opening, however, the review markets the ease of agent-assisted banking without explaining that the bank retains its own risk assessment and account-opening decision.[^131]
+
+[^132]: https://tvc.co.th/reviews — Thai Visa Centre review page, review attributed to Darren Holmes and dated October 27, 2026; accessed November 29, 2026.
+[^133]: https://www.bot.or.th/th/news-and-media/news/news-20240613.html — Bank of Thailand, financial-fraud measures and Q&A on foreign nationals opening accounts, June 13, 2024; translated from Thai and accessed November 29, 2026.
+
 ### Conflict With Published Immigration Requirements
 
 Thailand's published requirements for annual retirement extensions generally provide three financial qualification routes:
