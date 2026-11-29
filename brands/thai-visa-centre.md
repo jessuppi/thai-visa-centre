@@ -327,6 +327,26 @@ On September 24, 2021, forum participant **problemfarang** similarly criticized 
 
 Thai Visa Centre confirmed that these requests were automated and that the information was used to place prospective customers into a prioritized service queue.
 
+### September 2021 Document Security and Image Expiration Assurances
+
+On September 25, 2021, Thai Visa Centre publicly justified its preference for LINE Official Accounts when collecting sensitive immigration documentation, stating:
+
+> All images actually expire (very important when sending personal information)
+
+The agency also emphasized encrypted communications, shared staff access and auditing capabilities.[^98]
+
+However, LINE's published Messaging API documentation explains that business operators can retrieve images and other files submitted by users before their automatic expiration.[^119]
+
+Its current Thai Official Account documentation also describes extended conversation retention and downloadable chat histories.[^120]
+
+**Automatic expiration within LINE does not establish deletion of documents previously retrieved or incorporated into an agency's separate customer-management infrastructure.**
+
+This distinction is particularly relevant given Thai Visa Centre's earlier acknowledgment of automated customer profiling and cross-platform identity matching.
+
+The historical security assurances did not explain whether downloaded passport photographs were retained independently, which employees could access them, or when separately stored copies would be destroyed.
+
+The available evidence does not establish unauthorized retention or disclosure of passport information. LINE's current retention options also do not establish which subscription features Thai Visa Centre used in 2021.
+
 ### Historical Significance
 
 **Thai Visa Centre's own statements establish that it had implemented automated customer profiling, cross-platform identity matching, and immigration-document collection by April 2021.**
@@ -1207,3 +1227,7 @@ The historical advertisements do not establish that the same contractual guarant
 [^117]: https://aseannow.com/topic/1378770-new-rules-issued-for-visa-extensions-and-visa-exempt-entries/page/4/ — ThaiVisaCentre, November 19, 2025.
 
 [^118]: https://tvc.co.th/policy/refund — Published Refund Policy, examined November 29, 2026.
+
+[^119]: https://developers.line.biz/en/docs/messaging-api/receiving-messages/ — Official documentation concerning retrieval and expiration of submitted content.
+
+[^120]: https://help2.line.me/official_account_th/android/pc?contentId=200001087&lang=en — LINE Thailand's Official Account chat-history retention and download provisions.
