@@ -382,6 +382,26 @@ AGENTS should distinguish individual document delivery from individual access co
 
 The available evidence does not establish that group organizers have accessed information without authorization or misused travelers' immigration records.
 
+## External Cybersecurity Assessments and Historical Consumer Warnings
+
+Gridinsoft's published security assessment of `tdac.agents.co.th`, dated December 1, 2025, classifies the website as suspicious and assigns it a trust score of 42 out of 100.[^28]
+
+The assessment identifies the website's inclusion in Gridinsoft's own threat list and a historical warning attributed to ScamAdviser.
+
+Separately, public comments published on Scam Detector on May 28 and June 11, 2025, accused AGENTS' commercial TDAC platform of misleading travelers.[^29]
+
+These complaints appeared shortly after the introduction of Thailand's mandatory digital arrival card system.
+
+### Limitations of Automated Reputation Assessments
+
+Scam Detector nevertheless assigns the parent domain `agents.co.th` a comparatively favorable trust score of 73.8 out of 100.
+
+Both assessment services consider the parent domain's registration history dating back to January 2020, despite the commercial TDAC service only emerging in 2025.
+
+An established parent domain does not independently establish the reliability of a subsequently introduced commercial service.
+
+These assessments and complaints provide additional historical evidence of publicly expressed concerns about the platform. They do not constitute independent proof of phishing, malware distribution or unauthorized collection of personal information.
+
 ## References
 
 [^1]: `https://aseannow.com/topic/1359413-fake-tdac-website-emerges-as-new-system-debuts-in-thailand/`
@@ -430,3 +450,7 @@ The available evidence does not establish that group organizers have accessed in
 [^26]: https://agents.co.th/tdac-apply/policy/data-protection/ — Data Protection Policy, updated April 2, 2025.
 
 [^27]: https://tdac.agents.co.th/comments/12 — Historical traveler discussions concerning confirmation email delivery, downloadable QR codes and commercial submission referrals, examined November 27, 2026.
+
+[^28]: https://gridinsoft.com/online-virus-scanner/url/tdac-agents-co-th
+
+[^29]: https://www.scam-detector.com/validator/agents-co-th-review/
