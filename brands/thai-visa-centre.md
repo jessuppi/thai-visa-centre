@@ -1127,7 +1127,11 @@ As reviewed on November 29, 2026, Thai Visa Centre’s current “Retirement Ban
 
 The page does not mention the approximately 5,900-baht insurance purchase attributed to Thai Visa Centre in a March 2025 public discussion.[^122][^131] The available materials therefore do not establish whether that insurance requirement still applies to the current service, is included in its listed fee, or no longer applies. The current page also does not identify a bank or describe any bank’s role in approving an account.
 
-[^131]: `https://tvc.co.th/retirement-bank-services` — Thai Visa Centre, “Retirement Bank Services - Bangkok,” examined November 29, 2026.
+### A Possible Bangkok Bank Product Match
+
+Thai Visa Centre’s March 2025 response described an insurance package costing approximately ฿5,900 as a condition of its banking assistance.[^122] Bangkok Bank’s current product page lists its PA 1st VIP Plan 1 personal-accident policy at an annual premium of ฿5,900.[^132] The bank identifies Bangkok Insurance Public Company Limited as the insurer for its non-life insurance products and says it acts as a broker between customers and Bangkok Insurance.[^133]
+
+The matching price identifies a possible product for further verification. The available sources do not establish that the insurance package required by Thai Visa Centre was PA 1st VIP, that customers obtained it through Bangkok Bank, or that Thai Visa Centre or another party received compensation. The company’s current banking-service page does not identify the insurance product or a participating bank.[^131]
 
 ### Financial Consumer Protection
 
@@ -1335,4 +1339,8 @@ The public materials reviewed establish that Thai Visa Centre advertises LTR con
 [^129]: https://ltr.boi.go.th/documents/LTR_2568_CA2.pdf — BOI announcement dated August 8, 2025, naming certified agencies and describing their responsibilities.
 
 [^130]: https://tvc.co.th/real-estate-agents — Thai Visa Centre’s real-estate partner page, accessed November 29, 2026.
+[^131]: `https://tvc.co.th/retirement-bank-services` — Thai Visa Centre, “Retirement Bank Services - Bangkok,” examined November 29, 2026.
 
+[^132]: https://www.bangkokbank.com/en/personal/my-family-and-me/bancassurance/bki/pa-1st/pa-1st-vip — Bangkok Bank, PA 1st VIP product page, showing the Plan 1 annual premium.
+
+[^133]: https://www.bangkokbank.com/en/Personal/My-Family-and-Me/Bancassurance/BKI — Bangkok Bank, non-life insurance page identifying Bangkok Insurance as insurer and Bangkok Bank as its insurance broker.
