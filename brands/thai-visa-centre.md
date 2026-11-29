@@ -1109,6 +1109,14 @@ SafetyWing describes its ambassadors as registered affiliates who earn fees thro
 
 The public evidence does not identify who held the ambassador account, establish that Thai Visa Centre or AGENTS CO., LTD. received a commission, or show that the traveler purchased a policy through the link.
 
+## LTR Visa Consultation and BOI-Certified Agencies
+
+Thai Visa Centre’s homepage promotes a “Visa consultation” service and says that LTR cases are “handled by specialists.”[^126] The Board of Investment (BOI) describes Certified Agencies as providing LTR consultation, application preparation and support, and representation from application through issuance or rejection. Its current public directory lists eight certified agencies.[^127]
+
+Thai Visa Centre’s own legal archive reproduces that directory in a snapshot dated November 23, 2026. It lists eight providers but does not name Thai Visa Centre, AGENTS CO., LTD., or TVC. Visa Agent Co., Ltd.[^128][^129]
+
+The public materials reviewed establish that Thai Visa Centre advertises LTR consultation and that neither its brand nor those identified operating companies appears in the published Certified Agency list. They do not establish whether the consultation is limited to advice or document support, whether a listed agency handles representation, or whether a referral or commercial arrangement exists. They also do not establish that Thai Visa Centre or its companies have breached a requirement. The material leaves unclear who would represent a customer in an LTR application and whether another provider would be involved.
+
 ## References
 
 [^1]: `https://aseannow.com/topic/1359413-fake-tdac-website-emerges-as-new-system-debuts-in-thailand/`
@@ -1282,4 +1290,11 @@ The public evidence does not identify who held the ambassador account, establish
 [^124]: https://aseannow.com/topic/1225576-has-anyone-used-asqinth-to-book-a-sandbox-hotel-package-and-can-anyone-confirm-the-page-info-is-correct-about-eligibility-requirements-that-some-of-the-low-prices-arent-a-scam/ — Thai Visa Centre Forum Sponsor replies, July 30–31, 2021; the July 31 “this page” link resolves with referral ID 24794034 and Ambassador tracking parameters.
 
 [^125]: https://intercom.help/safetywing/en/articles/9796053-the-ambassador-program — SafetyWing’s description of its affiliate program.
+[^126]: https://tvc.co.th/ — Thai Visa Centre homepage, examined November 29, 2026; describes its visa-consultation service and says LTR cases are handled by specialists.
+
+[^127]: https://ltr.boi.go.th/page/ca.html — BOI’s Certified Agency directory and description of the agencies’ scope, examined November 29, 2026.
+
+[^128]: https://tvc.co.th/th/law/documents/boi-ltr-certified-agencies — Thai Visa Centre’s archived copy of the BOI directory, snapshot dated November 23, 2026.
+
+[^129]: https://ltr.boi.go.th/documents/LTR_2568_CA2.pdf — BOI announcement dated August 8, 2025, naming certified agencies and describing their responsibilities.
 
