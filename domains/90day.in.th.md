@@ -546,6 +546,18 @@ AGENTS should explicitly distinguish discretionary incident-response measures fr
 
 The available evidence does not establish that a data breach has occurred, that AGENTS has failed to notify regulators, or that its internal incident-response procedures are inadequate.
 
+## Expansion Into Residence Certificate Services
+
+On November 6, 2025, Thai Visa Centre confirmed through its ASEAN NOW Forum Sponsor account that customers using its standalone 90-day reporting service could subsequently obtain residence certificates for an additional 2,000 baht.[^30]
+
+The agency explained that previously collected customer documents could be reused to initiate the additional service.
+
+This represents an expansion beyond its earlier policy of restricting residence certificate assistance to existing visa customers.[^31]
+
+The standalone reporting platform therefore provides an additional customer acquisition channel for other paid immigration services, rather than functioning exclusively as a reporting service.
+
+The announcement does not explain the additional authorization or document-verification procedures applicable when previously collected customer information is reused for a different immigration purpose.
+
 ## References
 
 [^1]: https://www.reddit.com/r/expatsinbangkok/comments/1tdqdc8/thailand_90_day_online_reporting/
@@ -587,3 +599,7 @@ The available evidence does not establish that a data breach has occurred, that 
 [^28]: https://www.thailandlawonline.com/translations/unfair-contract-terms-act — English translation of Thailand's Unfair Contract Terms Act B.E. 2540, particularly Section 4.
 
 [^29]: https://www.dpe.go.th/en/data-controller-guidelines — Department of Physical Education, official guidance reproducing Section 37(4) of Thailand's Personal Data Protection Act.
+
+[^30]: https://aseannow.com/topic/1377910-thai-visa-centre-bangna-grace/ — November 6, 2025.
+
+[^31]: https://aseannow.com/topic/1255500-agent-for-residence-certificate-bangkok/ — April 2, 2022.
