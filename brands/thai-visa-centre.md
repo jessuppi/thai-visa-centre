@@ -1101,6 +1101,14 @@ Although this guidance addresses financial institutions rather than immigration 
 
 The available evidence does not establish whether the insurance requirement originated with Thai Visa Centre, its banking partners or another intermediary.
 
+## SafetyWing Affiliate Link in ASEAN NOW Advice
+
+On July 31, 2021, an account identified as Thai Visa Centre’s Forum Sponsor advised a traveler about SafetyWing insurance and linked the words “this page” to SafetyWing.[^124] Following that link resolved to a SafetyWing page carrying the tracking parameters `referenceID=24794034`, `utm_source=24794034`, and `utm_medium=Ambassador`. The same referral ID appeared in the thread’s opening post.[^124]
+
+SafetyWing describes its ambassadors as registered affiliates who earn fees through unique referral links.[^125] The thread therefore documents a Thai Visa Centre-branded account directing a prospective customer to insurance through an ambassador-tracked link.
+
+The public evidence does not identify who held the ambassador account, establish that Thai Visa Centre or AGENTS CO., LTD. received a commission, or show that the traveler purchased a policy through the link.
+
 ## References
 
 [^1]: `https://aseannow.com/topic/1359413-fake-tdac-website-emerges-as-new-system-debuts-in-thailand/`
@@ -1271,3 +1279,7 @@ The available evidence does not establish whether the insurance requirement orig
 [^122]: https://asq.in.th/question/can-foreigners-open-a-bank-account-in-pattaya-with-a-90-day-visa — Community discussion dated March 28, 2025.
 
 [^123]: https://www.bot.or.th/th/satang-story/rights-responsibility/rights.html — Bank of Thailand, financial consumer rights and freedom of choice.
+[^124]: https://aseannow.com/topic/1225576-has-anyone-used-asqinth-to-book-a-sandbox-hotel-package-and-can-anyone-confirm-the-page-info-is-correct-about-eligibility-requirements-that-some-of-the-low-prices-arent-a-scam/ — Thai Visa Centre Forum Sponsor replies, July 30–31, 2021; the July 31 “this page” link resolves with referral ID 24794034 and Ambassador tracking parameters.
+
+[^125]: https://intercom.help/safetywing/en/articles/9796053-the-ambassador-program — SafetyWing’s description of its affiliate program.
+
