@@ -1076,6 +1076,16 @@ However, the policy primarily describes applications submitted to embassies and 
 
 It does not clearly establish whether the historical promise of immediate full reimbursement for unsuccessful domestic extensions remains applicable.
 
+### Website Terms Set a Low Aggregate Liability Limit
+
+As examined November 29, 2026, Thai Visa Centre’s Terms & Conditions, marked updated February 9, 2025, describe a contract between the user and “THAI VISA CENTRE” but do not identify a company-registration number or a separately registered corporate entity as the contracting party. The Terms exclude specified indirect and consequential damages and cap aggregate liability “relating to the services” at the greater of US$1 or the amount actually paid in cash to Thai Visa Centre during the month before the first event giving rise to liability.[^134]
+
+This wording should be read alongside Thai Visa Centre’s current statement that all visa-service payments are refundable deposits under written agreements and that it refunds the deposit in full if it fails to deliver the paid service as agreed.[^3] The brand’s earlier full-refund assurances and its current Refund Policy already leave uncertainty about whether the same protections cover domestic immigration services.[^97][^98][^118]
+
+The Terms qualify the limit by applicable law. These published documents show tension between a broad refund assurance and a low general liability cap; they do not establish that the cap is enforceable, that it overrides any service-specific contract, or that a customer has been denied a refund.
+
+[^134]: https://tvc.co.th/policy/terms-and-conditions — Thai Visa Centre, Terms & Conditions, marked updated February 9, 2025; examined November 29, 2026.
+
 ### Commercial Significance
 
 **Thai Visa Centre historically differentiated its services from competing immigration agencies through comprehensive refund assurances, while its current published policy leaves important aspects of those protections unresolved.**
