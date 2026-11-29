@@ -1129,7 +1129,7 @@ The page does not mention the approximately 5,900-baht insurance purchase attrib
 
 ### A Possible Bangkok Bank Product Match
 
-Thai Visa Centre’s March 2025 response described an insurance package costing approximately ฿5,900 as a condition of its banking assistance.[^122] Bangkok Bank’s current product page lists its PA 1st VIP Plan 1 personal-accident policy at an annual premium of ฿5,900.[^134] The bank identifies Bangkok Insurance Public Company Limited as the insurer for its non-life insurance products and says it acts as a broker between customers and Bangkok Insurance.[^135]
+Thai Visa Centre’s March 2025 response described an insurance package costing approximately ฿5,900 as a condition of its banking assistance.[^122] Bangkok Bank’s current product page lists its PA 1st VIP Plan 1 personal-accident policy at an annual premium of ฿5,900.[^136] The bank identifies Bangkok Insurance Public Company Limited as the insurer for its non-life insurance products and says it acts as a broker between customers and Bangkok Insurance.[^137]
 
 The matching price identifies a possible product for further verification. The available sources do not establish that the insurance package required by Thai Visa Centre was PA 1st VIP, that customers obtained it through Bangkok Bank, or that Thai Visa Centre or another party received compensation. The company’s current banking-service page does not identify the insurance product or a participating bank.[^131]
 
@@ -1341,6 +1341,6 @@ The public materials reviewed establish that Thai Visa Centre advertises LTR con
 [^130]: https://tvc.co.th/real-estate-agents — Thai Visa Centre’s real-estate partner page, accessed November 29, 2026.
 [^131]: `https://tvc.co.th/retirement-bank-services` — Thai Visa Centre, “Retirement Bank Services - Bangkok,” examined November 29, 2026.
 
-[^134]: https://www.bangkokbank.com/en/personal/my-family-and-me/bancassurance/bki/pa-1st/pa-1st-vip — Bangkok Bank, PA 1st VIP product page, showing the Plan 1 annual premium.
+[^136]: https://www.bangkokbank.com/en/personal/my-family-and-me/bancassurance/bki/pa-1st/pa-1st-vip — Bangkok Bank, PA 1st VIP product page, showing the Plan 1 annual premium.
 
-[^135]: https://www.bangkokbank.com/en/Personal/My-Family-and-Me/Bancassurance/BKI — Bangkok Bank, non-life insurance page identifying Bangkok Insurance as insurer and Bangkok Bank as its insurance broker.
+[^137]: https://www.bangkokbank.com/en/Personal/My-Family-and-Me/Bancassurance/BKI — Bangkok Bank, non-life insurance page identifying Bangkok Insurance as insurer and Bangkok Bank as its insurance broker.
