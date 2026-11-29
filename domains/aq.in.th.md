@@ -552,7 +552,19 @@ It did not adequately distinguish immigration documentation requirements from th
 
 The available evidence does not establish that the specific policies advertised in May retained the same exclusions discussed in February, or that individual customers suffered rejected insurance claims.
 
+## Affiliate-Tagged Insurance Link in an AQ.in.th Discussion
+
+On July 27, 2021, ASEANNOW member `wml22` posted a link to SafetyWing insurance in a discussion about AQ.in.th’s Sandbox hotel-booking service. The URL included `referenceID=24794034`, `utm_source=24794034`, and `utm_medium=Ambassador` tracking parameters.[^25]
+
+SafetyWing’s current ambassador-program materials describe ambassadors as affiliates who earn fees through unique promotional links.[^26] That current description does not establish the program’s terms in 2021 or identify who controlled this particular referral ID.
+
+The link was posted by `wml22`, not Thai Visa Centre. Thai Visa Centre’s forum account later replied in the same discussion with insurance guidance, but the available record does not establish that Thai Visa Centre, AGENTS CO., LTD., AQ.in.th, or ASEANNOW received compensation or was affiliated with the referral link.
+
 ## References
+
+[^25]: `https://aseannow.com/topic/1225576-has-anyone-used-asqinth-to-book-a-sandbox-hotel-package-and-can-anyone-confirm-the-page-info-is-correct-about-eligibility-requirements-that-some-of-the-low-prices-arent-a-scam/` — Forum discussion and SafetyWing link posted July 27, 2021.
+[^26]: `https://intercom.help/safetywing/en/articles/9796053-the-ambassador-program` — SafetyWing Help Center description of its ambassador program, reviewed November 29, 2026.
+
 
 - `https://tvc.co.th/scam`
 - `https://asq.in.th/policy/terms-and-conditions`
