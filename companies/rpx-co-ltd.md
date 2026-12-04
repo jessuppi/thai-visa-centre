@@ -13,7 +13,7 @@ An April 9, 2026 stock exchange disclosure by [Thai Nondestructive Testing PCL](
 | Shareholder | Shares | Ownership |
 | --- | ---: | ---: |
 | [Rise Plus Co., Ltd.](rise-plus-co-ltd.md) | 49,998 | 99.996% |
-| Thanun Satavuthi | 1 | 0.002% |
+| [Thanun Satavuthi](../people/thanun-satavuthi.md) | 1 | 0.002% |
 | Thiraphat Kaeokhiao | 1 | 0.002% |
 
 The disclosure identified [Jumphol Vatasunthonkul](../people/jumphol-vatasunthonkul.md) and Hansawat Khantyapirattakul as directors.
