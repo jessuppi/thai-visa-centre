@@ -10,13 +10,13 @@ The company has been identified as a technology provider for both Thailand's gov
 
 ## Corporate Ownership
 
-A November 7, 2024 Stock Exchange of Thailand disclosure by East Coast Furnitech PCL identified KYC Now as having registered capital of 1 million baht and the following ownership structure:[^1]
+A November 7, 2024 Stock Exchange of Thailand disclosure by [East Coast Furnitech PCL](east-coast-furnitech-pcl.md) identified KYC Now as having registered capital of 1 million baht and the following ownership structure:[^1]
 
 | Shareholder | Shares | Ownership |
 | --- | ---: | ---: |
 | [Natakorn Tanachaihirun](../people/natakorn-tanachaihirun.md) | 7,500 | 75% |
-| Nakanda Tanachaihirun | 1,250 | 12.5% |
-| Tatchaya Tanachaihirun | 1,250 | 12.5% |
+| [Nakanda Tanachaihirun](../people/nakanda-tanachaihirun.md) | 1,250 | 12.5% |
+| [Tatchaya Tanachaihirun](../people/tatchaya-tanachaihirun.md) | 1,250 | 12.5% |
 
 All three shareholders were also identified as directors.
 
