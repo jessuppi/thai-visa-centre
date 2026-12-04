@@ -16,7 +16,7 @@ An April 9, 2026 stock exchange disclosure by [Thai Nondestructive Testing PCL](
 | [Prompan Supasoon](../people/prompan-supasoon.md) (พร้อมพันธ์ สุภาสุรย์) | 375,000 | 18.75% |
 | [RPX Co., Ltd.](rpx-co-ltd.md) | 500,000 | 25% |
 
-The filing identified ดนัย คาลัสซี as Hashpay's sole listed director.
+The filing identified [ดนัย คาลัสซี](../people/danai-galassi.md) as Hashpay's sole listed director.
 
 RPX is indirectly controlled by Thai Nondestructive Testing PCL through its subsidiary [Rise Plus Co., Ltd.](rise-plus-co-ltd.md).
 
@@ -26,8 +26,8 @@ The same disclosure identified Hashpay as a founding shareholder of **[HashX Co.
 | --- | ---: |
 | [RPX Co., Ltd.](rpx-co-ltd.md) | 59.998% |
 | Hashpay Co., Ltd. | 39.998% |
-| จุมพล วาทะสุนทรกุล | 0.002% |
-| ดนัย คาลัสซี | 0.002% |
+| [จุมพล วาทะสุนทรกุล](../people/jumphol-vatasunthonkul.md) | 0.002% |
+| [ดนัย คาลัสซี](../people/danai-galassi.md) | 0.002% |
 
 HashX's disclosed activities include collecting fees associated with cryptocurrency-to-baht conversion through financial transaction platforms.
 
