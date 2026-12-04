@@ -14,7 +14,7 @@ A June 22, 2026 stock exchange disclosure identified QTCG as the majority shareh
 | --- | ---: |
 | QTCG PCL | 50.99% |
 | [Digital Identity Co., Ltd.](digital-identity-co-ltd.md) | 48.99% |
-| Thitiwat Ngurnnumchokethanarat | 0.01% |
+| [Thitiwat Ngurnnumchokethanarat](../people/thitiwat-ngurnnumchokethanarat.md) | 0.01% |
 | [Natakorn Tanachaihirun](../people/natakorn-tanachaihirun.md) | 0.01% |
 
 The disclosure outlined business activities including:
@@ -35,7 +35,7 @@ QTCG's published shareholder records reviewed on December 4, 2026, identify seve
 
 | Shareholder | Shares | Ownership |
 | --- | ---: | ---: |
-| Thitiwat Ngurnnumchokethanarat | 260,000,000 | 9.12% |
+| [Thitiwat Ngurnnumchokethanarat](../people/thitiwat-ngurnnumchokethanarat.md) | 260,000,000 | 9.12% |
 | [Pavin Jittiwongsamarn](../people/pavin-jittiwongsamarn.md) | 197,435,000 | 6.92% |
 | ฟ้าสาง ปริวุฒิพงศ์ | 62,546,100 | 2.19% |
 
