@@ -35,6 +35,18 @@ East Coast Furnitech subsequently sold its entire 2,500-share holding to KYC Now
 
 The disposal announcement does not disclose the transaction price or the revised board composition and signing arrangements.
 
+### June 2026: Revised Ownership and Investment in WorldTechPro
+
+A June 22, 2026 stock exchange disclosure by QTCG PCL identified KYC Now as holding 91% of Digital Identity, following its acquisition of East Coast Furnitech's remaining shares in May 2025 and subsequent capitalization changes.[^19]
+
+The disclosure also identified Digital Identity as holding a 48.99% ownership interest in [WorldTechPro Co., Ltd.](worldtechpro-co-ltd.md), alongside QTCG PCL, which held 50.99%.
+
+Natakorn Tanachaihirun, the 75% shareholder of KYC Now, was additionally identified as a shareholder and director of WorldTechPro.
+
+Digital Identity and KYC Now share the same registered office and both increased their registered capital from 1 million to 10 million baht on April 28, 2026.
+
+These corporate relationships connect the development, biometric processing, and commercial partnership functions of THIM through overlapping ownership and management.
+
 ### Relevance to Government Biometric Processing
 
 KYC Now's significance extends beyond its historical investment in Digital Identity.
@@ -230,14 +242,15 @@ The published records do not establish unauthorized information transfers betwee
 
 | Company | Role |
 | --- | --- |
-| Digital Identity Co., Ltd. | THIM development and technical services.[^4][^5] |
-| [KYC Now Co., Ltd.](kyc-now-co-ltd.md) | Original majority shareholder of Digital Identity; acquired East Coast Furnitech's remaining shares in May 2025; biometric verification for THIM and WORPT.[^2][^3][^5][^13] |
-| [WorldTechPro Co., Ltd.](worldtechpro-co-ltd.md) | THIM commercial partnership coordination.[^10] |
+| Digital Identity Co., Ltd. | THIM development and technical services; disclosed 48.99% ownership of WorldTechPro in June 2026.[^4][^5][^19] |
+| [KYC Now Co., Ltd.](kyc-now-co-ltd.md) | Original majority shareholder of Digital Identity; acquired East Coast Furnitech's remaining shares in May 2025; disclosed 91% holding in June 2026; biometric verification for THIM and WORPT.[^2][^3][^5][^13][^19] |
+| [WorldTechPro Co., Ltd.](worldtechpro-co-ltd.md) | THIM commercial partnership coordination; disclosed ownership of 50.99% by QTCG and 48.99% by Digital Identity.[^10][^19] |
+| QTCG PCL | Disclosed 50.99% shareholder of WorldTechPro in June 2026.[^19] |
 | [WiPay Co., Ltd.](wipay-co-ltd.md) | THIM financial promotions and WORPT electronic money services.[^11][^18] |
 | [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md) | WORPT digital asset services.[^18] |
 | [Hashpay Co., Ltd.](hashpays-co-ltd.md) | WORPT development and maintenance; reported association with THIM's initial listing remains unresolved.[^18] |
 
-The documented operational overlap does not establish common ownership of all six companies or shared immigration and commercial databases.
+The documented operational overlap does not establish common ownership of all listed companies or shared immigration and commercial databases.
 
 ## References
 
@@ -264,3 +277,5 @@ The documented operational overlap does not establish common ownership of all si
 [^17]: `https://www.worpt.com/exit-plan` — Service Closure and Exit Plan, updated October 5, 2026.
 
 [^18]: https://www.worpt.com/terms — WORPT Terms and Conditions.
+
+[^19]: https://weblink.set.or.th/dat/news/202606/1861NWS240620260806581070T.pdf
