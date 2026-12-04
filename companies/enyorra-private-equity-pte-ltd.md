@@ -77,7 +77,7 @@ Enyorra's historical ownership structure establishes overlapping financial inter
 
 Paul was identified in 2021 corporate disclosures as the sole shareholder of [A Plus Fintech Pte. Ltd.](aplus-fintech-pte-ltd.md), where Parin serves as chief executive officer.
 
-The company acquired a substantial interest in Multitechnology Expert, the issuer of MVP Coin, a cryptocurrency project targeting Thailand's tourism industry.
+The company acquired a substantial interest in [Multitechnology Expert](multitechnology-expert-co-ltd.md), the issuer of MVP Coin, a cryptocurrency project targeting Thailand's tourism industry.
 
 Parin subsequently became Enyorra's venture partner in 2023, joined TNDT's board in July 2024 and became chairman of its investment committee in February 2025.[^8]
 
