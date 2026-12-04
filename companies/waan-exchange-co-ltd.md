@@ -8,9 +8,46 @@ Operating under the WaanX brand, the company holds licenses for cryptocurrency a
 
 The company's website identifies Chaval Jiaravanon as its chief executive officer.[^4]
 
+## Corporate Capital and Management
+
+Historical corporate records and business reporting identify substantial increases in Waan Exchange's registered capital during its development:[^1][^11][^12]
+
+| Period | Registered capital |
+| --- | ---: |
+| January 2022 | 50 million baht |
+| October 2023 | 100 million baht |
+| March 2024 | 150 million baht (reported by Thairath) |
+| January 2026 | 385 million baht |
+
+Contemporary reporting differs on the March 2024 figure: Siam Blockchain reported registered capital of 100 million baht.[^14]
+
+Thai business reporting in October 2023 and March 2024 identified three company directors:
+
+- Chaval Jiaravanon (ชวัล เจียรวนนท์).
+- Pornpring Suksantisuwan (พรพริ้ง สุขสันติสุวรรณ).
+- เมธาวี สุคัมภีรานนท์.
+
+Chaval was identified as a director with authorized signing authority and subsequently as the company's chief executive officer.
+
+He is the son of Chatchaval Jiaravanon, a member of the family associated with Thailand's Charoen Pokphand Group.
+
+Earlier professional appointments attributed to Chaval include directorships at Velo and Lightnet Group and a partnership role at blockchain investment firm Infinity Ventures Crypto.[^13]
+
+Waan Exchange's historical and current shareholder registers remain unverified. Chaval's family relationships do not independently establish ownership or financial participation by Charoen Pokphand Group.
+
+## Digital Asset Licensing and Commercial Launch
+
+Waan Exchange received its digital asset exchange and brokerage licenses on September 29, 2023.[^11]
+
+On March 27, 2024, the company received regulatory authorization to commence digital asset operations, initially offering services on an invitation-only basis.[^14]
+
+Its announced target customers included Thai individuals and domestic and foreign corporate entities, with a broader commercial launch planned for the final quarter of 2024.
+
+These regulatory approvals preceded Waan Exchange's participation in the TouristDigiPay sandbox by approximately two years.
+
 ## Participation in TouristDigiPay
 
-On September 25, 2026, Waan Exchange received SEC approval to participate in Thailand's TouristDigiPay regulatory sandbox.[^5]
+On September 25, 2026, Waan Exchange received SEC approval to participate in Thailand's TouristDigiPay regulatory sandbox, with an authorized participation period ending March 25, 2028.[^15]
 
 On October 26, 2026, Waan Exchange and [WiPay Co., Ltd.](wipay-co-ltd.md) announced the availability of WORPT, a mobile application allowing international travelers to convert supported cryptocurrencies into Thai baht for everyday spending.
 
@@ -68,3 +105,13 @@ These commercial and technological relationships connect Waan Exchange to the wi
 [^9]: https://www.irplus.in.th/Listed/TNDT/annual/E_ONE_REPORT_TNDT_2025_EN.pdf — TNDT 2025 annual report.
 
 [^10]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202604%2F0953NWS240420261729407750E.pdf — TNDT corporate ownership and investment disclosure.
+
+[^11]: https://www.thairath.co.th/money/investment/digital_assets/2733332
+
+[^12]: https://www.thairath.co.th/money/investment/digital_assets/2774134
+
+[^13]: https://mgronline.com/stockmarket/detail/9660000093197
+
+[^14]: https://siamblockchain.com/2024/03/28/waanx-the-crypto-exchange-of-the-cp-heir-is-set-to-open-to-thais-by-the-end-of-this-year/
+
+[^15]: https://www.sec.or.th/TH/Pages/Shortcut/DigitalCapitalMarketInnovationSandbox.aspx
