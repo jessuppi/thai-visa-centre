@@ -64,6 +64,10 @@ In addition to serving as a venture partner of [Enyorra Private Equity Pte. Ltd.
 
 Other disclosed shareholders included [Melissa Kang Su Yi](melissa-kang-su-yi.md) (30.01%) and [Paul Wan](paul-wan.md) (7.34%). Paul was also the historical sole shareholder of [A Plus Fintech Pte. Ltd.](../companies/aplus-fintech-pte-ltd.md), where Parin serves as CEO.
 
+On November 14, 2023, [Solartron PCL](../companies/solartron-pcl.md)'s board proposed appointing Parin and Pissanu Nualnuplong as additional directors in connection with a proposed 264-million-baht private placement involving Enyorra.[^7]
+
+In January 2024, Solartron identified New Edge Energy Sub Fund as the intended recipient of the shares but cancelled the proposed capital increase and associated extraordinary general meeting.[^10] The reviewed disclosures do not establish that Parin's proposed appointment was completed.
+
 In July 2024, New Edge Energy Opportunity Sub Fund, operating under [Blomvesg VCC](../companies/blomvesg-vcc.md) and managed by Enyorra, nominated Parin as its representative on TNDT's board.[^8]
 
 Parin joined TNDT's board on July 26, 2024, shortly before New Edge acquired its initial 260 million shares. The fund subsequently accumulated a combined 36.82% ownership interest in TNDT, becoming its largest disclosed shareholder group.
@@ -103,3 +107,5 @@ However, his individual participation in the approval of these investments, pers
 [^8]: https://www.irplus.in.th/Listed/TNDT/general_meeting/agm_20240710145354_T.pdf
 
 [^9]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202108%2F21095864.pdf
+
+[^10]: https://www.settrade.com/th/news-and-articles/news/85473200?symbol=SOLAR
