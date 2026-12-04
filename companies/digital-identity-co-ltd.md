@@ -200,6 +200,10 @@ The first appeared under Business News, while the second was identified as a pre
 
 These publications establish another connection between The Thaiger's commercial coverage and businesses participating in the wider THIM tourism-services ecosystem.
 
+[TNDT](thai-nondestructive-testing-pcl.md)'s 2025 annual report additionally identifies [HashX Co., Ltd.](hashx-co-ltd.md) as responsible for managing WORPT.[^20] HashX is jointly owned by [RPX](rpx-co-ltd.md) (59.998%) and [Hashpay](hashpays-co-ltd.md) (39.998%), with its disclosed business activities including the collection of operational fees associated with cryptocurrency-to-baht conversion.[^21]
+
+HashX is not identified among the service providers named in WORPT's published Terms and Conditions.[^18] Its documented involvement introduces an additional commercial entity into WORPT's operational structure.
+
 ### Government and Commercial Data Processing
 
 Although THIM and WORPT both employ KYC Now Co., Ltd. for identity verification, their published data-processing arrangements differ substantially.[^5][^13]
@@ -249,6 +253,7 @@ The published records do not establish unauthorized information transfers betwee
 | [WiPay Co., Ltd.](wipay-co-ltd.md) | THIM financial promotions and WORPT electronic money services.[^11][^18] |
 | [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md) | WORPT digital asset services.[^18] |
 | [Hashpay Co., Ltd.](hashpays-co-ltd.md) | WORPT development and maintenance; reported association with THIM's initial listing remains unresolved.[^18] |
+| [HashX Co., Ltd.](hashx-co-ltd.md) | WORPT application management according to TNDT's annual report; disclosed business objectives include cryptocurrency conversion fees.[^20][^21] |
 
 The documented operational overlap does not establish common ownership of all listed companies or shared immigration and commercial databases.
 
@@ -279,3 +284,7 @@ The documented operational overlap does not establish common ownership of all li
 [^18]: https://www.worpt.com/terms — WORPT Terms and Conditions.
 
 [^19]: https://weblink.set.or.th/dat/news/202606/1861NWS240620260806581070T.pdf
+
+[^20]: https://www.irplus.in.th/Listed/TNDT/annual/E_ONE_REPORT_TNDT_2025_EN.pdf — TNDT 2025 annual report.
+
+[^21]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202604%2F0953NWS240420261729407750E.pdf — TNDT corporate ownership and investment disclosure.
