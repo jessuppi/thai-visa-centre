@@ -45,6 +45,8 @@ WORPT's Privacy Notice identifies KYC Now as responsible for:[^5]
 - Facial matching.
 - Liveness detection.
 
+WORPT's Privacy Notice also identifies [Hashpay Co., Ltd.](hashpays-co-ltd.md) as a technology provider and personal data processor for the platform.[^5]
+
 The same technology provider therefore performs sensitive identity-verification functions for both government immigration services and commercial financial services.
 
 ## Separation of Government and Commercial Data
