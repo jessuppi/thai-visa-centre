@@ -22,7 +22,7 @@ TNDT's published executive biography identifies the following professional appoi
 | Since July 2024 | TNDT | Director |
 | Since February 2025 | TNDT | Investment Committee Chairman |
 
-TNDT's website additionally identifies Parin as a director of Pholbun Holding Co., Ltd. and Hermit Purple Co., Ltd.
+TNDT's website additionally identifies Parin as a director of [Pholbun Holding Co., Ltd.](../companies/pholbun-holding-co-ltd.md) and Hermit Purple Co., Ltd.
 
 Singaporean accounting and advisory firm Paul Wan & Co. also lists Parin as a director within its financial technology division.[^3]
 
