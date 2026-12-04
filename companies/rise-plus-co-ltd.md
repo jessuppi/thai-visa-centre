@@ -15,9 +15,9 @@ An April 9, 2026 stock exchange disclosure identified the following ownership st
 
 The disclosure identified three directors:
 
-- Thanun Satavuthi — Representative of TNDT.
+- [Thanun Satavuthi](../people/thanun-satavuthi.md) — Representative of TNDT.
 - Thiraphat Kaeokhiao.
-- Jumphol Vatasunthonkul — Representative of TNDT.
+- [Jumphol Vatasunthonkul](../people/jumphol-vatasunthonkul.md) — Representative of TNDT.
 
 Mingmongkhon Internationaltrading is a Thai company incorporated in March 2015 under registration number 0725558000442, whose reported commercial activities include wholesale rice and rice-milling products.[^3]
 
