@@ -6,7 +6,7 @@ Previously registered under the names The Ideal Wedding Company and WWHCurrent, 
 
 ## Corporate Ownership and Management
 
-An August 9, 2021 stock exchange disclosure by M Vision PCL identified A Plus Fintech as wholly owned by Wan Tong Chee, also known professionally as Paul Wan.[^2]
+An August 9, 2021 stock exchange disclosure by M Vision PCL identified A Plus Fintech as wholly owned by Wan Tong Chee, also known professionally as [Paul Wan](../people/paul-wan.md).[^2]
 
 Paul Wan is a Singaporean accountant and corporate finance advisor associated with the accounting firm Paul Wan & Co.
 
@@ -16,7 +16,7 @@ The company's current shareholder register has not been independently obtained.
 
 ## Acquisition of Multitechnology Expert
 
-On August 9, 2021, M Vision's board approved the sale of 340,000 ordinary shares in Multitechnology Expert Co., Ltd. to A Plus Fintech for 10.2 million baht, with the transaction scheduled for August 12.
+On August 9, 2021, M Vision's board approved the sale of 340,000 ordinary shares in [Multitechnology Expert Co., Ltd.](multitechnology-expert-co-ltd.md) to A Plus Fintech for 10.2 million baht, with the transaction scheduled for August 12.
 
 Multitechnology Expert was the issuer of MVP Coin, a digital utility token targeting Thailand's tourism industry.
 
