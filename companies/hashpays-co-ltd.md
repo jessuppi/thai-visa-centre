@@ -1,0 +1,56 @@
+# Hashpay Co., Ltd. (Hashpays)
+
+**HASHPAY CO., LTD.** (บริษัท แฮชเปย์ จำกัด) is a Thai financial technology company incorporated on **December 17, 2021**, under registration number **0105564176625**.
+
+Its initial registered capital was 15 million baht, subsequently increased to **20 million baht on February 5, 2026**.[^1]
+
+Operating under the Hashpays brand, the Bangkok-based company develops cryptocurrency payment infrastructure, electronic identity verification systems, payment processing platforms, and digital wallet applications.[^2][^3]
+
+## Disputed Association With THIM
+
+On June 2, 2026, a [Reddit discussion](../threads/2026-06-02-reddit-crypto-exchange-immigration-app.md) drew attention to the apparent association between Hashpays and the newly launched THIM immigration application on Google Play.
+
+A [subsequent discussion](../threads/2026-06-02-reddit-thim-immigration-app-developer.md) identified Hashpays as the reported publisher, despite promotional announcements crediting [Digital Identity Co., Ltd.](digital-identity-co-ltd.md) with developing THIM.
+
+The original discussion was reportedly flagged as spam and removed within hours.
+
+Hashpay's precise involvement in THIM's development or initial distribution remains unresolved.
+
+## Development of WORPT
+
+WORPT's Terms and Conditions, effective September 25, 2026, explicitly identify Hashpay Company Limited as the company responsible for developing and maintaining the WORPT application.[^4]
+
+WORPT operates under Thailand's TouristDigiPay regulatory sandbox, with responsibilities distributed among four private companies:
+
+| Company | Responsibility |
+| --- | --- |
+| [WiPay Co., Ltd.](wipay-co-ltd.md) | Electronic money services |
+| [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md) | Digital asset services |
+| Hashpay Co., Ltd. | Platform development and maintenance |
+| [KYC Now Co., Ltd.](kyc-now-co-ltd.md) | Biometric identity verification |
+
+WORPT's Privacy Notice identifies both Hashpay and KYC Now as personal data processors acting on behalf of WiPay and Waan Exchange.[^5]
+
+## Connection to THIM's Commercial Ecosystem
+
+KYC Now is also identified as a biometric verification provider for THIM and was the original majority shareholder of Digital Identity.
+
+WiPay promotes its prepaid financial products through THIM, while The Mall Group announced a commercial strategy connecting THIM, Wi Wallet, and WORPT on November 11, 2026.[^6]
+
+These disclosures place Hashpay within the same commercial and technological network as several companies involved in Thailand's official immigration application.
+
+The documented involvement of Hashpay and KYC Now in WORPT is particularly notable given the earlier reports concerning Hashpays' association with THIM.
+
+## References
+
+[^1]: https://www.dataforthai.com/company/0105564176625/
+
+[^2]: https://hashpays.io/
+
+[^3]: https://www.linkedin.com/company/hashpays
+
+[^4]: https://www.worpt.com/terms
+
+[^5]: https://www.worpt.com/privacy
+
+[^6]: https://techsauce.co/pr-news/the-mall-group-tourist-spending-thim-wi-wallet-worpt
