@@ -14,10 +14,10 @@ A June 22, 2026 stock exchange disclosure by QTCG PCL identified WorldTechPro's 
 | --- | ---: |
 | QTCG PCL | 50.99% |
 | [Digital Identity Co., Ltd.](digital-identity-co-ltd.md) | 48.99% |
-| ธิติวัฒน์ เงินนำโชคธนรัตน์ | 0.01% |
-| Natakorn Tanachaihirun | 0.01% |
+| [ธิติวัฒน์ เงินนำโชคธนรัตน์](../people/thitiwat-ngurnnumchokethanarat.md) | 0.01% |
+| [Natakorn Tanachaihirun](../people/natakorn-tanachaihirun.md) | 0.01% |
 
-Natakorn Tanachaihirun was also identified as a director of WorldTechPro and the 75% shareholder of [KYC Now Co., Ltd.](kyc-now-co-ltd.md), which held a 91% interest in Digital Identity.
+[Natakorn Tanachaihirun](../people/natakorn-tanachaihirun.md) was also identified as a director of WorldTechPro and the 75% shareholder of [KYC Now Co., Ltd.](kyc-now-co-ltd.md), which held a 91% interest in Digital Identity.
 
 QTCG disclosed plans to raise approximately 150 million baht to expand its biometric and electronic identity-verification business.
 
@@ -29,8 +29,8 @@ On November 2, 2026, WorldTechPro announced that it was responsible for recruiti
 
 The announcement identified the company's chief executive and director as:
 
-- ปานพิมพ์ เงินนำโชคธนรัตน์ — Chief Executive Officer.
-- ธิติวัฒน์ เงินนำโชคธนรัตน์ — Director.
+- [ปานพิมพ์ เงินนำโชคธนรัตน์](../people/parnpim-ngurnnumchokethanarat.md) — Chief Executive Officer.
+- [ธิติวัฒน์ เงินนำโชคธนรัตน์](../people/thitiwat-ngurnnumchokethanarat.md) — Director.
 
 WorldTechPro claimed to have established a network of more than 40 commercial partners, including:
 
