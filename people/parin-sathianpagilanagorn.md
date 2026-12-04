@@ -58,15 +58,19 @@ These activities establish Parin's involvement in commercial cryptocurrency init
 
 ## Enyorra Private Equity and TNDT
 
-Parin joined TNDT's board on July 26, 2024, shortly before its largest subsequent shareholder, New Edge Energy Opportunity Sub Fund, acquired its initial 260 million shares.
+In addition to serving as a venture partner of [Enyorra Private Equity Pte. Ltd.](../companies/enyorra-private-equity-pte-ltd.md), Parin was identified as a 3.60% shareholder of the Singaporean investment management company in a November 2023 corporate disclosure.[^7]
 
-New Edge operates under [Blomvesg VCC](../companies/blomvesg-vcc.md) and is managed by Enyorra Private Equity, where Parin has served as a venture partner since 2023.
+Other disclosed shareholders included [Melissa Kang Su Yi](melissa-kang-su-yi.md) (30.01%) and [Paul Wan](paul-wan.md) (7.34%). Paul was also the historical sole shareholder of [A Plus Fintech Pte. Ltd.](../companies/aplus-fintech-pte-ltd.md), where Parin serves as CEO.
 
-The fund subsequently accumulated a combined 36.82% ownership interest in TNDT.
+In July 2024, New Edge Energy Opportunity Sub Fund, operating under [Blomvesg VCC](../companies/blomvesg-vcc.md) and managed by Enyorra, nominated Parin as its representative on TNDT's board.[^8]
+
+Parin joined TNDT's board on July 26, 2024, shortly before New Edge acquired its initial 260 million shares. The fund subsequently accumulated a combined 36.82% ownership interest in TNDT, becoming its largest disclosed shareholder group.
 
 On February 28, 2025, Parin became chairman of TNDT's investment committee.[^2]
 
-TNDT's published executive biography identifies no personal shareholding in the company.
+These relationships establish that Parin held a direct financial interest in the investment management company behind TNDT's largest shareholder group, in addition to representing the fund on TNDT's board and subsequently chairing its investment committee.
+
+TNDT's published executive biography identifies no personal shareholding in the company. Parin's beneficial ownership, if any, in New Edge itself remains undocumented, as does his current shareholding in Enyorra.
 
 ## Connection to WORPT
 
@@ -91,3 +95,7 @@ However, his individual participation in the approval of these investments, pers
 [^5]: https://www.modernform.co.th/en/news/news/modernform-joins-hands-with-the-moon-crypto-nft-caf%C3%A9-to-organize-the-art-of-individualism
 
 [^6]: https://www.financemagnates.com/cryptocurrency/news/metaverse-thailand-to-create-tradable-land-nfts/
+
+[^7]: https://storage-th-xbkk.stockradars.co/psims/News/202311/0831NWS171120231844190565E.pdf
+
+[^8]: https://www.irplus.in.th/Listed/TNDT/general_meeting/agm_20240710145354_T.pdf
