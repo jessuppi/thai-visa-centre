@@ -8,23 +8,23 @@ Operating under the Hashpays brand, the Bangkok-based company develops cryptocur
 
 ## Corporate Ownership and Investment in HashX
 
-An April 9, 2026 stock exchange disclosure by Thai Nondestructive Testing PCL (TNDT) identified Hashpay's ownership structure as follows:[^7][^9]
+An April 9, 2026 stock exchange disclosure by [Thai Nondestructive Testing PCL](thai-nondestructive-testing-pcl.md) (TNDT) identified Hashpay's ownership structure as follows:[^7][^9]
 
 | Shareholder | Shares | Ownership |
 | --- | ---: | ---: |
 | [Fasang Pariwuttipong](../people/fasang-pariwuttipong.md) (ฟ้าสาง ปริวุฒิพงศ์) | 1,125,000 | 56.25% |
 | [Prompan Supasoon](../people/prompan-supasoon.md) (พร้อมพันธ์ สุภาสุรย์) | 375,000 | 18.75% |
-| RPX Co., Ltd. | 500,000 | 25% |
+| [RPX Co., Ltd.](rpx-co-ltd.md) | 500,000 | 25% |
 
 The filing identified ดนัย คาลัสซี as Hashpay's sole listed director.
 
-RPX is indirectly controlled by Thai Nondestructive Testing PCL through its subsidiary Rise Plus Co., Ltd.
+RPX is indirectly controlled by Thai Nondestructive Testing PCL through its subsidiary [Rise Plus Co., Ltd.](rise-plus-co-ltd.md).
 
-The same disclosure identified Hashpay as a founding shareholder of **HashX Co., Ltd.** (บริษัท แฮชเอ็กซ์ จำกัด), incorporated on December 1, 2025, with registered capital of 5 million baht.
+The same disclosure identified Hashpay as a founding shareholder of **[HashX Co., Ltd.](hashx-co-ltd.md)** (บริษัท แฮชเอ็กซ์ จำกัด), incorporated on December 1, 2025, with registered capital of 5 million baht.
 
 | Shareholder | Ownership |
 | --- | ---: |
-| RPX Co., Ltd. | 59.998% |
+| [RPX Co., Ltd.](rpx-co-ltd.md) | 59.998% |
 | Hashpay Co., Ltd. | 39.998% |
 | จุมพล วาทะสุนทรกุล | 0.002% |
 | ดนัย คาลัสซี | 0.002% |
