@@ -6,7 +6,9 @@ Its initial registered capital was 1 million baht, subsequently increased to **4
 
 The Bank of Thailand lists the company as holding active authorizations for electronic money services and electronic money transfers.[^2]
 
-In September 2026, the company identified its chairman as General Santipong Thammapiya and its chief executive officer as Suthichai Sripramong.[^3]
+In September 2026, the company identified its chairman as [General Santipong Thampiya (also spelled Santipong Thammapiya)](../people/santipong-thampiya.md) and its chief executive officer as Suthichai Sripramong.[^3]
+
+[Pavin Jittiwongsamarn](../people/pavin-jittiwongsamarn.md) is a co-founder of WiPay and WORPT.[^8]
 
 ## Commercial Partnership With THIM
 
@@ -71,3 +73,5 @@ WORPT's published exit plan identifies March 25, 2028, as its scheduled service 
 [^6]: https://www.worpt.com/privacy
 
 [^7]: https://www.worpt.com/exit-plan
+
+[^8]: https://www.ryt9.com/en/prg/12858956
