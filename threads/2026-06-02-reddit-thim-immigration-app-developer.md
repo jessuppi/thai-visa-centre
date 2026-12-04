@@ -9,7 +9,7 @@
 
 A June 2, 2026 Reddit discussion questioned the development and ownership of the newly launched THIM mobile application promoted as part of Thailand's immigration services.
 
-The original poster referred to an [earlier r/Thailand discussion](https://archive.ph/peIYX) that reportedly identified the application's Google Play publisher as Hashpays, a Bangkok-based cryptocurrency company. According to the poster, the earlier discussion was rapidly flagged as spam and subsequently removed.
+The original poster referred to an [earlier r/Thailand discussion](2026-06-02-reddit-crypto-exchange-immigration-app.md) ([archive](https://archive.ph/peIYX)) that reportedly identified the application's Google Play publisher as Hashpays, a Bangkok-based cryptocurrency company. According to the poster, the earlier discussion was rapidly flagged as spam and subsequently removed.
 
 The poster highlighted the discrepancy between the reported Google Play publisher and [Digital Identity Co., Ltd.](../companies/digital-identity-co-ltd.md), which was publicly credited with developing THIM in promotional announcements.
 
