@@ -72,6 +72,7 @@ The goal is to document these connections through historical records, archived w
 | [Choice Group Asia Co., Ltd.](companies/choice-group-asia-co-ltd.md) | Thailand | Former owner of [ASEAN NOW](brands/asean-now.md) (previously ThaiVisa.com), whose digital assets, including its discussion forums, were acquired by [The Thaiger](brands/the-thaiger.md) in April 2024. |
 | [Digital Identity Co., Ltd.](companies/digital-identity-co-ltd.md) | Thailand | |
 | [FazWaz Co., Ltd.](companies/fazwaz-co-ltd.md) | Thailand | |
+| [Hashpay Co., Ltd. (Hashpays)](companies/hashpays-co-ltd.md) | Thailand | Thai financial technology company incorporated in 2021, operating under the Hashpays brand. Reportedly associated with THIM's initial Google Play listing and subsequently identified as the developer and maintenance provider of WORPT, alongside KYC Now, WiPay and Waan Exchange. |
 | [Issa Systems Co., Ltd.](companies/issa-systems-co-ltd.md) | Thailand | |
 | [Issara Platforms Pte. Ltd.](companies/issara-platforms-pte-ltd.md) | Singapore | |
 | [Kindex Co., Ltd.](companies/kindex-co-ltd.md) | Thailand | Former registered name of [Sawadeevisa (888) Co., Ltd.](companies/sawadeevisa-888-co-ltd.md), a Thai company incorporated in 2016 and renamed in 2021. Both names refer to the same legal entity, rather than two separate companies. |
