@@ -61,7 +61,7 @@ The timing and shared THIM branding warrant examination, although **no corporate
 
 ## June 2026: Disputed App Publisher Identity
 
-On June 2, 2026, a [Reddit discussion](../threads/2026-06-02-reddit-crypto-exchange-immigration-app.md) highlighted THIM's apparent association with Hashpays, a Bangkok-based cryptocurrency company, despite promotional announcements identifying Digital Identity as the application's developer. The discussion was reportedly flagged as spam and removed within hours.
+On June 2, 2026, a [Reddit discussion](../threads/2026-06-02-reddit-crypto-exchange-immigration-app.md) highlighted THIM's apparent association with [Hashpay Co., Ltd.](hashpays-co-ltd.md), operating under the Hashpays brand, despite promotional announcements identifying Digital Identity as the application's developer. The discussion was reportedly flagged as spam and removed within hours.
 
 A [subsequent discussion](../threads/2026-06-02-reddit-thim-immigration-app-developer.md) questioned the conflicting company identities and highlighted similarities between THIM and the recently released Thai TDAC Arrival Card Helper application.
 
@@ -121,14 +121,14 @@ Nevertheless, the discrepancies warrant clarification given the sensitivity of t
 
 Thailand's official THIM application has expanded beyond immigration administration into commercial promotions, financial services, telecommunications, transportation, retail, hospitality, and healthcare.
 
-On November 2, 2026, WorldTechPro Co., Ltd. announced that it was coordinating a network of more than 40 commercial partners providing services and promotional benefits through THIM.[^10]
+On November 2, 2026, [WorldTechPro Co., Ltd.](worldtechpro-co-ltd.md) announced that it was coordinating a network of more than 40 commercial partners providing services and promotional benefits through THIM.[^10]
 
 Named participants include:
 
 - True Corporation.
 - Grab Thailand.
 - The Mall Group.
-- WiPay.
+- [WiPay Co., Ltd.](wipay-co-ltd.md).
 - Minor International and Minor Food Group.
 - Bangkok Dusit Medical Services (BDMS).
 
@@ -148,7 +148,7 @@ THIM users can obtain shopping vouchers and promotional benefits before arriving
 
 ### Shared Biometric Technology Provider
 
-The relationship becomes particularly relevant when examining WORPT, a commercial cryptocurrency-conversion platform operated by Wipay Co., Ltd. and Waan Exchange Co., Ltd.
+The relationship becomes particularly relevant when examining WORPT, a commercial cryptocurrency-conversion platform operated by [WiPay Co., Ltd.](wipay-co-ltd.md) and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md)
 
 WORPT's Privacy Notice explicitly identifies KYC Now Co., Ltd. as a processor responsible for passport authentication, electronic passport-chip processing, facial matching, and liveness detection.[^13]
 
@@ -182,7 +182,7 @@ The available evidence does not establish unlawful data sharing, improper procur
 
 ## WORPT Financial Services, Media Promotion, and Overlapping Identity Infrastructure
 
-On November 5 and November 16, 2026, [The Thaiger](../brands/the-thaiger.md) published articles promoting WORPT, the cryptocurrency-conversion platform operated by Wipay Co., Ltd. and Waan Exchange Co., Ltd.[^14][^15]
+On November 5 and November 16, 2026, [The Thaiger](../brands/the-thaiger.md) published articles promoting WORPT, the cryptocurrency-conversion platform operated by [WiPay Co., Ltd.](wipay-co-ltd.md) and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md)[^14][^15]
 
 The first appeared under Business News, while the second was identified as a press release.
 
@@ -226,6 +226,19 @@ The respective businesses should clarify how their processing environments remai
 
 The published records do not establish unauthorized information transfers between THIM and WORPT or direct involvement by AGENTS CO., LTD.
 
+## THIM–WORPT Corporate Relationships
+
+| Company | Role |
+| --- | --- |
+| Digital Identity Co., Ltd. | THIM development and technical services.[^4][^5] |
+| [KYC Now Co., Ltd.](kyc-now-co-ltd.md) | Original majority shareholder of Digital Identity; acquired East Coast Furnitech's remaining shares in May 2025; biometric verification for THIM and WORPT.[^2][^3][^5][^13] |
+| [WorldTechPro Co., Ltd.](worldtechpro-co-ltd.md) | THIM commercial partnership coordination.[^10] |
+| [WiPay Co., Ltd.](wipay-co-ltd.md) | THIM financial promotions and WORPT electronic money services.[^11][^18] |
+| [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md) | WORPT digital asset services.[^18] |
+| [Hashpay Co., Ltd.](hashpays-co-ltd.md) | WORPT development and maintenance; reported association with THIM's initial listing remains unresolved.[^18] |
+
+The documented operational overlap does not establish common ownership of all six companies or shared immigration and commercial databases.
+
 ## References
 
 [^1]: https://www.dataforthai.com/company/0135567034490/
@@ -249,3 +262,5 @@ The published records do not establish unauthorized information transfers betwee
 [^16]: https://www.sec.or.th/EN/Pages/Shortcut/TouristDigiPay.aspx — Securities and Exchange Commission, official TouristDigiPay regulatory framework.
 
 [^17]: `https://www.worpt.com/exit-plan` — Service Closure and Exit Plan, updated October 5, 2026.
+
+[^18]: https://www.worpt.com/terms — WORPT Terms and Conditions.
