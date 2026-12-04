@@ -47,9 +47,9 @@ The company's current shareholder register has not been independently obtained.
 
 ## Proposed Investment in Solartron
 
-In November 2023, Solartron's board proposed issuing 330 million ordinary shares to Enyorra at 0.80 baht per share, representing a total investment of 264 million baht and a projected ownership interest of 21.61%.
+In November 2023, [Solartron PCL](solartron-pcl.md)'s board proposed issuing 330 million ordinary shares to Enyorra at 0.80 baht per share, representing a total investment of 264 million baht and a projected ownership interest of 21.61%.
 
-The board also proposed appointing Parin Sathianpagilanagorn and Pissanu Nualnuplong as additional directors.[^4]
+The board also proposed appointing [Parin Sathianpagilanagorn](../people/parin-sathianpagilanagorn.md) and Pissanu Nualnuplong as additional directors.[^4]
 
 A subsequent disclosure dated January 5, 2024, identified New Edge Energy Sub Fund, managed by Enyorra, as the intended recipient of the shares.
 
