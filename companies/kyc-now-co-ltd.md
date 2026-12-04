@@ -1,6 +1,10 @@
 # KYC Now Co., Ltd.
 
-**KYC Now Co., Ltd.** is a Thai technology company registered under company registration number **0105567154461**, specializing in identity verification and biometric processing.
+**KYC NOW CO., LTD.** (บริษัท เควายซี นาว จำกัด) is a Thai technology company incorporated on **July 26, 2024**, under registration number **0105567154461**.
+
+Its initial registered capital was 1 million baht, subsequently increased to **10 million baht on April 28, 2026**, the same date on which Digital Identity increased its registered capital to an identical amount.[^6][^7]
+
+Both companies share the same registered office within the S-Oasis building in Chatuchak, Bangkok.
 
 The company has been identified as a technology provider for both Thailand's government immigration infrastructure and commercial financial services targeting international travelers.
 
@@ -25,6 +29,31 @@ KYC Now originally held a 75% ownership interest in [Digital Identity Co., Ltd.]
 On May 15, 2025, East Coast Furnitech sold its entire shareholding in Digital Identity to KYC Now.[^2]
 
 The transaction occurred approximately one year before the public launch of the THIM immigration application developed by Digital Identity in partnership with Thailand's Immigration Bureau.[^3]
+
+## Corporate Connection to WorldTechPro
+
+A June 22, 2026 stock exchange disclosure by QTCG PCL identified KYC Now as holding 91% of Digital Identity, while Natakorn Tanachaihirun retained his 75% ownership of KYC Now.[^8]
+
+The disclosure also established the original ownership structure of [WorldTechPro Co., Ltd.](worldtechpro-co-ltd.md), incorporated on January 9, 2026:
+
+| Shareholder | Ownership |
+| --- | ---: |
+| QTCG PCL | 50.99% |
+| Digital Identity Co., Ltd. | 48.99% |
+| ธิติวัฒน์ เงินนำโชคธนรัตน์ | 0.01% |
+| Natakorn Tanachaihirun | 0.01% |
+
+Natakorn Tanachaihirun was also identified as a director of WorldTechPro.
+
+QTCG disclosed plans to raise approximately 150 million baht to expand its biometric and electronic identity-verification business.
+
+These disclosures establish overlapping ownership and management between three companies performing distinct functions within THIM:
+
+- KYC Now — biometric and document verification.
+- Digital Identity — application development and technical infrastructure.
+- WorldTechPro — commercial partnership recruitment and coordination.
+
+The companies responsible for THIM's biometric processing, application development, and commercial partnerships are therefore connected through documented corporate ownership, rather than merely participating as independent service providers.
 
 ## Immigration and Biometric Processing
 
@@ -73,3 +102,9 @@ The available disclosures do not establish that THIM and WORPT share customer re
 [^4]: https://thim.immigration.go.th/privacy-notice
 
 [^5]: https://www.worpt.com/privacy
+
+[^6]: https://www.dataforthai.com/company/0105567154461/
+
+[^7]: https://www.dataforthai.com/company/0135567034490/
+
+[^8]: https://weblink.set.or.th/dat/news/202606/1861NWS240620260806581070T.pdf
