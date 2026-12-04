@@ -12,10 +12,10 @@ An April 9, 2026 stock exchange disclosure by [Thai Nondestructive Testing PCL](
 | --- | ---: | ---: |
 | [RPX Co., Ltd.](rpx-co-ltd.md) | 29,999 | 59.998% |
 | [Hashpay Co., Ltd.](hashpays-co-ltd.md) | 19,999 | 39.998% |
-| Jumphol Vatasunthonkul | 1 | 0.002% |
-| Danai Galassi | 1 | 0.002% |
+| [Jumphol Vatasunthonkul](../people/jumphol-vatasunthonkul.md) | 1 | 0.002% |
+| [Danai Galassi](../people/danai-galassi.md) | 1 | 0.002% |
 
-The disclosure identified Danai Galassi (spelled Danai Kalassi in the filing) and Pasawit Naliam as directors of HashX.
+The disclosure identified [Danai Galassi](../people/danai-galassi.md) (spelled Danai Kalassi in the filing) and Pasawit Naliam as directors of HashX.
 
 Danai was also identified as Hashpay's sole listed director, while Jumphol served on the boards of RPX and Rise Plus.
 
