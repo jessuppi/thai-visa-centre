@@ -23,7 +23,7 @@ The filing discloses the following ownership structure:
 
 | Shareholder | Shares | Ownership |
 | --- | ---: | ---: |
-| Natakorn Tanachaihirun | 7,500 | 75% |
+| [Natakorn Tanachaihirun](../people/natakorn-tanachaihirun.md) | 7,500 | 75% |
 | Nakanda Tanachaihirun | 1,250 | 12.5% |
 | Tatchaya Tanachaihirun | 1,250 | 12.5% |
 
@@ -41,7 +41,7 @@ A June 22, 2026 stock exchange disclosure by QTCG PCL identified KYC Now as hold
 
 The disclosure also identified Digital Identity as holding a 48.99% ownership interest in [WorldTechPro Co., Ltd.](worldtechpro-co-ltd.md), alongside QTCG PCL, which held 50.99%.
 
-Natakorn Tanachaihirun, the 75% shareholder of KYC Now, was additionally identified as a shareholder and director of WorldTechPro.
+[Natakorn Tanachaihirun](../people/natakorn-tanachaihirun.md), the 75% shareholder of KYC Now, was additionally identified as a shareholder and director of WorldTechPro.
 
 Digital Identity and KYC Now share the same registered office and both increased their registered capital from 1 million to 10 million baht on April 28, 2026.
 
