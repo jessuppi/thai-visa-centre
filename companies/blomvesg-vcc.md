@@ -34,6 +34,14 @@ The fund assured TNDT that its investors, directors and executives had no relate
 
 The identities and individual ownership interests of the underlying investors remain undocumented in the reviewed public disclosures.
 
+## Proposed Investment in Solartron
+
+On January 5, 2024, [Solartron PCL](solartron-pcl.md) identified New Edge Energy Sub Fund, managed by [Enyorra Private Equity Pte. Ltd.](enyorra-private-equity-pte-ltd.md), as the intended recipient of a proposed private placement of 330 million shares at 0.80 baht per share, representing 264 million baht.[^9][^10]
+
+Solartron's November 2023 proposal also included the appointment of [Parin Sathianpagilanagorn](../people/parin-sathianpagilanagorn.md) and Pissanu Nualnuplong as additional directors.[^9]
+
+Solartron cancelled the proposed capital increase and associated extraordinary general meeting in January 2024.[^10] The reviewed disclosures do not establish that the transaction or proposed appointments were subsequently completed, or that the proposed investment funds were redirected to TNDT.
+
 ## Acquisition of TNDT Shares
 
 In August 2024, Blomvesg VCC began acquiring a substantial ownership interest in TNDT through New Edge.
@@ -101,3 +109,7 @@ The fund's specific involvement in TNDT's financial technology investment decisi
 [^7]: https://www.tndt.co.th/en/aboutus/board-group/board-of-directors/57/
 
 [^8]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202604%2F0953NWS240420261729407750E.pdf
+
+[^9]: https://storage-th-xbkk.stockradars.co/psims/News/202311/0831NWS171120231844190565E.pdf
+
+[^10]: https://www.settrade.com/th/news-and-articles/news/85473200?symbol=SOLAR
