@@ -6,6 +6,35 @@ Its initial registered capital was 15 million baht, subsequently increased to **
 
 Operating under the Hashpays brand, the Bangkok-based company develops cryptocurrency payment infrastructure, electronic identity verification systems, payment processing platforms, and digital wallet applications.[^2][^3]
 
+## Corporate Ownership and Investment in HashX
+
+An April 9, 2026 stock exchange disclosure by Thai Nondestructive Testing PCL (TNDT) identified Hashpay's ownership structure as follows:[^7]
+
+| Shareholder | Shares | Ownership |
+| --- | ---: | ---: |
+| ฟ้าสาง ปริวุฒิพงศ์ | 1,125,000 | 56.25% |
+| พร้อมพันธ์ สุภาสุรย์ | 375,000 | 18.75% |
+| RPX Co., Ltd. | 500,000 | 25% |
+
+The filing identified ดนัย คาลัสซี as Hashpay's sole listed director.
+
+RPX is indirectly controlled by Thai Nondestructive Testing PCL through its subsidiary Rise Plus Co., Ltd.
+
+The same disclosure identified Hashpay as a founding shareholder of **HashX Co., Ltd.** (บริษัท แฮชเอ็กซ์ จำกัด), incorporated on December 1, 2025, with registered capital of 5 million baht.
+
+| Shareholder | Ownership |
+| --- | ---: |
+| RPX Co., Ltd. | 59.998% |
+| Hashpay Co., Ltd. | 39.998% |
+| จุมพล วาทะสุนทรกุล | 0.002% |
+| ดนัย คาลัสซี | 0.002% |
+
+HashX's disclosed activities include collecting fees associated with cryptocurrency-to-baht conversion through financial transaction platforms.
+
+Hashpay and HashX also share a director, ดนัย คาลัสซี.
+
+These corporate relationships predate THIM's public launch and WORPT's commercial rollout.
+
 ## Disputed Association With THIM
 
 On June 2, 2026, a [Reddit discussion](../threads/2026-06-02-reddit-crypto-exchange-immigration-app.md) drew attention to the apparent association between Hashpays and the newly launched THIM immigration application on Google Play.
@@ -54,3 +83,5 @@ The documented involvement of Hashpay and KYC Now in WORPT is particularly notab
 [^5]: https://www.worpt.com/privacy
 
 [^6]: https://techsauce.co/pr-news/the-mall-group-tourist-spending-thim-wi-wallet-worpt
+
+[^7]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202604%2F0953NWS240420261729407840T.pdf
