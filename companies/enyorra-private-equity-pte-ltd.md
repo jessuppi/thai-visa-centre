@@ -4,13 +4,28 @@
 
 The company holds a capital markets services licence for fund management issued by the Monetary Authority of Singapore and promotes sustainability-focused investments across the Asia-Pacific region.[^2][^3]
 
+## Corporate History
+
+Enyorra was established in 2018 by [Melissa Kang Su Yi](../people/melissa-kang-su-yi.md), a former investment executive at Morgan Stanley and the International Finance Corporation.
+
+Singaporean corporate records identify two former registered names:[^9]
+
+- Jupiter Impact Partners Pte. Ltd.
+- JI Capital Partners Pte. Ltd.
+
+The company operated under the JI Capital Partners name before being renamed Enyorra Private Equity in November 2023.[^10]
+
+The renaming occurred during the same month that Solartron PCL announced a proposed 264-million-baht investment involving Enyorra and that New Edge Energy Opportunity Sub Fund was established under [Blomvesg VCC](blomvesg-vcc.md).
+
+Enyorra's subsequent investment management activities in Thailand involved overlapping corporate and financial interests with [Parin Sathianpagilanagorn](../people/parin-sathianpagilanagorn.md) and [Paul Wan](../people/paul-wan.md), both of whom were disclosed as shareholders of Enyorra in November 2023.
+
 ## Corporate Ownership and Management
 
 A November 14, 2023 stock exchange disclosure by Solartron PCL identified Enyorra's paid-up capital as S$4,311,698.13 and disclosed the following ownership structure:[^4]
 
 | Shareholder | Ownership |
 | --- | ---: |
-| Melissa Kang Su Yi | 30.01% |
+| [Melissa Kang Su Yi](../people/melissa-kang-su-yi.md) | 30.01% |
 | Yap Kian Woon | 24.58% |
 | Yasushi Ujioka | 11.06% |
 | Feng Limin | 10.25% |
@@ -24,7 +39,7 @@ A November 14, 2023 stock exchange disclosure by Solartron PCL identified Enyorr
 | Han Wan Hoon | 1.55% |
 | Kimberli Ng Yen Yen | 0.78% |
 
-The disclosure identified Melissa Kang Su Yi, Yasushi Ujioka and Kimberli Ng Yen Yen as directors, with Melissa serving as the authorized director.
+The disclosure identified [Melissa Kang Su Yi](../people/melissa-kang-su-yi.md), Yasushi Ujioka and Kimberli Ng Yen Yen as directors, with Melissa serving as the authorized director.
 
 Singapore's financial regulator also identifies Melissa as Enyorra's chief executive officer.
 
@@ -58,7 +73,7 @@ Although Enyorra itself also had 13 disclosed shareholders in November 2023, the
 
 ## Connections to Earlier Cryptocurrency Ventures
 
-Enyorra's historical ownership structure establishes overlapping financial interests involving Paul Wan and Parin Sathianpagilanagorn.
+Enyorra's historical ownership structure establishes overlapping financial interests involving [Paul Wan](../people/paul-wan.md) and [Parin Sathianpagilanagorn](../people/parin-sathianpagilanagorn.md).
 
 Paul was identified in 2021 corporate disclosures as the sole shareholder of [A Plus Fintech Pte. Ltd.](aplus-fintech-pte-ltd.md), where Parin serves as chief executive officer.
 
@@ -93,3 +108,7 @@ Its specific involvement in WORPT's commercial arrangements, investment returns 
 [^7]: https://lssmedia.setlink.set.or.th/2026/6M/TNDT-6M69-ListedCompanySnapshot-TH.html
 
 [^8]: https://www.tndt.co.th/en/aboutus/board-group/investment-committee/57/
+
+[^9]: https://www.sgpbusiness.com/company/Enyorra-Private-Equity-Pte-Ltd
+
+[^10]: https://www.preqin.com/data/profile/fund-manager/enyorra-private-equity/332492
