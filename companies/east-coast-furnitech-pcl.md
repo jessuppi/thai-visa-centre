@@ -6,6 +6,37 @@ The company began trading on Thailand's Market for Alternative Investment (mai) 
 
 Its historical business activities include furniture manufacturing, renewable energy investments and agricultural trading.
 
+## Historical Cryptocurrency Mining Operations
+
+On December 16, 2021, East Coast Furnitech's board approved an investment of up to 80 million baht in cryptocurrency mining through ECF Holdings Co., Ltd., its 94.44%-owned subsidiary.[^7]
+
+ECF Holdings had originally been established in February 2015 to distribute furniture and other consumer products.
+
+The subsidiary commenced Bitcoin and Ethereum mining operations in late 2021.
+
+By September 30, 2022, the mining investment had a reported net book value of 21.23 million baht. No further capital had been invested after the first quarter of 2022.
+
+The company's 2023 annual report disclosed the following financial results for its cryptocurrency operations during 2022:[^8]
+
+| Attribute | Amount |
+| --- | ---: |
+| Bitcoin revenue | 410,000 baht |
+| Ethereum revenue | 5.97 million baht |
+| Operating expenses | 12.33 million baht |
+| **Operating loss** | **5.95 million baht** |
+
+On November 10, 2022, East Coast Furnitech's board approved the termination of cryptocurrency mining operations, citing rising electricity costs and declining cryptocurrency prices.
+
+The company disclosed plans to sell its mining equipment to General Construction Co., Ltd. for 20 million baht, payable in monthly installments without interest.[^7]
+
+Its subsequent annual report confirmed the equipment disposal and reported an accounting gain of approximately 300,000 baht on the sale.[^8]
+
+Approximately two years after withdrawing from cryptocurrency mining, East Coast Furnitech entered the biometric identity-verification industry through its joint venture with KYC Now.
+
+This establishes a history of cryptocurrency-related commercial activity preceding the company's investment in Digital Identity, THIM's eventual developer.
+
+No direct relationship between ECF Holdings' cryptocurrency mining operations and THIM or WORPT has been established.
+
 ## Establishment of Digital Identity
 
 On November 7, 2024, East Coast Furnitech's board approved the establishment of [Digital Identity Co., Ltd.](digital-identity-co-ltd.md) as a joint venture with [KYC Now Co., Ltd.](kyc-now-co-ltd.md).[^2]
@@ -96,3 +127,7 @@ No continuing ownership, contractual relationship or direct operational involvem
 [^5]: https://press.aboutamazon.com/aws/2026/5/digital-identity-co-modernizes-thailand-immigration-bureau-services-with-aws
 
 [^6]: https://thim.immigration.go.th/privacy-notice
+
+[^7]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202211%2F22131870.pdf
+
+[^8]: https://www.eastcoast.co.th/wp-content/uploads/2024/03/Annual-Report-2023-Form-56-1-One-Report.pdf
