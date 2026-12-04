@@ -4,6 +4,29 @@
 
 The company historically specialized in industrial testing, inspection and safety certification for the energy, petroleum, natural gas and infrastructure sectors.
 
+## Family Leadership and Corporate Governance
+
+TNDT maintains a longstanding family leadership structure, with four related individuals occupying senior executive and board positions.
+
+The company's 2025 annual report discloses the following family relationships and individual shareholdings:[^5]
+
+| Person | Relationship to CEO | Position | Ownership |
+| --- | --- | --- | ---: |
+| [Suwat Dangpibulskul](../people/suwat-dangpibulskul.md) | Father | Board Chairman | 1.33% |
+| [Chomduen Satavuthi](../people/chomduen-satavuthi.md) | Mother | Executive Committee Chairwoman | 14.07% |
+| [Krirkkiat Satavuthi](../people/krirkkiat-satavuthi.md) | Uncle | Director | 1.48% |
+| [Thanun Satavuthi](../people/thanun-satavuthi.md) | — | CEO and Managing Director | 0.22% |
+
+Together, these four individuals held 296,083,240 shares, representing approximately **17.1% of TNDT's outstanding shares**.
+
+Suwat, Chomduen and Krirkkiat have served on TNDT's board since April 2007, preceding the company's public listing.
+
+Thanun assumed the position of chief executive officer in 2025, following more than a decade in the company's senior management. The annual report additionally identifies him as an investment committee member, acting chief strategy officer and acting chief technology officer.
+
+TNDT's diversification into agricultural trading and financial technology has therefore occurred under the executive leadership of the next generation of the same family.
+
+Thanun's additional directorship in Rise Plus and personal shareholding in RPX further connect the family's executive management of TNDT with the corporate investment structure behind Hashpay and HashX.
+
 ## Corporate Diversification
 
 Following declining financial performance in its traditional industrial inspection business, TNDT expanded into radiation technology, agricultural trading, digital marketing and financial technology.
@@ -58,3 +81,5 @@ These investments also connect TNDT to the wider commercial network associated w
 [^3]: https://lssmedia.setlink.set.or.th/2026/6M/TNDT-6M69-ListedCompanySnapshot-EN.html
 
 [^4]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202604%2F0953NWS240420261729407750E.pdf
+
+[^5]: https://eonemedia.setlink.set.or.th/report/0953/2025/1774062449559.pdf
