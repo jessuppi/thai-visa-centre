@@ -20,6 +20,8 @@ A November 7, 2024 Stock Exchange of Thailand disclosure by [East Coast Furnitec
 
 All three shareholders were also identified as directors.
 
+Business reporting accompanying the November 2024 joint venture announcement identified [Natakorn Tanachaihirun](../people/natakorn-tanachaihirun.md) as KYC Now's founder.[^9] Amazon Web Services subsequently identified him as Digital Identity's chief executive officer in its May 28, 2026 announcement concerning THIM.[^3]
+
 These disclosures establish the company's historical ownership structure as of November 2024, but do not necessarily reflect its current ownership.
 
 ## Acquisition of Digital Identity
@@ -108,3 +110,5 @@ The available disclosures do not establish that THIM and WORPT share customer re
 [^7]: https://www.dataforthai.com/company/0135567034490/
 
 [^8]: https://weblink.set.or.th/dat/news/202606/1861NWS240620260806581070T.pdf
+
+[^9]: https://www.share2trade.com/news/36257/ecf-ผนึก-kyc-now-ตั้งบริษัทร่วมทุน-แตกไลน์ธุรกิจใหม่-เสริมแกร่ง
