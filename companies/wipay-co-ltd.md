@@ -50,6 +50,10 @@ Hashpay had previously been identified in [June 2026 Reddit discussions](../thre
 
 WORPT's Privacy Notice therefore identifies Hashpay and KYC Now as technology providers for the same platform within the wider financial services ecosystem associated with THIM, although Hashpay' role in THIM itself remains unresolved.
 
+[TNDT](thai-nondestructive-testing-pcl.md)'s 2025 annual report additionally identifies [HashX Co., Ltd.](hashx-co-ltd.md) as responsible for managing WORPT.[^9] HashX is jointly owned by [RPX](rpx-co-ltd.md) (59.998%) and [Hashpay](hashpays-co-ltd.md) (39.998%), with its disclosed business activities including the collection of operational fees associated with cryptocurrency-to-baht conversion.[^10]
+
+HashX is not identified among the service providers named in WORPT's published Terms and Conditions.[^11] Its documented involvement introduces an additional commercial entity into WORPT's operational structure.
+
 ## Customer Data and Financial Obligations
 
 WORPT's Privacy Notice describes the processing of passport records, immigration stamps, facial biometric information, financial histories, and cryptocurrency transactions.
@@ -75,3 +79,9 @@ WORPT's published exit plan identifies March 25, 2028, as its scheduled service 
 [^7]: https://www.worpt.com/exit-plan
 
 [^8]: https://www.ryt9.com/en/prg/12858956
+
+[^9]: https://www.irplus.in.th/Listed/TNDT/annual/E_ONE_REPORT_TNDT_2025_EN.pdf — TNDT 2025 annual report.
+
+[^10]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202604%2F0953NWS240420261729407750E.pdf — TNDT corporate ownership and investment disclosure.
+
+[^11]: https://www.worpt.com/terms — WORPT Terms and Conditions.
