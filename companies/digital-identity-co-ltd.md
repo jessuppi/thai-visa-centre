@@ -59,6 +59,18 @@ Separately, [Agents Co., Ltd.](agents-co-ltd.md), which is associated with [Thai
 
 The timing and shared THIM branding warrant examination, although **no corporate or contractual relationship between Digital Identity and Agents Co., Ltd. has been established**.
 
+## June 2026: Disputed App Publisher Identity
+
+On June 2, 2026, a [Reddit discussion](../threads/2026-06-02-reddit-crypto-exchange-immigration-app.md) highlighted THIM's apparent association with Hashpays, a Bangkok-based cryptocurrency company, despite promotional announcements identifying Digital Identity as the application's developer. The discussion was reportedly flagged as spam and removed within hours.
+
+A [subsequent discussion](../threads/2026-06-02-reddit-thim-immigration-app-developer.md) questioned the conflicting company identities and highlighted similarities between THIM and the recently released Thai TDAC Arrival Card Helper application.
+
+On June 3, a traveler reported that immigration officers at Suvarnabhumi Airport were unfamiliar with THIM and could not retrieve the arrival card submitted through the application. An officer reportedly entered the information manually and advised the traveler to use the correct TDAC website in the future.
+
+By November 2026, both Google Play and Apple's App Store identified the Royal Thai Police as THIM's publisher, while Google Play listed Digital Identity's corporate domain as the application's support contact.[^6][^7]
+
+The circumstances surrounding Hashpays' reported involvement and THIM's initial publishing arrangements remain unresolved.
+
 ## Discrepancies in THIM's App Store Privacy Disclosures
 
 The official THIM application is distributed through Google Play and Apple's App Store under the Royal Thai Police's developer identity.
