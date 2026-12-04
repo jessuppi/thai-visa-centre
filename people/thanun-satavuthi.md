@@ -27,9 +27,9 @@ TNDT's 2025 annual report discloses the following family relationships and indiv
 
 | Person | Relationship | TNDT position | Ownership |
 | --- | --- | --- | ---: |
-| Suwat Dangpibulskul | Father | Board Chairman | 1.33% |
-| Chomduen Satavuthi | Mother | Executive Committee Chairwoman | 14.07% |
-| Krirkkiat Satavuthi | Uncle | Director | 1.48% |
+| [Suwat Dangpibulskul](suwat-dangpibulskul.md) | Father | Board Chairman | 1.33% |
+| [Chomduen Satavuthi](chomduen-satavuthi.md) | Mother | Executive Committee Chairwoman | 14.07% |
+| [Krirkkiat Satavuthi](krirkkiat-satavuthi.md) | Uncle | Director | 1.48% |
 | Thanun Satavuthi | — | CEO and Managing Director | 0.22% |
 
 Together, these four executives held approximately 17.1% of TNDT's outstanding shares according to the annual report.[^2]
