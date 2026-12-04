@@ -10,7 +10,7 @@ A November 7, 2024 stock exchange disclosure by [East Coast Furnitech PCL](../co
 | --- | ---: | ---: |
 | [Natakorn Tanachaihirun](natakorn-tanachaihirun.md) | 7,500 | 75% |
 | Nakanda Tanachaihirun | 1,250 | 12.5% |
-| Tatchaya Tanachaihirun | 1,250 | 12.5% |
+| [Tatchaya Tanachaihirun](tatchaya-tanachaihirun.md) | 1,250 | 12.5% |
 
 All three shareholders were also identified as directors of the company.
 
