@@ -6,7 +6,7 @@ Originally incorporated as Digital Asset Center Co., Ltd. with registered capita
 
 Operating under the WaanX brand, the company holds licenses for cryptocurrency and digital token exchange and brokerage services under the supervision of Thailand's Securities and Exchange Commission (SEC).[^2][^3]
 
-The company's website identifies Chaval Jiaravanon as its chief executive officer.[^4]
+The company's website identifies [Chaval Jiaravanon](../people/chaval-jiaravanon.md) as its chief executive officer.[^4]
 
 ## Corporate Capital and Management
 
@@ -23,7 +23,7 @@ Contemporary reporting differs on the March 2024 figure: Siam Blockchain reporte
 
 Thai business reporting in October 2023 and March 2024 identified three company directors:
 
-- Chaval Jiaravanon (ชวัล เจียรวนนท์).
+- [Chaval Jiaravanon](../people/chaval-jiaravanon.md) (ชวัล เจียรวนนท์).
 - Pornpring Suksantisuwan (พรพริ้ง สุขสันติสุวรรณ).
 - เมธาวี สุคัมภีรานนท์.
 
