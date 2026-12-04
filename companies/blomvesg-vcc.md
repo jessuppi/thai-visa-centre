@@ -24,9 +24,11 @@ The fund's stated investment strategy emphasized sustainability, energy-related 
 The July 2024 documents identified two directors of Blomvesg VCC:
 
 - Melissa Kang Su Yi.
-- Kimberling Yen Yen (identified as Kimberli Ng Yen Yen in a subsequent SEC filing).
+- Kimberling Yen Yen (identified as [Kimberli Ng Yen Yen](../people/kimberli-ng-yen-yen.md) in a subsequent SEC filing).
 
 Melissa is also identified by the Monetary Authority of Singapore as chief executive officer of Enyorra Private Equity, which holds a capital markets services licence for fund management.[^3][^4]
+
+Both Melissa and Kimberli were identified as authorized regulatory contacts for Blomvesg in its September 5, 2024 securities acquisition filing concerning New Edge's initial TNDT investment.[^4]
 
 TNDT disclosed that New Edge had 13 investors whose identities were not made public, citing Singapore's personal data protection legislation.
 
