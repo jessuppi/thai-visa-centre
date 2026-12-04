@@ -14,7 +14,7 @@ A November 7, 2024 Stock Exchange of Thailand disclosure by East Coast Furnitech
 
 | Shareholder | Shares | Ownership |
 | --- | ---: | ---: |
-| Natakorn Tanachaihirun | 7,500 | 75% |
+| [Natakorn Tanachaihirun](../people/natakorn-tanachaihirun.md) | 7,500 | 75% |
 | Nakanda Tanachaihirun | 1,250 | 12.5% |
 | Tatchaya Tanachaihirun | 1,250 | 12.5% |
 
@@ -32,7 +32,7 @@ The transaction occurred approximately one year before the public launch of the 
 
 ## Corporate Connection to WorldTechPro
 
-A June 22, 2026 stock exchange disclosure by QTCG PCL identified KYC Now as holding 91% of Digital Identity, while Natakorn Tanachaihirun retained his 75% ownership of KYC Now.[^8]
+A June 22, 2026 stock exchange disclosure by QTCG PCL identified KYC Now as holding 91% of Digital Identity, while [Natakorn Tanachaihirun](../people/natakorn-tanachaihirun.md) retained his 75% ownership of KYC Now.[^8]
 
 The disclosure also established the original ownership structure of [WorldTechPro Co., Ltd.](worldtechpro-co-ltd.md), incorporated on January 9, 2026:
 
@@ -40,10 +40,10 @@ The disclosure also established the original ownership structure of [WorldTechPr
 | --- | ---: |
 | QTCG PCL | 50.99% |
 | Digital Identity Co., Ltd. | 48.99% |
-| ธิติวัฒน์ เงินนำโชคธนรัตน์ | 0.01% |
-| Natakorn Tanachaihirun | 0.01% |
+| [ธิติวัฒน์ เงินนำโชคธนรัตน์](../people/thitiwat-ngurnnumchokethanarat.md) | 0.01% |
+| [Natakorn Tanachaihirun](../people/natakorn-tanachaihirun.md) | 0.01% |
 
-Natakorn Tanachaihirun was also identified as a director of WorldTechPro.
+[Natakorn Tanachaihirun](../people/natakorn-tanachaihirun.md) was also identified as a director of WorldTechPro.
 
 QTCG disclosed plans to raise approximately 150 million baht to expand its biometric and electronic identity-verification business.
 
