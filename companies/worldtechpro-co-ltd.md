@@ -6,6 +6,23 @@ Its registered business activities include identity verification, passport authe
 
 The company was incorporated less than five months before the public announcement of the THIM immigration application.
 
+## Corporate Ownership and Management
+
+A June 22, 2026 stock exchange disclosure by QTCG PCL identified WorldTechPro's original shareholder structure as follows:[^5]
+
+| Shareholder | Ownership |
+| --- | ---: |
+| QTCG PCL | 50.99% |
+| [Digital Identity Co., Ltd.](digital-identity-co-ltd.md) | 48.99% |
+| ธิติวัฒน์ เงินนำโชคธนรัตน์ | 0.01% |
+| Natakorn Tanachaihirun | 0.01% |
+
+Natakorn Tanachaihirun was also identified as a director of WorldTechPro and the 75% shareholder of [KYC Now Co., Ltd.](kyc-now-co-ltd.md), which held a 91% interest in Digital Identity.
+
+QTCG disclosed plans to raise approximately 150 million baht to expand its biometric and electronic identity-verification business.
+
+WorldTechPro's involvement in THIM's commercial partnerships therefore represents an expansion of business activities within a network of companies connected through corporate ownership and overlapping management.
+
 ## Commercial Partnerships Within THIM
 
 On November 2, 2026, WorldTechPro announced that it was responsible for recruiting and coordinating commercial partners for THIM, the immigration application developed by [Digital Identity Co., Ltd.](digital-identity-co-ltd.md) in partnership with Thailand's Immigration Bureau.[^2]
@@ -50,3 +67,5 @@ The company's contractual arrangements with the Immigration Bureau, partner sele
 [^3]: https://www.ryt9.com/en/prg/12846790
 
 [^4]: https://techsauce.co/pr-news/the-mall-group-tourist-spending-thim-wi-wallet-worpt
+
+[^5]: https://weblink.set.or.th/dat/news/202606/1861NWS240620260806581070T.pdf
