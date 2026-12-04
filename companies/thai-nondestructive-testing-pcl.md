@@ -35,7 +35,7 @@ An April 9, 2026 stock exchange disclosure established the following corporate o
 
 Based on these disclosed shareholdings, TNDT's calculated indirect economic interests were approximately 17.5% in Hashpay and 49% in HashX.
 
-TNDT's chief executive officer, Thanun Satavuthi, was identified as a director of Rise Plus and minority shareholder of RPX.
+TNDT's chief executive officer, [Thanun Satavuthi](../people/thanun-satavuthi.md), was identified as a director of Rise Plus and minority shareholder of RPX.
 
 [Jumphol Vatasunthonkul](../people/jumphol-vatasunthonkul.md) was identified as a director representing TNDT within Rise Plus and RPX, alongside his minority shareholding in HashX.
 
