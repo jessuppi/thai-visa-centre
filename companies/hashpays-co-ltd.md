@@ -8,12 +8,12 @@ Operating under the Hashpays brand, the Bangkok-based company develops cryptocur
 
 ## Corporate Ownership and Investment in HashX
 
-An April 9, 2026 stock exchange disclosure by Thai Nondestructive Testing PCL (TNDT) identified Hashpay's ownership structure as follows:[^7]
+An April 9, 2026 stock exchange disclosure by Thai Nondestructive Testing PCL (TNDT) identified Hashpay's ownership structure as follows:[^7][^9]
 
 | Shareholder | Shares | Ownership |
 | --- | ---: | ---: |
-| ฟ้าสาง ปริวุฒิพงศ์ | 1,125,000 | 56.25% |
-| พร้อมพันธ์ สุภาสุรย์ | 375,000 | 18.75% |
+| [Fasang Pariwuttipong](../people/fasang-pariwuttipong.md) (ฟ้าสาง ปริวุฒิพงศ์) | 1,125,000 | 56.25% |
+| [Prompan Supasoon](../people/prompan-supasoon.md) (พร้อมพันธ์ สุภาสุรย์) | 375,000 | 18.75% |
 | RPX Co., Ltd. | 500,000 | 25% |
 
 The filing identified ดนัย คาลัสซี as Hashpay's sole listed director.
@@ -99,3 +99,5 @@ The documented involvement of Hashpay and KYC Now in WORPT is particularly notab
 [^7]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202604%2F0953NWS240420261729407840T.pdf
 
 [^8]: https://www.settrade.com/th/equities/quote/QTCG/company-profile/major-shareholders
+
+[^9]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202604%2F0953NWS240420261729407750E.pdf — English-language version of TNDT's disclosure.
