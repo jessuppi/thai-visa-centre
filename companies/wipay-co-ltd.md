@@ -33,20 +33,20 @@ WiPay provides electronic money services, while Waan Exchange handles digital as
 
 On November 11, 2026, The Mall Group announced a commercial strategy integrating THIM, Wi Wallet, and WORPT to encourage spending by international travelers.[^5]
 
-## Connection to HashPays and KYC Now
+## Connection to Hashpay and KYC Now
 
 WORPT's Privacy Notice identifies WiPay and Waan Exchange as joint data controllers and explicitly names two private technology providers:[^6]
 
 | Company | Responsibility |
 | --- | --- |
-| [HashPays Co., Ltd.](hashpays-co-ltd.md) | WORPT platform development |
+| [Hashpay Co., Ltd.](hashpays-co-ltd.md) | WORPT platform development |
 | [KYC Now Co., Ltd.](kyc-now-co-ltd.md) | Passport authentication and biometric verification |
 
-KYC Now is also identified as a biometric processor for THIM and was the original majority shareholder of Digital Identity.
+KYC Now is also identified as a biometric processor for THIM and was the original majority shareholder of [Digital Identity Co., Ltd.](digital-identity-co-ltd.md).
 
-HashPays had previously been identified in [June 2026 Reddit discussions](../threads/2026-06-02-reddit-thim-immigration-app-developer.md) questioning THIM's initial publishing arrangements.
+Hashpay had previously been identified in [June 2026 Reddit discussions](../threads/2026-06-02-reddit-thim-immigration-app-developer.md) questioning THIM's initial publishing arrangements.
 
-WORPT's Privacy Notice therefore establishes a documented commercial relationship between HashPays and KYC Now within the wider financial services ecosystem associated with THIM, although HashPays' role in THIM itself remains unresolved.
+WORPT's Privacy Notice therefore identifies Hashpay and KYC Now as technology providers for the same platform within the wider financial services ecosystem associated with THIM, although Hashpay' role in THIM itself remains unresolved.
 
 ## Customer Data and Financial Obligations
 
