@@ -34,11 +34,13 @@ The company promotes investments focused on climate change mitigation, sustainab
 
 A November 14, 2023 stock exchange disclosure by Solartron PCL identified Melissa as Enyorra's largest individual shareholder, holding **30.01%** of the company.[^5]
 
-The disclosure also identified her as an authorized director, serving alongside Yasushi Ujioka and Kimberli Ng Yen Yen.
+The disclosure also identified her as an authorized director, serving alongside Yasushi Ujioka and [Kimberli Ng Yen Yen](kimberli-ng-yen-yen.md).
 
 Other disclosed shareholders included [Paul Wan](paul-wan.md), holding 7.34%, and [Parin Sathianpagilanagorn](parin-sathianpagilanagorn.md), holding 3.60%.
 
-TNDT's July 2024 shareholder meeting documents subsequently identified Melissa as a director of both Enyorra and Blomvesg VCC.[^6]
+TNDT's July 2024 shareholder meeting documents subsequently identified both Melissa and Kimberli as directors of Enyorra and Blomvesg VCC.[^6]
+
+Blomvesg's September 5, 2024 securities acquisition filing also identified both executives as authorized regulatory contacts concerning New Edge's initial investment in TNDT.[^8]
 
 Her current individual shareholding in either company has not been independently established.
 
@@ -81,3 +83,5 @@ Melissa's personal involvement in approving these investments, beneficial owners
 [^6]: https://www.irplus.in.th/Listed/TNDT/general_meeting/agm_20240710145354_T.pdf
 
 [^7]: https://enyorra.org/our-team
+
+[^8]: https://web-r246-api.sec.or.th/api/forms/pdf/publish/66d9673e310679d5febfea1c
