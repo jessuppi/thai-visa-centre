@@ -14,7 +14,7 @@ TNDT's published executive biography identifies the following professional appoi
 | --- | --- | --- |
 | 2019–2020 | AEC Securities PCL | Designated Senior Vice President, Innovation Team |
 | 2019–2021 | Skywell (Thailand) Co., Ltd. | Chief Marketing Officer |
-| Since 2019 | Nomono Co., Ltd. | Founder and Advisor |
+| Since 2019 | [Nomono Co., Ltd.](../companies/nomono-co-ltd.md) | Founder and Advisor |
 | Since 2019 | Sea Consul Engineering Co., Ltd. | Advisor |
 | Since 2021 | Aplus Fintech Pte. Ltd. | CEO |
 | 2021 | MVP Coin | Co-founder |
@@ -29,6 +29,8 @@ Singaporean accounting and advisory firm Paul Wan & Co. also lists Parin as a di
 ## Electric Vehicle Investments and Directorships
 
 Before his involvement in MVP Coin, Parin held executive and corporate management positions within Thailand's electric vehicle industry.
+
+Thai corporate records identify Nomono and Pholbun Holding as sharing the same registered corporate address in Bangkok.[^14][^15] Nomono was incorporated in April 2015, approximately four years before the commencement of Parin's founder and advisor appointment as stated in TNDT's executive biography. A direct ownership relationship between the companies has not been established.
 
 A November 25, 2020 stock exchange disclosure by TWZ Corporation PCL identified Parin under the alternative English spelling **Prinn Sathianparkironnakorn**. The original Thai-language disclosure identifies him using the same Thai name found in TNDT's executive biography.[^12][^13]
 
@@ -142,3 +144,7 @@ However, his individual participation in the approval of these investments, pers
 [^12]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202011%2F20132958.pdf
 
 [^13]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202011%2F20132959.pdf
+
+[^14]: https://www.dataforthai.com/company/0105558059922/
+
+[^15]: https://data.creden.co/company/general/0105562203919
