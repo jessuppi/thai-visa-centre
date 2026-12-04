@@ -14,7 +14,7 @@ Stock exchange disclosures published in November 2024 and June 2026 identify the
 
 His calculated indirect economic interest in Digital Identity is based on his disclosed 75% ownership of KYC Now and the latter's disclosed 91% ownership of Digital Identity in June 2026.
 
-Nakanda Tanachaihirun and Tatchaya Tanachaihirun were also identified as directors and shareholders of KYC Now, each holding 12.5% in November 2024.
+[Nakanda Tanachaihirun](nakanda-tanachaihirun.md) and [Tatchaya Tanachaihirun](tatchaya-tanachaihirun.md) were also identified as directors and shareholders of KYC Now, each holding 12.5% in November 2024.
 
 ## Immigration and Commercial Technology
 
