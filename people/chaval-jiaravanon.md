@@ -1,0 +1,82 @@
+# Chaval Jiaravanon
+
+**Chaval Jiaravanon** (ชวัล เจียรวนนท์), also known as Richie, is a Thai technology entrepreneur, blockchain investor and chief executive officer of [Waan Exchange Co., Ltd.](../companies/waan-exchange-co-ltd.md), the licensed digital asset exchange providing cryptocurrency-conversion services for WORPT.
+
+## Professional Background
+
+Chaval's published professional biographies identify several appointments within the education technology, blockchain and financial technology sectors:[^1][^2]
+
+| Organization | Position |
+| --- | --- |
+| Snapask Thailand | Former CEO |
+| Lightnet Group | Former Chief Digital Officer |
+| Velo Labs | Former Director |
+| Infinity Ventures Crypto (IVC) | Partner |
+| Waan Exchange Co., Ltd. | CEO and Director |
+
+Before establishing his career in digital asset exchange services, Chaval participated in developing blockchain-based financial infrastructure and investing in blockchain-related technology businesses.
+
+## Family Business Connections
+
+Chaval is the son of Chatchaval Jiaravanon, a businessman belonging to the family associated with Thailand's Charoen Pokphand Group.[^3][^4]
+
+His father has also held significant executive positions within blockchain and financial technology ventures, including Lightnet.
+
+Chaval's earlier appointments at Lightnet and Velo therefore overlap with his father's commercial interests in blockchain-based financial infrastructure.
+
+However, these family and professional relationships do not independently establish ownership of Waan Exchange by Charoen Pokphand Group.
+
+## Waan Exchange
+
+Waan Exchange was incorporated on January 28, 2022, initially under the name Digital Asset Center Co., Ltd.
+
+The company received its digital asset exchange and brokerage licenses on September 29, 2023.
+
+Thai business reporting in October 2023 identified Chaval as one of three directors:[^3]
+
+- Chaval Jiaravanon.
+- Pornpring Suksantisuwan.
+- เมธาวี สุคัมภีรานนท์.
+
+Chaval was identified as holding authorized signing authority.
+
+On March 27, 2024, Waan Exchange received regulatory authorization to commence digital asset operations.[^5]
+
+The company's website identifies Chaval as its chief executive officer.[^1]
+
+His individual shareholding in Waan Exchange and the company's underlying ownership structure remain unverified.
+
+## Participation in WORPT
+
+On September 25, 2026, Waan Exchange received approval to participate in Thailand's TouristDigiPay regulatory sandbox.[^6]
+
+The company subsequently launched WORPT in cooperation with [WiPay Co., Ltd.](../companies/wipay-co-ltd.md), providing cryptocurrency-conversion services targeting international travelers.[^7]
+
+WORPT's published Privacy Notice identifies Waan Exchange and WiPay as joint data controllers, alongside two technology providers:[^8]
+
+- [Hashpay Co., Ltd.](../companies/hashpays-co-ltd.md) — application development and maintenance.
+- [KYC Now Co., Ltd.](../companies/kyc-now-co-ltd.md) — passport authentication and biometric verification.
+
+KYC Now also provides biometric verification services for Thailand's THIM immigration application and is the majority shareholder of its developer, [Digital Identity Co., Ltd.](../companies/digital-identity-co-ltd.md), according to June 2026 corporate disclosures.
+
+Chaval's executive position at Waan Exchange consequently connects him to the regulated cryptocurrency-exchange component of the wider commercial network associated with THIM.
+
+His personal financial interests in WORPT, individual involvement in its technology arrangements and any direct contractual relationship with Thailand's Immigration Bureau remain undocumented.
+
+## References
+
+[^1]: https://waanx.com/en/company
+
+[^2]: https://www.ivcrypto.io/team/
+
+[^3]: https://www.thairath.co.th/money/investment/digital_assets/2733332
+
+[^4]: https://mgronline.com/stockmarket/detail/9660000093197
+
+[^5]: https://www.thairath.co.th/money/investment/digital_assets/2774134
+
+[^6]: https://www.sec.or.th/TH/Pages/Shortcut/DigitalCapitalMarketInnovationSandbox.aspx
+
+[^7]: https://www.prnewswire.com/apac/news-releases/worpt-now-available-under-thailands-tourist-digipay-regulatory-sandbox-302919257.html
+
+[^8]: https://www.worpt.com/privacy
