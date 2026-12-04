@@ -38,7 +38,9 @@ The project's 2022 whitepaper identifies three principal participants:[^4]
 | Parin Sathianpagilanagorn | Co-founder |
 | Dome Charoenyost | Head Developer |
 
-The token was issued by Multitechnology Expert Co., Ltd., originally a subsidiary of M Vision PCL.
+The token was issued by [Multitechnology Expert Co., Ltd.](../companies/multitechnology-expert-co-ltd.md), originally a subsidiary of M Vision PCL.
+
+On August 9, 2021, M Vision's board approved the sale of a 34% interest in Multitechnology Expert to [A Plus Fintech Pte. Ltd.](../companies/aplus-fintech-pte-ltd.md) for 10.2 million baht. The disclosed post-transaction structure reduced M Vision's ownership from approximately 51% to 17% and made A Plus Fintech, then wholly owned by [Paul Wan](paul-wan.md), the largest individual shareholder.[^9]
 
 The whitepaper identifies Parin as CEO of Multitechnology Expert and a director of Superrich Global Pte. Ltd. in Singapore.
 
@@ -99,3 +101,5 @@ However, his individual participation in the approval of these investments, pers
 [^7]: https://storage-th-xbkk.stockradars.co/psims/News/202311/0831NWS171120231844190565E.pdf
 
 [^8]: https://www.irplus.in.th/Listed/TNDT/general_meeting/agm_20240710145354_T.pdf
+
+[^9]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202108%2F21095864.pdf
