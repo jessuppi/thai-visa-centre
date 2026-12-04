@@ -8,7 +8,7 @@ The company's initial registered capital was **1 million baht**, subsequently in
 
 A November 7, 2024 Stock Exchange of Thailand filing identified Digital Identity as a joint venture between:
 
-- **KYC Now Co., Ltd. — 75%**
+- **[KYC Now Co., Ltd.](kyc-now-co-ltd.md) — 75%**
 - **East Coast Furnitech PCL — 25%**
 
 The filing described plans to develop identity-verification technology, including passport and facial verification systems.[^2]
