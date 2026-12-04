@@ -18,7 +18,9 @@ Singapore's Ministry of Law also identifies Wan Tong Chee as a licensed insolven
 
 An August 9, 2021 stock exchange disclosure by M Vision PCL identified Paul as the sole shareholder of [A Plus Fintech Pte. Ltd.](../companies/aplus-fintech-pte-ltd.md).
 
-The disclosure documented the proposed acquisition of a 34% interest in Multitechnology Expert Co., Ltd., the issuer of MVP Coin, for 10.2 million baht.[^4]
+The disclosure documented the proposed acquisition of a 34% interest in [Multitechnology Expert Co., Ltd.](../companies/multitechnology-expert-co-ltd.md), the issuer of MVP Coin, for 10.2 million baht.[^4]
+
+Based on the disclosed ownership structure, Paul's sole ownership of A Plus Fintech would translate into an indirect 34% economic interest in Multitechnology Expert upon completion of the transaction. MVP Coin's subsequent whitepaper reported A Plus Fintech's acquisition and identified Parin as Multitechnology Expert's CEO.[^10] Paul's current indirect ownership interest has not been independently established.
 
 MVP Coin was designed as a digital utility token targeting Thailand's tourism industry.
 
@@ -91,3 +93,5 @@ Paul's personal investment in New Edge, financial interest in WORPT and direct i
 [^8]: https://www.pwco.com.sg/about-us/
 
 [^9]: https://www.tndt.co.th/en/aboutus/board-group/investment-committee/57/
+
+[^10]: https://www.cryptocompare.com/media/39501226/mvpcoin_whitepaper_en_2022.pdf
