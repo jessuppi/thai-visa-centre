@@ -38,8 +38,8 @@ Despite its minority ownership, East Coast Furnitech was therefore entitled to s
 The disclosure also identified KYC Now's three shareholders and directors:
 
 - [Natakorn Tanachaihirun](../people/natakorn-tanachaihirun.md) — 75%.
-- Nakanda Tanachaihirun — 12.5%.
-- Tatchaya Tanachaihirun — 12.5%.
+- [Nakanda Tanachaihirun](../people/nakanda-tanachaihirun.md) — 12.5%.
+- [Tatchaya Tanachaihirun](../people/tatchaya-tanachaihirun.md) — 12.5%.
 
 East Coast Furnitech classified the investment as a non-connected transaction under applicable securities regulations.
 
