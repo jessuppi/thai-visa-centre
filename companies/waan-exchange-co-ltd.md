@@ -33,6 +33,10 @@ Waan Exchange and WiPay act as joint data controllers, while Hashpay and KYC Now
 
 The platform processes travelers' identification documents, biometric information, financial records, and cryptocurrency transactions.
 
+[TNDT](thai-nondestructive-testing-pcl.md)'s 2025 annual report additionally identifies [HashX Co., Ltd.](hashx-co-ltd.md) as responsible for managing WORPT.[^9] HashX is jointly owned by [RPX](rpx-co-ltd.md) (59.998%) and [Hashpay](hashpays-co-ltd.md) (39.998%), with its disclosed business activities including the collection of operational fees associated with cryptocurrency-to-baht conversion.[^10]
+
+HashX is not identified among the service providers named in WORPT's published Terms and Conditions.[^7] Its documented involvement introduces an additional commercial entity into WORPT's operational structure.
+
 ## Commercial Connections to THIM
 
 On November 11, 2026, The Mall Group announced a commercial strategy connecting THIM, Wi Wallet, and WORPT to attract spending by international travelers.[^5]
@@ -60,3 +64,7 @@ These commercial and technological relationships connect Waan Exchange to the wi
 [^7]: https://www.worpt.com/terms
 
 [^8]: https://www.worpt.com/privacy
+
+[^9]: https://www.irplus.in.th/Listed/TNDT/annual/E_ONE_REPORT_TNDT_2025_EN.pdf — TNDT 2025 annual report.
+
+[^10]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202604%2F0953NWS240420261729407750E.pdf — TNDT corporate ownership and investment disclosure.
