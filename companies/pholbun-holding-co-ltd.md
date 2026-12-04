@@ -56,6 +56,23 @@ The disclosure also outlined a proposed restructuring that would reduce Pholbun 
 
 The company's present ownership interests in these businesses have not been independently established.
 
+## Overlapping Management and Signing Authority
+
+TWZ's November 25, 2020 disclosure also identified [Parin Sathianpagilanagorn](../people/parin-sathianpagilanagorn.md), alternatively romanized as Prinn Sathianparkironnakorn, as a minority shareholder and authorized director of both companies.[^4][^5]
+
+| Company | Pholbun Holding ownership | Parin's direct ownership | Parin's position |
+| --- | ---: | ---: | --- |
+| Skywell Leasing Co., Ltd. | 99.94% | 0.02% | Authorized director |
+| EV Smart Management Co., Ltd. | 99.9996% | 0.0002% | Sole authorized director |
+
+Parin held individual signing authority in both companies under their disclosed governance arrangements.
+
+The proposed restructuring would remove Parin from Skywell Leasing's board while retaining him as an authorized director of EV Smart Management, subject to revised joint-signature requirements.
+
+The overlapping directorships establish a management connection between Pholbun Holding and its historically controlled electric vehicle businesses.
+
+However, Parin's personal ownership interest in Pholbun Holding itself remains undocumented.
+
 ## Connection to Subsequent Investments
 
 Parin's directorship of Pholbun Holding and historical executive position at Skywell (Thailand) document his involvement in electric vehicle businesses before his participation in MVP Coin and his subsequent appointments at [Enyorra Private Equity Pte. Ltd.](enyorra-private-equity-pte-ltd.md) and [Thai Nondestructive Testing PCL](thai-nondestructive-testing-pcl.md) (TNDT).
@@ -73,3 +90,5 @@ No direct investment by Pholbun Holding in THIM, WORPT or their associated compa
 [^3]: https://www.twz.co.th/wp-content/uploads/2022/04/One-Report-TWZ-English.pdf
 
 [^4]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202011%2F20132958.pdf
+
+[^5]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202011%2F20132959.pdf
