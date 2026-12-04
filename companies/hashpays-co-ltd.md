@@ -35,6 +35,18 @@ Hashpay and HashX also share a director, ดนัย คาลัสซี.
 
 These corporate relationships predate THIM's public launch and WORPT's commercial rollout.
 
+## Shareholder Connections to QTCG
+
+QTCG PCL's published shareholder records identify an individual named ฟ้าสาง ปริวุฒิพงศ์ holding 62,546,100 shares, representing 2.19% of the publicly listed company.[^8]
+
+The identical Thai name appears in TNDT's April 2026 disclosure identifying Hashpay's 56.25% majority shareholder.
+
+QTCG is also the disclosed majority shareholder of [WorldTechPro Co., Ltd.](worldtechpro-co-ltd.md), alongside Digital Identity.
+
+Additionally, QTCG's shareholder records identify Pavin Jittiwongsamarn, the founder of [WiPay Co., Ltd.](wipay-co-ltd.md) and co-founder of WORPT, as holding 6.92% of QTCG.
+
+These shareholder overlaps reveal additional connections between the companies involved in THIM's commercial partnerships and WORPT's financial services.
+
 ## Disputed Association With THIM
 
 On June 2, 2026, a [Reddit discussion](../threads/2026-06-02-reddit-crypto-exchange-immigration-app.md) drew attention to the apparent association between Hashpays and the newly launched THIM immigration application on Google Play.
@@ -85,3 +97,5 @@ The documented involvement of Hashpay and KYC Now in WORPT is particularly notab
 [^6]: https://techsauce.co/pr-news/the-mall-group-tourist-spending-thim-wi-wallet-worpt
 
 [^7]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202604%2F0953NWS240420261729407840T.pdf
+
+[^8]: https://www.settrade.com/th/equities/quote/QTCG/company-profile/major-shareholders
