@@ -43,7 +43,7 @@ Thitiwat is also a shareholder and director of WorldTechPro.
 
 Pavin is the founder of [WiPay Co., Ltd.](wipay-co-ltd.md) and co-founder of WORPT. His QTCG shareholding is separately documented in SEC securities acquisition records.[^6]
 
-The identical Thai name ฟ้าสาง ปริวุฒิพงศ์ appears in an April 2026 corporate disclosure identifying the 56.25% shareholder of [Hashpay Co., Ltd.](hashpays-co-ltd.md).
+The identical Thai name ฟ้าสาง ปริวุฒิพงศ์ appears in an April 2026 corporate disclosure identifying the [56.25% shareholder](../people/fasang-pariwuttipong.md) of [Hashpay Co., Ltd.](hashpays-co-ltd.md).
 
 Thailand's SEC also identifies [Parnpim Ngurnnumchokethanarat](../people/parnpim-ngurnnumchokethanarat.md), WorldTechPro's announced CEO, as QTCG's company secretary.[^7]
 
