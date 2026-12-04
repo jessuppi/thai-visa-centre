@@ -33,7 +33,7 @@ The company announced plans to continue expanding this commercial network throug
 
 On September 28, 2026, WiPay announced a promotional campaign allowing foreign THIM users to obtain redemption codes for its prepaid Visa cards, priced at 1,000 baht per card.[^3]
 
-On November 11, 2026, The Mall Group announced a commercial strategy connecting THIM, Wi Wallet, and WORPT, enabling retailers to reach international travelers before their arrival in Thailand.[^4]
+On November 11, 2026, The Mall Group announced a commercial strategy connecting THIM, Wi Wallet, and WORPT, enabling retailers to reach international travelers before their arrival in Thailand.[^4] WORPT is jointly operated by [WiPay Co., Ltd.](wipay-co-ltd.md) and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md).
 
 These arrangements extend THIM beyond immigration administration into commercial customer acquisition for selected private businesses.
 
