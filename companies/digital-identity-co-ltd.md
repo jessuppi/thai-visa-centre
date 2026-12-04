@@ -9,7 +9,7 @@ The company's initial registered capital was **1 million baht**, subsequently in
 A November 7, 2024 Stock Exchange of Thailand filing identified Digital Identity as a joint venture between:
 
 - **[KYC Now Co., Ltd.](kyc-now-co-ltd.md) — 75%**
-- **East Coast Furnitech PCL — 25%**
+- **[East Coast Furnitech PCL](east-coast-furnitech-pcl.md) — 25%**
 
 The filing described plans to develop identity-verification technology, including passport and facial verification systems.[^2]
 
@@ -24,8 +24,8 @@ The filing discloses the following ownership structure:
 | Shareholder | Shares | Ownership |
 | --- | ---: | ---: |
 | [Natakorn Tanachaihirun](../people/natakorn-tanachaihirun.md) | 7,500 | 75% |
-| Nakanda Tanachaihirun | 1,250 | 12.5% |
-| Tatchaya Tanachaihirun | 1,250 | 12.5% |
+| [Nakanda Tanachaihirun](../people/nakanda-tanachaihirun.md) | 1,250 | 12.5% |
+| [Tatchaya Tanachaihirun](../people/tatchaya-tanachaihirun.md) | 1,250 | 12.5% |
 
 All three shareholders were also identified as directors of KYC Now.
 
