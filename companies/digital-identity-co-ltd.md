@@ -63,6 +63,8 @@ Updated shareholder registers and director filings, particularly following Digit
 
 On May 28, 2026, Amazon Web Services announced that Digital Identity had developed the **Thailand Immigration Management System (THIM)** in partnership with Thailand's Immigration Bureau, using AWS infrastructure in Bangkok.[^4]
 
+The same announcement identified [Natakorn Tanachaihirun](../people/natakorn-tanachaihirun.md), founder and majority shareholder of KYC Now, as chief executive officer of Digital Identity.[^4]
+
 THIM's published Privacy Notice identifies Digital Identity as its application developer and technical service provider. It separately names **KYC Now Co., Ltd. as a processor handling biometric and document verification**.[^5]
 
 The system processes sensitive immigration information, including passport records, facial biometric templates, and electronic passport-chip data.[^5]
