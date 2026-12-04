@@ -12,6 +12,8 @@ Parin also served as chief marketing officer of Skywell (Thailand) Co., Ltd. fro
 
 Pholbun Holding's current shareholder structure and Parin's personal ownership interest remain unverified.
 
+Thai corporate records identify Pholbun Holding and [Nomono Co., Ltd.](nomono-co-ltd.md) as sharing the same registered corporate address in Bangkok.[^1][^6] TNDT's executive biography also identifies Parin as Nomono's founder and advisor from 2019 onward.[^2] A direct ownership relationship between the companies has not been established.
+
 ## Electric Vehicle Investments
 
 On July 4, 2020, Electra Motive Co., Ltd., a subsidiary of publicly listed TWZ Corporation PCL, entered into share purchase agreements with Pholbun Holding involving three companies.[^3]
@@ -92,3 +94,5 @@ No direct investment by Pholbun Holding in THIM, WORPT or their associated compa
 [^4]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202011%2F20132958.pdf
 
 [^5]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202011%2F20132959.pdf
+
+[^6]: https://www.dataforthai.com/company/0105558059922/
