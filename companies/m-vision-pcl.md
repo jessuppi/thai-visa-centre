@@ -61,6 +61,64 @@ The same statements continued to identify Multitechnology Expert as a related pa
 
 These disclosures indicate a continuing ownership and commercial relationship despite the investment's full accounting impairment.
 
+## World ID and Biometric Verification
+
+On April 8, 2025, M Vision signed a master services agreement with the World Foundation to implement the World ID biometric verification project in Thailand.
+
+M Vision's August 14, 2025 stock exchange disclosure identified the company as the project's exclusive local operator, with a target of completing two million identity verifications during 2025.[^11]
+
+The company's commercial expansion included:
+
+| Partner or location | Operations |
+| --- | --- |
+| EmSphere | Flagship verification and information center |
+| Com7 | Verification services at 10 BaNANA IT branches |
+| JIB | Initial network of 18 verification locations |
+| Tools for Humanity | Technology and project partnership |
+
+On June 16, 2025, M Vision hosted Thailand's inaugural World Day event, involving 11 national partners.
+
+The project used specialized Orb devices to scan individuals' irises, with eligible participants receiving Worldcoin (WLD) cryptocurrency tokens.
+
+## Biometric Data Controversy
+
+On November 24, 2025, Thailand's Personal Data Protection Committee (PDPC) ordered the suspension of iris-data collection and the destruction of previously collected biometric data following concerns about the validity of participants' consent.
+
+The operation had reportedly collected biometric information from approximately 1.2 million people.
+
+M Vision CEO [Opas Cherdpunt](../people/opas-cherdpunt.md) publicly opposed the deletion order and announced plans to organize approximately 500 affected individuals to challenge the decision before Thailand's Central Administrative Court.[^12]
+
+## Department of Special Investigation
+
+On January 8, 2026, Thailand's Department of Special Investigation (DSI) conducted searches at five locations associated with the Worldcoin project, including premises connected to the following companies:[^13]
+
+- M Vision PCL.
+- TIDC Holding Co., Ltd.
+- TIDC Worldverse Co., Ltd.
+- TIDC Co., Ltd.
+
+Investigators seized documents and four iris-scanning devices from M Vision's premises for forensic examination.
+
+The investigation, designated Special Case No. 148/2568, examined potential violations of Thailand's Computer-Related Crime Act, alongside concerns surrounding biometric data collection and cryptocurrency distribution.
+
+On January 30, 2026, the DSI announced that its investigation had identified connections between companies involved in the iris-scanning project and a memorandum of understanding between Thailand's Ministry of Digital Economy and Society and Singaporean investment fund Prime Opportunity Fund VCC.[^14]
+
+Investigators also reported irregularities involving project administration and the distribution of cryptocurrency benefits originating overseas.
+
+Thailand's Securities and Exchange Commission separately disclosed that it had filed criminal complaints against five individuals concerning alleged unlicensed digital asset dealing associated with WLD services.[^15]
+
+The reviewed announcements do not establish that M Vision or Opas Cherdpunt were among the subjects of those specific complaints.
+
+## Cryptocurrency and Digital Identity Operations
+
+M Vision's involvement in MVP Coin and World ID documents its expansion from tourism-oriented cryptocurrency services into large-scale biometric verification.
+
+Through MVP Coin co-founder Parin Sathianpagilanagorn, the company's historical cryptocurrency ventures are also connected to executives and investors subsequently associated with TNDT's financial technology investments.
+
+However, no direct corporate or technical relationship between World ID and Thailand's THIM immigration application has been established.
+
+The reviewed records also do not establish common ownership between Prime Opportunity Fund VCC and Blomvesg VCC, despite their respective involvement in technology-related investments in Thailand.
+
 ## Regulatory Scrutiny and Financial Reporting
 
 On December 24, 2025, Thailand's Securities and Exchange Commission (SEC) instructed M Vision to undertake a special audit following concerns arising from its financial statements and auditor's observations.[^7]
@@ -114,3 +172,13 @@ No direct ownership or contractual relationship between M Vision and WORPT or TH
 [^9]: https://www.sec.or.th/EN/Pages/News_Detail.aspx?SECID=13522
 
 [^10]: https://www.sec.or.th/TH/Pages/News_Detail.aspx?SECID=13645
+
+[^11]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202508%2F1444NWS140820252001247220E.pdf
+
+[^12]: https://www.dpexnetwork.org/news/view/kfskrdH7cqWkroKTjWMaeh
+
+[^13]: https://www.dsi.go.th/en/Detail/2bd4117ebea5796d80588cc56d9fb97d
+
+[^14]: https://www.dsi.go.th/en/Detail/0b160443124078a2095f912e2562132d
+
+[^15]: https://www.sec.or.th/EN/Pages/News_Detail.aspx?SECID=12498
