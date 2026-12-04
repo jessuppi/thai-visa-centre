@@ -26,6 +26,31 @@ TNDT's website additionally identifies Parin as a director of [Pholbun Holding C
 
 Singaporean accounting and advisory firm Paul Wan & Co. also lists Parin as a director within its financial technology division.[^3]
 
+## Electric Vehicle Investments and Directorships
+
+Before his involvement in MVP Coin, Parin held executive and corporate management positions within Thailand's electric vehicle industry.
+
+A November 25, 2020 stock exchange disclosure by TWZ Corporation PCL identified Parin under the alternative English spelling **Prinn Sathianparkironnakorn**. The original Thai-language disclosure identifies him using the same Thai name found in TNDT's executive biography.[^12][^13]
+
+The disclosure identified the following historical corporate interests:
+
+| Company | Position | Shares | Direct ownership |
+| --- | --- | ---: | ---: |
+| Skywell Leasing Co., Ltd. | Authorized director | 1 | 0.02% |
+| EV Smart Management Co., Ltd. | Sole authorized director | 1 | 0.0002% |
+
+Both companies were overwhelmingly owned by [Pholbun Holding Co., Ltd.](../companies/pholbun-holding-co-ltd.md), where Parin is also identified as a director.
+
+As of May 8, 2020, Parin was one of two directors authorized to sign independently on behalf of Skywell Leasing, subject to use of the company's seal.
+
+As of November 3, 2020, Parin was the sole director of EV Smart Management and held individual signing authority.
+
+TWZ's proposed corporate restructuring would remove Parin from Skywell Leasing's board while retaining him as an authorized director of EV Smart Management under revised joint-signature requirements.
+
+These disclosures establish that Parin exercised substantial corporate signing authority despite his minimal direct shareholdings.
+
+His indirect economic interests through Pholbun Holding, personal proceeds from the transactions and subsequent ownership interests remain unverified.
+
 ## MVP Coin and Tourism Cryptocurrency
 
 In 2021, Parin participated in establishing MVP Coin, a digital utility token designed to facilitate spending on tourism-related products and services in Thailand.
@@ -113,3 +138,7 @@ However, his individual participation in the approval of these investments, pers
 [^10]: https://www.settrade.com/th/news-and-articles/news/85473200?symbol=SOLAR
 
 [^11]: https://recordowl.com/gazette-notice/companies-act-1967-section-344-08-01-2024
+
+[^12]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202011%2F20132958.pdf
+
+[^13]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202011%2F20132959.pdf
