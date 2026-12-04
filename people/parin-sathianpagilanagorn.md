@@ -42,7 +42,9 @@ The token was issued by [Multitechnology Expert Co., Ltd.](../companies/multitec
 
 On August 9, 2021, M Vision's board approved the sale of a 34% interest in Multitechnology Expert to [A Plus Fintech Pte. Ltd.](../companies/aplus-fintech-pte-ltd.md) for 10.2 million baht. The disclosed post-transaction structure reduced M Vision's ownership from approximately 51% to 17% and made A Plus Fintech, then wholly owned by [Paul Wan](paul-wan.md), the largest individual shareholder.[^9]
 
-The whitepaper identifies Parin as CEO of Multitechnology Expert and a director of Superrich Global Pte. Ltd. in Singapore.
+The whitepaper identifies Parin as CEO of Multitechnology Expert and a director of [Superrich Global Pte. Ltd.](../companies/superrich-global-pte-ltd.md) in Singapore.[^4]
+
+Superrich Global was struck off Singapore's company register on January 8, 2024.[^11] Parin's ownership interest in the company and the duration of his directorship remain unverified.
 
 MVP Coin's published distribution plan specified a total supply of one billion tokens, including 100 million allocated to management and 390 million designated for presale.
 
@@ -109,3 +111,5 @@ However, his individual participation in the approval of these investments, pers
 [^9]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202108%2F21095864.pdf
 
 [^10]: https://www.settrade.com/th/news-and-articles/news/85473200?symbol=SOLAR
+
+[^11]: https://recordowl.com/gazette-notice/companies-act-1967-section-344-08-01-2024
