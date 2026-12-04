@@ -6,11 +6,11 @@ Its establishment was approved by the board of RPX Co., Ltd. on November 21, 202
 
 ## Corporate Ownership and Management
 
-An April 9, 2026 stock exchange disclosure by Thai Nondestructive Testing PCL (TNDT) identified the following ownership structure:[^2]
+An April 9, 2026 stock exchange disclosure by [Thai Nondestructive Testing PCL](thai-nondestructive-testing-pcl.md) (TNDT) identified the following ownership structure:[^2]
 
 | Shareholder | Shares | Ownership |
 | --- | ---: | ---: |
-| RPX Co., Ltd. | 29,999 | 59.998% |
+| [RPX Co., Ltd.](rpx-co-ltd.md) | 29,999 | 59.998% |
 | [Hashpay Co., Ltd.](hashpays-co-ltd.md) | 19,999 | 39.998% |
 | Jumphol Vatasunthonkul | 1 | 0.002% |
 | Danai Galassi | 1 | 0.002% |
@@ -25,11 +25,11 @@ The same disclosure established the following corporate ownership chain:
 
 | Parent company | Subsidiary or investment | Ownership |
 | --- | --- | ---: |
-| Thai Nondestructive Testing PCL | Rise Plus Co., Ltd. | 70% |
-| Rise Plus Co., Ltd. | RPX Co., Ltd. | 99.996% |
-| RPX Co., Ltd. | Hashpay Co., Ltd. | 25% |
-| RPX Co., Ltd. | HashX Co., Ltd. | 59.998% |
-| Hashpay Co., Ltd. | HashX Co., Ltd. | 39.998% |
+| [Thai Nondestructive Testing PCL](thai-nondestructive-testing-pcl.md) | [Rise Plus Co., Ltd.](rise-plus-co-ltd.md) | 70% |
+| [Rise Plus Co., Ltd.](rise-plus-co-ltd.md) | [RPX Co., Ltd.](rpx-co-ltd.md) | 99.996% |
+| [RPX Co., Ltd.](rpx-co-ltd.md) | [Hashpay Co., Ltd.](hashpays-co-ltd.md) | 25% |
+| [RPX Co., Ltd.](rpx-co-ltd.md) | HashX Co., Ltd. | 59.998% |
+| [Hashpay Co., Ltd.](hashpays-co-ltd.md) | HashX Co., Ltd. | 39.998% |
 
 Based on these disclosed shareholdings, TNDT's combined indirect economic interest in HashX was approximately 49%.
 
