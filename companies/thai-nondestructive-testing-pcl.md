@@ -37,6 +37,34 @@ TNDT's diversification into agricultural trading and financial technology has th
 
 Thanun's additional directorship in Rise Plus and personal shareholding in RPX further connect the family's executive management of TNDT with the corporate investment structure behind Hashpay and HashX.
 
+## Major Shareholder and Singaporean Investment Management
+
+In August 2024, New Edge Energy Opportunity Sub Fund began acquiring a substantial ownership interest in TNDT through Singaporean investment company [Blomvesg VCC](blomvesg-vcc.md).
+
+Following a private placement and subsequent rights offering, the fund accumulated 637,465,626 ordinary shares. TNDT's 2025 annual report identifies the following shareholdings:[^2]
+
+| Shareholder account | Ownership |
+| --- | ---: |
+| New Edge Energy Opportunity Sub Fund Account A | 15.02% |
+| New Edge Energy Opportunity Sub Fund Account B | 21.80% |
+| **Combined** | **36.82%** |
+
+The fund's combined ownership substantially exceeds the Satavuthi family's disclosed 17.65% shareholding.
+
+New Edge is managed by [Enyorra Private Equity Pte. Ltd.](enyorra-private-equity-pte-ltd.md), a Singaporean investment management company led by [Melissa Kang Su Yi](../people/melissa-kang-su-yi.md), who was also identified as a director of Blomvesg.
+
+TNDT's July 2024 shareholder meeting documents disclosed that New Edge had 13 underlying investors whose identities were withheld, citing Singapore's personal data protection legislation.[^6]
+
+The same documents described New Edge as a passive investor without intentions of participating in TNDT's executive management, while explicitly identifying [Parin Sathianpagilanagorn](../people/parin-sathianpagilanagorn.md), a venture partner of Enyorra, as its nominated board representative.
+
+Parin joined TNDT's board on July 26, 2024, and subsequently became chairman of its investment committee on February 28, 2025.[^7]
+
+Parin also serves as CEO of [A Plus Fintech Pte. Ltd.](aplus-fintech-pte-ltd.md) and previously participated in establishing MVP Coin, a cryptocurrency project targeting Thailand's tourism industry.
+
+These appointments establish a documented connection between TNDT's largest shareholder group, Singaporean investment management and earlier tourism-oriented cryptocurrency ventures preceding TNDT's investments in Hashpay and HashX.
+
+The identities of New Edge's underlying investors, their individual economic interests and their involvement in TNDT's subsequent financial technology investment decisions remain undocumented.
+
 ## Corporate Diversification
 
 Following declining financial performance in its traditional industrial inspection business, TNDT expanded into radiation technology, agricultural trading, digital marketing and financial technology.
@@ -93,3 +121,7 @@ These investments also connect TNDT to the wider commercial network associated w
 [^4]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202604%2F0953NWS240420261729407750E.pdf
 
 [^5]: https://eonemedia.setlink.set.or.th/report/0953/2025/1774062449559.pdf
+
+[^6]: https://www.irplus.in.th/Listed/TNDT/general_meeting/agm_20240710145354_T.pdf
+
+[^7]: https://www.tndt.co.th/en/aboutus/board-group/investment-committee/57/
