@@ -19,6 +19,16 @@ The company's 2025 annual report discloses the following family relationships an
 
 Together, these four individuals held 296,083,240 shares, representing approximately **17.1% of TNDT's outstanding shares**.
 
+The shareholder register dated March 10, 2026, reproduced in TNDT's 2025 annual report, includes three additional shareholders in the Satavuthi family group:[^2]
+
+| Additional shareholder | Shares | Ownership |
+| --- | ---: | ---: |
+| Anusorn Satavuthi | 5,125,000 | 0.30% |
+| Rassiya Satavuthi | 2,412,600 | 0.14% |
+| Juraisri Satavuthi | 2,017,400 | 0.12% |
+
+The seven shareholders collectively held 305,638,240 shares, representing **17.65% of TNDT's outstanding shares**. The four executives' combined 17.1% interest forms part of this wider family shareholding.
+
 Suwat, Chomduen and Krirkkiat have served on TNDT's board since April 2007, preceding the company's public listing.
 
 Thanun assumed the position of chief executive officer in 2025, following more than a decade in the company's senior management. The annual report additionally identifies him as an investment committee member, acting chief strategy officer and acting chief technology officer.
