@@ -37,11 +37,13 @@ A November 14, 2023 stock exchange disclosure by Solartron PCL identified Enyorr
 | Wee Boo Tee | 1.59% |
 | Yap Siow Tiap, Allison | 1.59% |
 | Han Wan Hoon | 1.55% |
-| Kimberli Ng Yen Yen | 0.78% |
+| [Kimberli Ng Yen Yen](../people/kimberli-ng-yen-yen.md) | 0.78% |
 
-The disclosure identified [Melissa Kang Su Yi](../people/melissa-kang-su-yi.md), Yasushi Ujioka and Kimberli Ng Yen Yen as directors, with Melissa serving as the authorized director.
+The disclosure identified [Melissa Kang Su Yi](../people/melissa-kang-su-yi.md), Yasushi Ujioka and [Kimberli Ng Yen Yen](../people/kimberli-ng-yen-yen.md) as directors, with Melissa serving as the authorized director.
 
 Singapore's financial regulator also identifies Melissa as Enyorra's chief executive officer.
+
+A professional biography published by 2X Ignite identifies Kimberli as Enyorra's chief financial officer, with responsibilities including fund accounting, administration, regulatory reporting, capital calls and investor distributions.[^11] Private Equity International separately identifies her as chief operating officer.[^12]
 
 The company's current shareholder register has not been independently obtained.
 
@@ -112,3 +114,7 @@ Its specific involvement in WORPT's commercial arrangements, investment returns 
 [^9]: https://www.sgpbusiness.com/company/Enyorra-Private-Equity-Pte-Ltd
 
 [^10]: https://www.preqin.com/data/profile/fund-manager/enyorra-private-equity/332492
+
+[^11]: https://www.2xignite.org/2xi-apac-gp-sprint
+
+[^12]: https://www.privateequityinternational.com/institution-profiles/enyorra-private-equity.html
