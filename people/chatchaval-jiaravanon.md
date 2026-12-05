@@ -16,7 +16,7 @@ His published corporate biographies identify numerous senior appointments across
 | Finansia Syrus Securities PCL | Chairman |
 | Lightnet Group | Co-founder and chairman |
 | Beryl 8 Plus PCL | Chairman |
-| Astra Enterprise PCL (formerly DV8) | Chairman |
+| [Astra Enterprise PCL](../companies/astra-enterprise-pcl.md) (formerly DV8) | Chairman |
 | AEON Thana Sinsap (Thailand) PCL | Director |
 | IFCG PCL | Chairman and director |
 | True Corporation PCL | Director and executive director, 1993–2023 |
