@@ -35,6 +35,8 @@ WiPay operates under the supervision of the Bank of Thailand, while Waan Exchang
 
 HashX's management role is documented in TNDT's 2025 annual report but is not identified in WORPT's published Terms and Conditions.
 
+In business reporting published on November 12–13, 2026, Waan Exchange director [Leon Sing Foong](../people/leon-sing-foong.md) described the company's brokerage infrastructure for converting digital assets into Thai baht, including customer identification, transaction monitoring and international Travel Rule procedures. These statements describe reported operational safeguards rather than independently audited compliance findings.[^16][^17]
+
 A November 27, 2026 press release covering a WORPT launch event identified [Pasawit Naliam](../people/pasawit-naliam.md) as HashX's chief executive officer, further documenting HashX's participation in WORPT alongside representatives of WiPay, Waan Exchange, Tether, The Mall Group and the Tourism Authority of Thailand.[^15]
 
 ## Corporate Ownership and Economic Interests
@@ -184,3 +186,7 @@ Application access is scheduled to be suspended 61 days after closure, although 
 [^14]: https://www.worpt.com/exit-plan
 
 [^15]: https://www.ryt9.com/s/prg/12859916
+
+[^16]: https://en.thairath.co.th/money/tech_innovation/digital_assets/2972141
+
+[^17]: https://www.smmagonline.com/2026/11/13/worpt-thai-qr-promptpay/
