@@ -78,7 +78,7 @@ HashX is not identified among the service providers named in WORPT's published T
 
 On November 11, 2026, The Mall Group announced a commercial strategy connecting THIM, Wi Wallet, and WORPT to attract spending by international travelers.[^5]
 
-KYC Now, Waan Exchange's biometric technology provider for WORPT, also provides identity verification services for THIM and was the original majority shareholder of its developer, [Digital Identity Co., Ltd.](digital-identity-co-ltd.md).
+KYC Now, Waan Exchange's biometric technology provider for WORPT, also provides identity verification services for [THIM](../brands/thim.md) and was the original majority shareholder of its developer, [Digital Identity Co., Ltd.](digital-identity-co-ltd.md).
 
 Hashpay, meanwhile, had previously been identified in [June 2026 Reddit discussions](../threads/2026-06-02-reddit-thim-immigration-app-developer.md) concerning THIM's disputed initial publishing arrangements.
 
