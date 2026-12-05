@@ -49,6 +49,26 @@ Thailand's SEC also identifies [Parnpim Ngurnnumchokethanarat](../people/parnpim
 
 These overlapping corporate interests connect QTCG to the companies developing, processing biometric information for, and commercializing Thailand's [THIM](../brands/thim.md) immigration application, as well as businesses participating in the WORPT cryptocurrency-conversion platform.
 
+## Financial Performance During Business Diversification
+
+QTCG's expansion into financial technology coincided with deteriorating financial performance in its established construction business.
+
+Its November 11, 2026 management discussion and analysis disclosed the following consolidated results for the nine months ended September 30:[^8]
+
+| Financial metric | 2025 | 2026 |
+| --- | ---: | ---: |
+| Construction revenue | 226.14 million baht | 88.69 million baht |
+| Gross profit (loss) | 4.52 million baht | -43.23 million baht |
+| Net loss | 32.98 million baht | 108.52 million baht |
+
+Construction revenue declined by 60.78%, while net losses increased by approximately 229%.
+
+During the same nine-month period, QTCG raised 180.13 million baht through a rights offering and recorded substantial investment in electronic wallet development through a subsidiary.
+
+These disclosures place QTCG's expansion into digital payment infrastructure and commercial technology services within the context of declining construction revenue and substantial operating losses.
+
+The available disclosures do not establish whether proceeds from the rights offering directly financed the electronic wallet development agreement.
+
 ## E-Wallet Development and Revenue Sharing
 
 In its November 11, 2026 management discussion and analysis, QTCG disclosed that a subsidiary had recorded **26.04 million baht in intangible assets under development** as of September 30, 2026, relating to a system development and revenue-sharing agreement.[^8]
