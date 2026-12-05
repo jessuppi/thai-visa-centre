@@ -30,7 +30,7 @@ However, these family and professional relationships do not independently establ
 
 These appointments establish overlapping corporate leadership but do not establish direct ownership between Waan Exchange and Astra Enterprise.
 
-Finansia X's shareholder register dated March 12, 2026, identifies Chaval as holding 9,500,000 shares, representing 0.83% of the company.[^11] His father is identified as chairman of Finansia X, while Pornpring is identified as a director.[^12][^13]
+[Finansia X](../companies/finansia-x-pcl.md)'s shareholder register dated March 12, 2026, identifies Chaval as holding 9,500,000 shares, representing 0.83% of the company.[^11] His father is identified as chairman of Finansia X, while Pornpring previously served as a director, resigning on March 18, 2024.[^12][^13][^14]
 
 These disclosures establish another financial and management connection involving Waan Exchange's leadership but do not establish Finansia X's ownership of Waan Exchange.
 
@@ -98,3 +98,5 @@ His personal financial interests in WORPT, individual involvement in its technol
 [^12]: https://www.finansiax.com/en/about-us/board-of-director/Chatchaval-Jiaravanon.aspx
 
 [^13]: https://www.finansiax.com/en/about-us/board-of-director/Pornpring-Suksantisuwan.aspx
+
+[^14]: https://www.finansiax.com/uploads/pdf/annual-report/en/2024/ONEREPORTFSX_EN.pdf
