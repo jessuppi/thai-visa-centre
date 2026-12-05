@@ -53,7 +53,7 @@ On October 26, 2026, Waan Exchange and [WiPay Co., Ltd.](wipay-co-ltd.md) announ
 
 WORPT initially supported USDT and USDC, with merchants receiving conventional Thai baht payments rather than cryptocurrencies.
 
-The announcement identified Pavin Jittiwongsamarn and Janeboon Roonnaphaya as co-founders of WORPT and highlighted commercial collaborations involving Tether, Visa, and The Mall Group.[^6]
+The announcement identified [Pavin Jittiwongsamarn](../people/pavin-jittiwongsamarn.md) and [Janeboon Roonnaphaya](../people/janeboon-roonnaphaya.md) as co-founders of WORPT and highlighted commercial collaborations involving Tether, Visa, and The Mall Group.[^6]
 
 ## Technology and Personal Data Processing
 
