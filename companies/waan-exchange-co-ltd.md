@@ -24,10 +24,12 @@ Contemporary reporting differs on the March 2024 figure: Siam Blockchain reporte
 Thai business reporting in October 2023 and March 2024 identified three company directors:
 
 - [Chaval Jiaravanon](../people/chaval-jiaravanon.md) (ชวัล เจียรวนนท์).
-- Pornpring Suksantisuwan (พรพริ้ง สุขสันติสุวรรณ).
+- [Pornpring Suksantisuwan](../people/pornpring-suksantisuwan.md) (พรพริ้ง สุขสันติสุวรรณ).
 - เมธาวี สุคัมภีรานนท์.
 
 Chaval was identified as a director with authorized signing authority and subsequently as the company's chief executive officer.
+
+Finansia X PCL's published director biography identifies Pornpring as chairwoman of Waan Exchange.[^16]
 
 He is the son of Chatchaval Jiaravanon, a member of the family associated with Thailand's Charoen Pokphand Group.
 
@@ -102,3 +104,5 @@ Further details concerning WORPT's operations, commercial partnerships and data-
 [^14]: https://siamblockchain.com/2024/03/28/waanx-the-crypto-exchange-of-the-cp-heir-is-set-to-open-to-thais-by-the-end-of-this-year/
 
 [^15]: https://www.sec.or.th/TH/Pages/Shortcut/DigitalCapitalMarketInnovationSandbox.aspx
+
+[^16]: https://www.finansiax.com/en/about-us/board-of-director/Pornpring-Suksantisuwan.aspx
