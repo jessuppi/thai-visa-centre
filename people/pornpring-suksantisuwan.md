@@ -32,7 +32,7 @@ Pornpring's original appointment date as chairwoman and any personal ownership i
 
 ## Investment and Management Connections to Astra Enterprise
 
-On August 25, 2025, Pornpring was appointed as an independent director of DV8 PCL, subsequently renamed Astra Enterprise PCL.
+On August 25, 2025, Pornpring was appointed as an independent director of DV8 PCL, subsequently renamed [Astra Enterprise PCL](../companies/astra-enterprise-pcl.md).
 
 Her disclosed responsibilities included chairing its audit committee and serving on its human resources, remuneration and corporate governance committee.[^2]
 
