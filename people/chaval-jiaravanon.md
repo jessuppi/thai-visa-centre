@@ -26,6 +26,10 @@ Chaval's earlier appointments at Lightnet and Velo therefore overlap with his fa
 
 However, these family and professional relationships do not independently establish ownership of Waan Exchange by Charoen Pokphand Group.
 
+[Pornpring Suksantisuwan](pornpring-suksantisuwan.md), Waan Exchange's chairwoman, was appointed as an independent director of DV8 PCL, subsequently renamed Astra Enterprise PCL, in August 2025. DV8's 2025 annual report identifies Chaval's father, Chatchaval Jiaravanon, as chairman of its board.[^9][^10]
+
+These appointments establish overlapping corporate leadership but do not establish direct ownership between Waan Exchange and Astra Enterprise.
+
 ## Waan Exchange
 
 Waan Exchange was incorporated on January 28, 2022, initially under the name Digital Asset Center Co., Ltd.
@@ -35,7 +39,7 @@ The company received its digital asset exchange and brokerage licenses on Septem
 Thai business reporting in October 2023 identified Chaval as one of three directors:[^3]
 
 - Chaval Jiaravanon.
-- Pornpring Suksantisuwan.
+- [Pornpring Suksantisuwan](pornpring-suksantisuwan.md).
 - เมธาวี สุคัมภีรานนท์.
 
 Chaval was identified as holding authorized signing authority.
@@ -80,3 +84,7 @@ His personal financial interests in WORPT, individual involvement in its technol
 [^7]: https://www.prnewswire.com/apac/news-releases/worpt-now-available-under-thailands-tourist-digipay-regulatory-sandbox-302919257.html
 
 [^8]: https://www.worpt.com/privacy
+
+[^9]: https://astratreasury.com/wp-content/uploads/2026/07/2025-AGM_3.-Names-and-profiles-of-the-persons-nominated-for-appointment-as-directors.pdf
+
+[^10]: https://astratreasury.com/wp-content/uploads/2026/09/EN_ONE_REPORT_DV8E_2025.pdf
