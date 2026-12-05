@@ -26,7 +26,7 @@ Santipong is also listed on the executive advisory board of Magna Carta Law Firm
 
 ## WiPay and THIM
 
-By September 2026, Santipong was publicly identified as WiPay's chairman, alongside chief executive officer Suthichai Sripramong.
+By September 2026, Santipong was publicly identified as WiPay's chairman, alongside chief executive officer [Suthichai Sripramong](suthichai-sripramong.md).
 
 On September 28, 2026, WiPay announced a commercial partnership distributing prepaid Visa card promotions through THIM, the immigration application developed by [Digital Identity Co., Ltd.](../companies/digital-identity-co-ltd.md).
 
