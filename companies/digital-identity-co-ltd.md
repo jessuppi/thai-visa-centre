@@ -162,7 +162,7 @@ THIM users can obtain shopping vouchers and promotional benefits before arriving
 
 ### Shared Biometric Technology Provider
 
-The relationship becomes particularly relevant when examining WORPT, a commercial cryptocurrency-conversion platform operated by [WiPay Co., Ltd.](wipay-co-ltd.md) and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md)
+The relationship becomes particularly relevant when examining [WORPT](../brands/worpt.md), a commercial cryptocurrency-conversion platform operated by [WiPay Co., Ltd.](wipay-co-ltd.md) and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md)
 
 WORPT's Privacy Notice explicitly identifies KYC Now Co., Ltd. as a processor responsible for passport authentication, electronic passport-chip processing, facial matching, and liveness detection.[^13]
 
