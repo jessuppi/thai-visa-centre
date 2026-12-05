@@ -145,6 +145,7 @@ The goal is to document these connections through historical records, archived w
 | [THNIC Foundation](brands/thnic-foundation.md) | Nonprofit foundation | Thai nonprofit organization responsible for the policy framework governing `.th` and `.ไทย` domains. Appointed [T.H.NIC Co., Ltd.](companies/t-h-nic-co-ltd.md) as registrar in April 2008. Its published registration policy authorizes investigation and potential suspension or revocation of domains under specified circumstances, including bad-faith use and information-security threats. |
 | [Travel Stack Exchange](brands/travel-stack-exchange.md) | Q&A community | |
 | [TVC](brands/tvc.md) | | |
+| [WORPT](brands/worpt.md) | Financial technology | Cryptocurrency-conversion and electronic payment platform jointly operated by WiPay and Waan Exchange under Thailand's TouristDigiPay regulatory sandbox, with documented corporate, commercial and biometric technology connections to THIM. |
 
 ## Domains
 
