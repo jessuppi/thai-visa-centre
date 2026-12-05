@@ -15,9 +15,11 @@ An April 9, 2026 stock exchange disclosure by [Thai Nondestructive Testing PCL](
 | [Jumphol Vatasunthonkul](../people/jumphol-vatasunthonkul.md) | 1 | 0.002% |
 | [Danai Galassi](../people/danai-galassi.md) | 1 | 0.002% |
 
-The disclosure identified [Danai Galassi](../people/danai-galassi.md) (spelled Danai Kalassi in the filing) and Pasawit Naliam as directors of HashX.
+The disclosure identified [Danai Galassi](../people/danai-galassi.md) (spelled Danai Kalassi in the filing) and [Pasawit Naliam](../people/pasawit-naliam.md) as directors of HashX.
 
 Danai was also identified as Hashpay's sole listed director, while Jumphol served on the boards of RPX and Rise Plus.
+
+A November 27, 2026 press release covering a WORPT launch event identified Pasawit as HashX's chief executive officer.[^5]
 
 ## Indirect Ownership Through TNDT
 
@@ -54,3 +56,5 @@ HashX's fee structure, revenue-sharing arrangements and precise operational resp
 [^3]: https://www.irplus.in.th/Listed/TNDT/annual/E_ONE_REPORT_TNDT_2025_EN.pdf
 
 [^4]: https://www.worpt.com/terms
+
+[^5]: https://www.ryt9.com/s/prg/12859916
