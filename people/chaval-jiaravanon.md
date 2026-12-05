@@ -1,6 +1,6 @@
 # Chaval Jiaravanon
 
-**Chaval Jiaravanon** (ชวัล เจียรวนนท์), also known as Richie, is a Thai technology entrepreneur, blockchain investor and chief executive officer of [Waan Exchange Co., Ltd.](../companies/waan-exchange-co-ltd.md), the licensed digital asset exchange providing cryptocurrency-conversion services for WORPT.
+**Chaval Jiaravanon** (ชวัล เจียรวนนท์), also known as Richie, is a Thai technology entrepreneur, blockchain investor and chief executive officer of [Waan Exchange Co., Ltd.](../companies/waan-exchange-co-ltd.md), the licensed digital asset exchange providing cryptocurrency-conversion services for [WORPT](../brands/worpt.md).
 
 ## Professional Background
 
