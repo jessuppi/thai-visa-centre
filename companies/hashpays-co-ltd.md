@@ -59,7 +59,7 @@ Hashpay's precise involvement in THIM's development or initial distribution rema
 
 ## Development of WORPT
 
-WORPT's Terms and Conditions, effective September 25, 2026, explicitly identify Hashpay Company Limited as the company responsible for developing and maintaining the WORPT application.[^4]
+WORPT's Terms and Conditions, effective September 25, 2026, explicitly identify Hashpay Company Limited as the company responsible for developing and maintaining the [WORPT](../brands/worpt.md) application.[^4]
 
 WORPT operates under Thailand's TouristDigiPay regulatory sandbox, with responsibilities distributed among four private companies:
 
