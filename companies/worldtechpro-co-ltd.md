@@ -25,7 +25,7 @@ WorldTechPro's involvement in THIM's commercial partnerships therefore represent
 
 ## Commercial Partnerships Within THIM
 
-On November 2, 2026, WorldTechPro announced that it was responsible for recruiting and coordinating commercial partners for THIM, the immigration application developed by [Digital Identity Co., Ltd.](digital-identity-co-ltd.md) in partnership with Thailand's Immigration Bureau.[^2]
+On November 2, 2026, WorldTechPro announced that it was responsible for recruiting and coordinating commercial partners for [THIM](../brands/thim.md), the immigration application developed by [Digital Identity Co., Ltd.](digital-identity-co-ltd.md) in partnership with Thailand's Immigration Bureau.[^2]
 
 The announcement identified the company's chief executive and director as:
 
