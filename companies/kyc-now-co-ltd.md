@@ -30,7 +30,7 @@ KYC Now originally held a 75% ownership interest in [Digital Identity Co., Ltd.]
 
 On May 15, 2025, East Coast Furnitech sold its entire shareholding in Digital Identity to KYC Now.[^2]
 
-The transaction occurred approximately one year before the public launch of the THIM immigration application developed by Digital Identity in partnership with Thailand's Immigration Bureau.[^3]
+The transaction occurred approximately one year before the public launch of the [THIM](../brands/thim.md) immigration application developed by Digital Identity in partnership with Thailand's Immigration Bureau.[^3]
 
 ## Corporate Connection to WorldTechPro
 
