@@ -18,7 +18,7 @@ Before establishing his career in digital asset exchange services, Chaval partic
 
 ## Family Business Connections
 
-Chaval is the son of Chatchaval Jiaravanon, a businessman belonging to the family associated with Thailand's Charoen Pokphand Group.[^3][^4]
+Chaval is the son of [Chatchaval Jiaravanon](chatchaval-jiaravanon.md), a businessman belonging to the family associated with Thailand's Charoen Pokphand Group.[^3][^4]
 
 His father has also held significant executive positions within blockchain and financial technology ventures, including Lightnet.
 
@@ -29,6 +29,10 @@ However, these family and professional relationships do not independently establ
 [Pornpring Suksantisuwan](pornpring-suksantisuwan.md), Waan Exchange's chairwoman, was appointed as an independent director of DV8 PCL, subsequently renamed Astra Enterprise PCL, in August 2025. DV8's 2025 annual report identifies Chaval's father, Chatchaval Jiaravanon, as chairman of its board.[^9][^10]
 
 These appointments establish overlapping corporate leadership but do not establish direct ownership between Waan Exchange and Astra Enterprise.
+
+Finansia X's shareholder register dated March 12, 2026, identifies Chaval as holding 9,500,000 shares, representing 0.83% of the company.[^11] His father is identified as chairman of Finansia X, while Pornpring is identified as a director.[^12][^13]
+
+These disclosures establish another financial and management connection involving Waan Exchange's leadership but do not establish Finansia X's ownership of Waan Exchange.
 
 ## Waan Exchange
 
@@ -88,3 +92,9 @@ His personal financial interests in WORPT, individual involvement in its technol
 [^9]: https://astratreasury.com/wp-content/uploads/2026/07/2025-AGM_3.-Names-and-profiles-of-the-persons-nominated-for-appointment-as-directors.pdf
 
 [^10]: https://astratreasury.com/wp-content/uploads/2026/09/EN_ONE_REPORT_DV8E_2025.pdf
+
+[^11]: https://www.finansiax.com/en/investor-relation/shareholder.aspx
+
+[^12]: https://www.finansiax.com/en/about-us/board-of-director/Chatchaval-Jiaravanon.aspx
+
+[^13]: https://www.finansiax.com/en/about-us/board-of-director/Pornpring-Suksantisuwan.aspx
