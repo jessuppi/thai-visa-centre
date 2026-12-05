@@ -49,6 +49,16 @@ Its announced target customers included Thai individuals and domestic and foreig
 
 These regulatory approvals preceded Waan Exchange's participation in the TouristDigiPay sandbox by approximately two years.
 
+## Digital Asset Custody
+
+On August 14, 2024, Rakkar announced its appointment as Waan Exchange's digital asset custodian.[^19]
+
+Waan Exchange subsequently announced that Rakkar Digital's Hong Kong operation would discontinue its custody services effective November 30, 2025, and that Waan Exchange was transitioning to Copper Markets (Switzerland) AG.[^20]
+
+On April 20, 2026, [Astra Enterprise PCL](astra-enterprise-pcl.md), then known as DV8, completed its acquisition of a 99.99% interest in Rakkar Digital Co., Ltd., the Thai digital asset custodian.[^21]
+
+The former custody arrangement preceded this acquisition. The available disclosures do not establish that Waan Exchange resumed its relationship with Rakkar following the acquisition.
+
 ## Participation in TouristDigiPay
 
 On September 25, 2026, Waan Exchange received SEC approval to participate in Thailand's TouristDigiPay regulatory sandbox, with an authorized participation period ending March 25, 2028.[^15]
@@ -112,3 +122,9 @@ Further details concerning WORPT's operations, commercial partnerships and data-
 [^17]: https://en.thairath.co.th/money/tech_innovation/digital_assets/2972141
 
 [^18]: https://www.smmagonline.com/2026/11/13/worpt-thai-qr-promptpay/
+
+[^19]: https://www.rakkardigital.com/resources/waan-exchange-appoints-rakkar-as-digital-asset-custodian
+
+[^20]: https://support.waanx.com/th/support/discussions/topics/1070000620226
+
+[^21]: https://weblink.set.or.th/dat/news/202605/0052NWS130520262047430870T.pdf
