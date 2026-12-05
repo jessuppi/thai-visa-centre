@@ -75,6 +75,39 @@ WORPT's official website links directly to Waan Exchange's custody disclosure, e
 
 However, the proportion of WORPT customer assets held through Copper, the applicable contractual safeguards and the precise custody arrangements remain unverified.
 
+## External Brokerage Service Providers
+
+Waan Exchange's published asset custody and risk disclosure identifies six external companies whose services it utilizes for digital asset brokerage operations.[^23]
+
+| Service provider | Jurisdiction | Regulatory status |
+| --- | --- | --- |
+| AlphaPoint Global S.A. de C.V. | El Salvador | Digital asset service provider, registration PSAD-0005 |
+| FalconX Limited | Malta | Crypto-asset service provider authorized under MiCA |
+| Phimaker Co., Ltd. | Thailand | Registered company; no specific license identified in Waan's disclosure |
+| B2C2 Overseas Ltd. | Cayman Islands | Registered virtual asset service provider |
+| Bybit Georgia Limited LLC | Georgia | Virtual asset service provider regulated by the National Bank of Georgia |
+| Bitkub Online Co., Ltd. | Thailand | Licensed digital asset exchange and broker |
+
+The regulatory status of the five digital asset service providers is corroborated by their published regulatory disclosures or official registers.[^26][^27][^28][^29][^30]
+
+### Phimaker and Jiaravanon Family Connections
+
+Phimaker Co., Ltd. (บริษัท ไฟเมคเกอร์ จำกัด) was incorporated on March 14, 2023, under registration number 0105566055515.
+
+Its registered capital increased from 100,000 baht to 1 million baht on January 22, 2025.[^31]
+
+Phimaker describes its business as providing algorithmic market-making and liquidity management services across more than 100 digital asset trading pairs.[^32]
+
+Finansia X's 2024 annual general meeting documentation identifies [Chatchaval Jiaravanon](../people/chatchaval-jiaravanon.md) as a director of Phimaker.[^33]
+
+Chatchaval's son, Chaval Jiaravanon, serves as Waan Exchange's chief executive officer.
+
+These disclosures establish a historical management connection between Waan Exchange's leadership and one of its disclosed brokerage service providers.
+
+Phimaker's current shareholder register, contractual arrangements with Waan Exchange, remuneration and specific involvement in WORPT remain unverified.
+
+The absence of a specified digital asset license in Waan Exchange's disclosure does not independently establish regulatory noncompliance.
+
 ## Participation in TouristDigiPay
 
 On September 25, 2026, Waan Exchange received SEC approval to participate in Thailand's TouristDigiPay regulatory sandbox, with an authorized participation period ending March 25, 2028.[^15]
@@ -152,3 +185,19 @@ Further details concerning WORPT's operations, commercial partnerships and data-
 [^24]: https://copper.co/en-ch/disclosures
 
 [^25]: https://www.finma.ch/en/authorisation/self-regulatory-organisations-sros
+
+[^26]: https://cnad.gob.sv/assets-providers/alphapoint-global-s-a-de-c-v/
+
+[^27]: https://www.falconx.io/licenses
+
+[^28]: https://www.b2c2.com/disclaimer
+
+[^29]: https://nbg.gov.ge/en/media/news/natia-turnava-attends-the-official-launch-of-bybit-georgia
+
+[^30]: https://market.sec.or.th/LicenseCheck/views/DABusiness/en
+
+[^31]: https://www.dataforthai.com/company/0105566055515/
+
+[^32]: https://www.phimaker.com/
+
+[^33]: https://www.finansiax.com/uploads/pdf/shareholder-meeting/en/2024-03-29/01_Notice_of_the_2024_Annual_General_Meeting_of_Shareholders_%28The_entire_book%29.pdf#page=29 — Printed page 25.
