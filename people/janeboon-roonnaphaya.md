@@ -1,6 +1,6 @@
 # Janeboon Roonnaphaya
 
-**Janeboon Roonnaphaya** (เจนบุญ รุณภัย) is a financial technology professional publicly identified as a co-founder of WORPT, a cryptocurrency-conversion platform targeting international travelers to Thailand.
+**Janeboon Roonnaphaya** (เจนบุญ รุณภัย) is a financial technology professional publicly identified as a co-founder of [WORPT](../brands/worpt.md), a cryptocurrency-conversion platform targeting international travelers to Thailand.
 
 ## Association With Waan Exchange
 
