@@ -19,13 +19,15 @@ His departure from Binance was reported on August 31, 2023.[^3]
 
 ## Mythos Corporate Ownership
 
-A July 11, 2025 tender offer document filed with Thailand's Securities and Exchange Commission disclosed the following ownership structure of Mythos Group Limited as of August 19, 2024:[^4]
+A July 11, 2025 tender offer document filed with Thailand's Securities and Exchange Commission disclosed the following ownership structure of [Mythos Group Limited](../companies/mythos-group-ltd.md) as of August 19, 2024:[^4]
 
 | Shareholder | Ownership |
 | --- | ---: |
 | Brian Long Lu | 40% |
 | Leon Sing Foong | 40% |
 | VS Digital Advisory Limited | 20% |
+
+The same tender offer documentation identifies VS Digital Advisory Limited as wholly owned by BlackPine Private Equity Partners G.P. Limited as of June 13, 2025, and identifies Chu Lawrance Sheng Yu as a shareholder of BlackPine without specifying his ownership percentage.[^8]
 
 The disclosure separately identified Leon as a director of Mythos Venture Partners, the general partner responsible for managing Mythos Venture Fund I L.P.
 
@@ -78,3 +80,5 @@ Leon's appointment date, personal shareholding in Waan Exchange and any direct c
 [^6]: https://www.smmagonline.com/2026/11/13/worpt-thai-qr-promptpay/
 
 [^7]: https://iis.aastocks.com/20260209/12019802-0.PDF — February 2026 shareholder circular, pages 33–34.
+
+[^8]: https://www.hkexnews.hk/listedco/listconews/sehk/2026/0209/12019814/2026020901072.pdf — DV8 tender offer, Part 2, pages 8–19.
