@@ -49,40 +49,27 @@ These regulatory approvals preceded Waan Exchange's participation in the Tourist
 
 On September 25, 2026, Waan Exchange received SEC approval to participate in Thailand's TouristDigiPay regulatory sandbox, with an authorized participation period ending March 25, 2028.[^15]
 
-On October 26, 2026, Waan Exchange and [WiPay Co., Ltd.](wipay-co-ltd.md) announced the availability of [WORPT](../brands/worpt.md), a mobile application allowing international travelers to convert supported cryptocurrencies into Thai baht for everyday spending.
+On October 26, 2026, the company and [WiPay Co., Ltd.](wipay-co-ltd.md) announced the availability of [WORPT](../brands/worpt.md).
 
-WORPT initially supported USDT and USDC, with merchants receiving conventional Thai baht payments rather than cryptocurrencies.
+The announcement identified [Pavin Jittiwongsamarn](../people/pavin-jittiwongsamarn.md) and [Janeboon Roonnaphaya](../people/janeboon-roonnaphaya.md) as WORPT's co-founders.[^6]
 
-The announcement identified [Pavin Jittiwongsamarn](../people/pavin-jittiwongsamarn.md) and [Janeboon Roonnaphaya](../people/janeboon-roonnaphaya.md) as co-founders of WORPT and highlighted commercial collaborations involving Tether, Visa, and The Mall Group.[^6]
+Waan Exchange provides licensed digital asset conversion services, while WiPay supplies the electronic money and payment infrastructure.[^7]
 
-## Technology and Personal Data Processing
+## Technology and Data Processing
 
-WORPT's Terms and Conditions and Privacy Notice establish the following operational relationships:[^7][^8]
+Waan Exchange and WiPay act as joint data controllers for WORPT, with [Hashpay Co., Ltd.](hashpays-co-ltd.md) and [KYC Now Co., Ltd.](kyc-now-co-ltd.md) identified as personal data processors.[^8]
 
-| Company | Responsibility |
-| --- | --- |
-| Waan Exchange Co., Ltd. | Digital asset exchange and conversion |
-| [WiPay Co., Ltd.](wipay-co-ltd.md) | Electronic money and payment services |
-| [Hashpay Co., Ltd.](hashpays-co-ltd.md) | Application development and maintenance |
-| [KYC Now Co., Ltd.](kyc-now-co-ltd.md) | Passport authentication and biometric verification |
-
-Waan Exchange and WiPay act as joint data controllers, while Hashpay and KYC Now are identified as personal data processors.
-
-The platform processes travelers' identification documents, biometric information, financial records, and cryptocurrency transactions.
-
-[TNDT](thai-nondestructive-testing-pcl.md)'s 2025 annual report additionally identifies [HashX Co., Ltd.](hashx-co-ltd.md) as responsible for managing WORPT.[^9] HashX is jointly owned by [RPX](rpx-co-ltd.md) (59.998%) and [Hashpay](hashpays-co-ltd.md) (39.998%), with its disclosed business activities including the collection of operational fees associated with cryptocurrency-to-baht conversion.[^10]
-
-HashX is not identified among the service providers named in WORPT's published Terms and Conditions.[^7] Its documented involvement introduces an additional commercial entity into WORPT's operational structure.
+[TNDT](thai-nondestructive-testing-pcl.md)'s corporate disclosures additionally identify [HashX Co., Ltd.](hashx-co-ltd.md) as responsible for WORPT's management and engaged in business activities involving cryptocurrency-conversion fees.[^9][^10]
 
 ## Commercial Connections to THIM
 
-On November 11, 2026, The Mall Group announced a commercial strategy connecting THIM, Wi Wallet, and WORPT to attract spending by international travelers.[^5]
+On November 11, 2026, The Mall Group announced a commercial strategy connecting THIM, Wi Wallet and WORPT.[^5]
 
-KYC Now, Waan Exchange's biometric technology provider for WORPT, also provides identity verification services for [THIM](../brands/thim.md) and was the original majority shareholder of its developer, [Digital Identity Co., Ltd.](digital-identity-co-ltd.md).
+KYC Now also provides biometric verification services for [THIM](../brands/thim.md) and was the original majority shareholder of its developer, [Digital Identity Co., Ltd.](digital-identity-co-ltd.md).
 
-Hashpay, meanwhile, had previously been identified in [June 2026 Reddit discussions](../threads/2026-06-02-reddit-thim-immigration-app-developer.md) concerning THIM's disputed initial publishing arrangements.
+These relationships connect Waan Exchange to the wider commercial network associated with THIM, although they do not establish direct participation in immigration administration.
 
-These commercial and technological relationships connect Waan Exchange to the wider network of private companies associated with Thailand's immigration application.
+Further details concerning WORPT's operations, commercial partnerships and data-processing arrangements are documented in its dedicated [brand profile](../brands/worpt.md).
 
 ## References
 
