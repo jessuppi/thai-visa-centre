@@ -66,6 +66,14 @@ In November 2018, Meredith Corporation announced the sale of Fortune magazine an
 
 The acquisition was completed in December 2018 and was described as a personal investment rather than an acquisition by CP Group.[^10]
 
+## Phimaker
+
+Finansia X's 2024 annual general meeting documentation identifies Chatchaval as a director of Phimaker Co., Ltd., a Thai company that describes its activities as digital asset market-making and liquidity management.[^13][^14]
+
+Waan Exchange, led by Chatchaval's son Chaval Jiaravanon, identifies Phimaker among its external digital asset brokerage service providers.[^15]
+
+Chatchaval's current appointment, personal shareholding in Phimaker and any financial interest in its contractual arrangements with Waan Exchange remain unverified.
+
 ## Connections to WORPT and THIM
 
 Chatchaval's son serves as chief executive officer of [Waan Exchange Co., Ltd.](../companies/waan-exchange-co-ltd.md), which provides regulated digital asset conversion services through [WORPT](../brands/worpt.md).
@@ -99,3 +107,9 @@ The available disclosures do not establish Chatchaval's personal ownership of Wa
 [^11]: https://www.finansiax.com/uploads/pdf/annual-report/en/2024/ONEREPORTFSX_EN.pdf
 
 [^12]: https://www.finansiax.com/uploads/pdf/annual-report/en/2023/ONEREPORTFSX_EN.pdf — Page 52.
+
+[^13]: https://www.finansiax.com/uploads/pdf/shareholder-meeting/en/2024-03-29/01_Notice_of_the_2024_Annual_General_Meeting_of_Shareholders_%28The_entire_book%29.pdf#page=29 — Printed page 25.
+
+[^14]: https://www.phimaker.com/
+
+[^15]: https://support.waanx.com/en/support/solutions/articles/1070000055756-disclosure-of-information-and-risks-relating-to-asset-custody
