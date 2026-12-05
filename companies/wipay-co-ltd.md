@@ -12,7 +12,7 @@ In September 2026, the company identified its chairman as [General Santipong Tha
 
 ## Commercial Partnership With THIM
 
-On September 28, 2026, WiPay announced a commercial partnership with THIM, the immigration application developed by [Digital Identity Co., Ltd.](digital-identity-co-ltd.md).
+On September 28, 2026, WiPay announced a commercial partnership with [THIM](../brands/thim.md), the immigration application developed by [Digital Identity Co., Ltd.](digital-identity-co-ltd.md).
 
 Foreign travelers receiving redemption codes through THIM could purchase physical or virtual Wi Wallet prepaid Visa cards for 1,000 baht per card.
 
