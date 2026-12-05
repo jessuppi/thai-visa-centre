@@ -49,6 +49,25 @@ Thailand's SEC also identifies [Parnpim Ngurnnumchokethanarat](../people/parnpim
 
 These overlapping corporate interests connect QTCG to the companies developing, processing biometric information for, and commercializing Thailand's [THIM](../brands/thim.md) immigration application, as well as businesses participating in the WORPT cryptocurrency-conversion platform.
 
+## Stock Exchange Cautionary Designation
+
+On March 4, 2025, the Stock Exchange of Thailand announced that QTCG's securities would receive a CB (Business) cautionary designation effective March 5, 2025, because shareholders' equity had fallen below 50% of paid-up capital.[^10]
+
+The designation required investors to fully fund their purchases through cash balance accounts.
+
+On November 30, 2026, QTCG reported that continued losses had left shareholders' equity below the required threshold as of September 30, 2026.[^9]
+
+The company's proposed corrective measures included:
+
+- Accelerating collection of outstanding payments associated with government construction projects.
+- Prioritizing smaller and shorter-duration construction contracts.
+- Selling 340 commercial and residential condominium units held by its SAMC subsidiary group.
+- Pursuing business expansion and supporting subsidiary operations.
+
+The cautionary designation predates QTCG's investment in WorldTechPro and its expansion into electronic identity verification and digital payment infrastructure.
+
+The designation concerns QTCG's financial condition and does not independently establish misconduct within its technology businesses.
+
 ## Financial Performance During Business Diversification
 
 QTCG's expansion into financial technology coincided with deteriorating financial performance in its established construction business.
@@ -106,3 +125,5 @@ The reported asset value does not represent realized revenue. The agreement's re
 [^8]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202611%2F1861NWS111120261842491870E.pdf — QTCG management discussion and analysis, November 11, 2026, page 4.
 
 [^9]: https://weblink.set.or.th/dat/news/202611/1861NWS301120261902562550T.pdf — QTCG stock exchange disclosure, November 30, 2026, page 1.
+
+[^10]: https://www.set.or.th/th/market/news-and-alert/newsdetails?id=94527111&symbol=QTCG
