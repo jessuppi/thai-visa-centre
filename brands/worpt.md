@@ -35,6 +35,8 @@ WiPay operates under the supervision of the Bank of Thailand, while Waan Exchang
 
 HashX's management role is documented in TNDT's 2025 annual report but is not identified in WORPT's published Terms and Conditions.
 
+A November 27, 2026 press release covering a WORPT launch event identified [Pasawit Naliam](../people/pasawit-naliam.md) as HashX's chief executive officer, further documenting HashX's participation in WORPT alongside representatives of WiPay, Waan Exchange, Tether, The Mall Group and the Tourism Authority of Thailand.[^15]
+
 ## Corporate Ownership and Economic Interests
 
 An April 2026 corporate disclosure by [Thai Nondestructive Testing PCL](../companies/thai-nondestructive-testing-pcl.md) (TNDT) identified substantial indirect investments in WORPT's technology and management companies.[^6]
@@ -180,3 +182,5 @@ Application access is scheduled to be suspended 61 days after closure, although 
 [^13]: https://www.ryt9.com/en/prg/12858956
 
 [^14]: https://www.worpt.com/exit-plan
+
+[^15]: https://www.ryt9.com/s/prg/12859916
