@@ -62,9 +62,29 @@ During 2024, Finansia X established additional corporate entities to facilitate 
 
 These included FST 3 Co., Ltd., FST 2 Co., Ltd., FST 1 Co., Ltd. and Finansia Thai Co., Ltd.
 
-On December 27, 2024, Finansia Thai completed the disposal of all its shares in Finansia Digital Asset Co., Ltd., which subsequently ceased to be a subsidiary of Finansia X.[^2]
+### Disposal of Finansia Digital Asset
 
-The identity of the purchaser warrants further examination.
+On December 23, 2024, Finansia X's board approved the disposal of 1,999,984 shares, representing approximately 99.99% of Finansia Digital Asset Co., Ltd., to Vertex Ventures Co., Ltd.[^7]
+
+Finansia X classified the purchaser as a non-connected party and cited increasing competition and additional capital requirements in the digital asset brokerage industry as its reasons for the disposal.
+
+The transaction was completed on December 27, 2024, for 190 million baht. Finansia X reported a gain from discontinued operations of 50.30 million baht in its consolidated financial results for 2024.[^8]
+
+Both the purchaser and the acquired company subsequently changed their registered names:
+
+| Original company | Subsequent name |
+| --- | --- |
+| Vertex Ventures Co., Ltd. | Suwana Holdings Co., Ltd. |
+| Finansia Digital Asset Co., Ltd. | Zuvarna Digital Asset Co., Ltd. |
+| Zuvarna Digital Asset Co., Ltd. | Acecoin Co., Ltd. |
+
+Acecoin retains its original corporate registration number, 0105565055350, and increased its registered capital to 304 million baht on November 26, 2025.[^9][^10]
+
+Stone One PCL's 2025 annual report identifies Att Tongyai Asavanund as a director of both Suwana Holdings and Acecoin since 2024.[^11]
+
+Finansia Digital Asset originally received cryptocurrency and digital token brokerage licenses on November 3, 2023.[^12]
+
+The reviewed disclosures do not establish a subsequent ownership or operational relationship between Acecoin and Waan Exchange, WORPT or THIM.
 
 Finansia X continued restructuring its subsidiaries during 2025, including the establishment of FST 4 Co., Ltd.
 
@@ -118,3 +138,15 @@ However, the reviewed disclosures do not establish direct ownership of Waan Exch
 [^5]: https://www.finansiax.com/en/about-us/board-of-director/Pornpring-Suksantisuwan.aspx
 
 [^6]: https://www.finansiax.com/uploads/pdf/shareholder-report/FSX%20-%202026%20AGM%20Minutes%20%28EN%29%20R2%20clean.pdf — Pages 3–4.
+
+[^7]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202412%2F1831NWS231220241907250504T.pdf
+
+[^8]: https://lssmedia.setlink.set.or.th/2024/YE/FSX-YE67-ListedCompanySnapshot-EN.html
+
+[^9]: https://www.dataforthai.com/company/0105565055350/
+
+[^10]: https://market.sec.or.th/LicenseCheck/CompanyDetail/0000033506
+
+[^11]: https://eonemedia.setlink.set.or.th/report/1856/2025/1774395065707.pdf
+
+[^12]: https://www.thairath.co.th/money/investment/digital_assets/2740321
