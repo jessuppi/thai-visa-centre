@@ -69,9 +69,11 @@ On August 14, 2024, Rakkar announced its appointment as Waan Exchange's digital 
 
 Waan Exchange subsequently announced that Rakkar Digital's Hong Kong operation would discontinue its custody services effective November 30, 2025, and that Waan Exchange was transitioning to Copper Markets (Switzerland) AG.[^11]
 
-In March 2026, DV8 entered into a share purchase agreement to acquire Rakkar Digital Co., Ltd., a licensed Thai digital asset custodian.
+In March 2026, DV8 entered into a share purchase agreement to acquire [Rakkar Digital Co., Ltd.](rakkar-digital-co-ltd.md), a licensed Thai digital asset custodian.
 
 The acquisition was completed on April 20, 2026, with DV8 obtaining 99.99% ownership. The company also announced plans to provide up to 100 million baht in financial support to facilitate Rakkar's resumption of business operations.[^12]
+
+Astra's August 13, 2026 financial disclosure confirmed that the full 100 million baht support package had been provided through a 40 million baht short-term loan and a 60 million baht partial payment for newly issued shares. Rakkar's shareholders approved an increase in registered capital from 175.50 million baht to 375.50 million baht, with Astra reporting that its ownership percentage remained unchanged.[^13]
 
 Although Rakkar's former commercial relationship with Waan Exchange establishes another historical connection between the businesses, that custody arrangement ended before Astra's acquisition.
 
@@ -150,3 +152,5 @@ The available disclosures do not establish direct corporate ownership between As
 [^11]: https://support.waanx.com/th/support/discussions/topics/1070000620226
 
 [^12]: https://weblink.set.or.th/dat/news/202605/0052NWS130520262047430870T.pdf
+
+[^13]: https://weblink.set.or.th/dat/news/202608/0052NWS130820262159211670T.pdf — Pages 1–2.
