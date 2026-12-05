@@ -63,6 +63,20 @@ Chatchaval is the father of [Chaval Jiaravanon](../people/chaval-jiaravanon.md),
 
 These appointments establish multiple management and investment connections involving Astra Enterprise and Waan Exchange's leadership.
 
+## Acquisition of Rakkar Digital
+
+On August 14, 2024, Rakkar announced its appointment as Waan Exchange's digital asset custodian. The announcement identified SCB 10X as a strategic investor in Rakkar.[^10]
+
+Waan Exchange subsequently announced that Rakkar Digital's Hong Kong operation would discontinue its custody services effective November 30, 2025, and that Waan Exchange was transitioning to Copper Markets (Switzerland) AG.[^11]
+
+In March 2026, DV8 entered into a share purchase agreement to acquire Rakkar Digital Co., Ltd., a licensed Thai digital asset custodian.
+
+The acquisition was completed on April 20, 2026, with DV8 obtaining 99.99% ownership. The company also announced plans to provide up to 100 million baht in financial support to facilitate Rakkar's resumption of business operations.[^12]
+
+Although Rakkar's former commercial relationship with Waan Exchange establishes another historical connection between the businesses, that custody arrangement ended before Astra's acquisition.
+
+The available disclosures do not establish that Waan Exchange resumed its relationship with Rakkar following the acquisition.
+
 ## Digital Asset Investment Strategy
 
 During the third quarter of 2025, DV8 invested 106.77 million baht in Bitplanet Company Limited, formerly SGA Company Limited, through the private investment fund Asia Strategy Partners LLC.
@@ -130,3 +144,9 @@ The available disclosures do not establish direct corporate ownership between As
 [^8]: https://weblink.set.or.th/dat/news/202611/0052NWS131120261922240600T.pdf
 
 [^9]: https://www.sec.gov/Archives/edgar/data/2033515/000121390026090428/ea0302353-6k_asia.htm
+
+[^10]: https://www.rakkardigital.com/resources/waan-exchange-appoints-rakkar-as-digital-asset-custodian
+
+[^11]: https://support.waanx.com/th/support/discussions/topics/1070000620226
+
+[^12]: https://weblink.set.or.th/dat/news/202605/0052NWS130520262047430870T.pdf
