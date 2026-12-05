@@ -68,7 +68,7 @@ The acquisition was completed in December 2018 and was described as a personal i
 
 ## Phimaker
 
-Finansia X's 2024 annual general meeting documentation identifies Chatchaval as a director of Phimaker Co., Ltd., a Thai company that describes its activities as digital asset market-making and liquidity management.[^13][^14]
+Finansia X's 2023 annual report and 2024 annual general meeting documentation identify Chatchaval as a director of [Phimaker Co., Ltd.](../companies/phimaker-co-ltd.md), a Thai company that describes its activities as digital asset market-making and liquidity management.[^13][^14][^16]
 
 Waan Exchange, led by Chatchaval's son Chaval Jiaravanon, identifies Phimaker among its external digital asset brokerage service providers.[^15]
 
@@ -113,3 +113,5 @@ The available disclosures do not establish Chatchaval's personal ownership of Wa
 [^14]: https://www.phimaker.com/
 
 [^15]: https://support.waanx.com/en/support/solutions/articles/1070000055756-disclosure-of-information-and-risks-relating-to-asset-custody
+
+[^16]: https://www.finansiax.com/uploads/pdf/annual-report/en/2023/ONEREPORTFSX_EN.pdf#page=258
