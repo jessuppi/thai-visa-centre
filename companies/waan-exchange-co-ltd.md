@@ -31,6 +31,8 @@ Chaval was identified as a director with authorized signing authority and subseq
 
 [Finansia X PCL](finansia-x-pcl.md)'s published director biography identifies Pornpring as chairwoman of Waan Exchange.[^16]
 
+Business reporting on November 12–13, 2026, identified [Leon Sing Foong](../people/leon-sing-foong.md), former head of Asia-Pacific at Binance and co-founder of Mythos Venture Partners, as a director of Waan Exchange. His appointment date and personal shareholding remain unverified.[^17][^18]
+
 He is the son of Chatchaval Jiaravanon, a member of the family associated with Thailand's Charoen Pokphand Group.
 
 Earlier professional appointments attributed to Chaval include directorships at Velo and Lightnet Group and a partnership role at blockchain investment firm Infinity Ventures Crypto.[^13]
@@ -106,3 +108,7 @@ Further details concerning WORPT's operations, commercial partnerships and data-
 [^15]: https://www.sec.or.th/TH/Pages/Shortcut/DigitalCapitalMarketInnovationSandbox.aspx
 
 [^16]: https://www.finansiax.com/en/about-us/board-of-director/Pornpring-Suksantisuwan.aspx
+
+[^17]: https://en.thairath.co.th/money/tech_innovation/digital_assets/2972141
+
+[^18]: https://www.smmagonline.com/2026/11/13/worpt-thai-qr-promptpay/
