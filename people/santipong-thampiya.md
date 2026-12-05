@@ -38,7 +38,7 @@ On November 24, 2026, WiPay announced that Santipong and company founder [Pavin 
 
 The delegation included representatives from Waan Exchange, Tether, and The Mall Group.
 
-WiPay requested government assistance in publicizing the TouristDigiPay initiative, under which WiPay and Waan Exchange operate the WORPT cryptocurrency-conversion platform.[^8]
+WiPay requested government assistance in publicizing the TouristDigiPay initiative, under which WiPay and Waan Exchange operate the [WORPT](../brands/worpt.md) cryptocurrency-conversion platform.[^8]
 
 Santipong's documented career spans senior military command, domestic security administration, corporate governance, immigration-related legal services, and commercial financial technology.
 
