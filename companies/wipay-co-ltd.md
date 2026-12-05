@@ -29,38 +29,19 @@ WiPay was subsequently identified among the commercial partners coordinated by [
 
 On October 26, 2026, WiPay and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md) announced the availability of [WORPT](../brands/worpt.md) under Thailand's TouristDigiPay regulatory sandbox.[^4]
 
-The platform allows international travelers to convert supported cryptocurrencies, initially USDT and USDC, into Thai baht for spending through Thailand's existing payment infrastructure.
+WiPay provides electronic money and payment services, while Waan Exchange handles digital asset exchange and conversion.[^11]
 
-WiPay provides electronic money services, while Waan Exchange handles digital asset exchange and brokerage.
+On November 11, 2026, The Mall Group announced a commercial strategy connecting THIM, Wi Wallet and WORPT.[^5]
 
-On November 11, 2026, The Mall Group announced a commercial strategy integrating THIM, Wi Wallet, and WORPT to encourage spending by international travelers.[^5]
+## Technology and Data Processing
 
-## Connection to Hashpay and KYC Now
+WiPay and Waan Exchange act as joint data controllers for WORPT, employing [Hashpay Co., Ltd.](hashpays-co-ltd.md) for application development and [KYC Now Co., Ltd.](kyc-now-co-ltd.md) for biometric and document verification.[^6]
 
-WORPT's Privacy Notice identifies WiPay and Waan Exchange as joint data controllers and explicitly names two private technology providers:[^6]
+KYC Now also provides biometric verification services for THIM.
 
-| Company | Responsibility |
-| --- | --- |
-| [Hashpay Co., Ltd.](hashpays-co-ltd.md) | WORPT platform development |
-| [KYC Now Co., Ltd.](kyc-now-co-ltd.md) | Passport authentication and biometric verification |
+[TNDT](thai-nondestructive-testing-pcl.md)'s corporate disclosures separately identify [HashX Co., Ltd.](hashx-co-ltd.md) as responsible for WORPT's management, with disclosed business activities including cryptocurrency-conversion fees.[^9][^10]
 
-KYC Now is also identified as a biometric processor for THIM and was the original majority shareholder of [Digital Identity Co., Ltd.](digital-identity-co-ltd.md).
-
-Hashpay had previously been identified in [June 2026 Reddit discussions](../threads/2026-06-02-reddit-thim-immigration-app-developer.md) questioning THIM's initial publishing arrangements.
-
-WORPT's Privacy Notice therefore identifies Hashpay and KYC Now as technology providers for the same platform within the wider financial services ecosystem associated with THIM, although Hashpay' role in THIM itself remains unresolved.
-
-[TNDT](thai-nondestructive-testing-pcl.md)'s 2025 annual report additionally identifies [HashX Co., Ltd.](hashx-co-ltd.md) as responsible for managing WORPT.[^9] HashX is jointly owned by [RPX](rpx-co-ltd.md) (59.998%) and [Hashpay](hashpays-co-ltd.md) (39.998%), with its disclosed business activities including the collection of operational fees associated with cryptocurrency-to-baht conversion.[^10]
-
-HashX is not identified among the service providers named in WORPT's published Terms and Conditions.[^11] Its documented involvement introduces an additional commercial entity into WORPT's operational structure.
-
-## Customer Data and Financial Obligations
-
-WORPT's Privacy Notice describes the processing of passport records, immigration stamps, facial biometric information, financial histories, and cryptocurrency transactions.
-
-Personal information may be transferred internationally under specified conditions and retained for up to ten years after termination of an agreement for legal claims or proceedings.[^6]
-
-WORPT's published exit plan identifies March 25, 2028, as its scheduled service closure date under the regulatory sandbox. Remaining Thai baht balances will be automatically converted into USDT and transferred to customers' digital asset accounts.[^7]
+WORPT's data-processing arrangements, financial restrictions and scheduled March 25, 2028 service closure are documented in its dedicated [brand profile](../brands/worpt.md).[^6][^7]
 
 ## References
 
