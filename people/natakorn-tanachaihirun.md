@@ -1,6 +1,6 @@
 # Natakorn Tanachaihirun
 
-**Natakorn Tanachaihirun** (ณธกร ธนาชัยหิรัญ) is a Thai technology entrepreneur, founder of [KYC Now Co., Ltd.](../companies/kyc-now-co-ltd.md) and chief executive officer of [Digital Identity Co., Ltd.](../companies/digital-identity-co-ltd.md), the developer of Thailand's THIM immigration application.
+**Natakorn Tanachaihirun** (ณธกร ธนาชัยหิรัญ) is a Thai technology entrepreneur, founder of [KYC Now Co., Ltd.](../companies/kyc-now-co-ltd.md) and chief executive officer of [Digital Identity Co., Ltd.](../companies/digital-identity-co-ltd.md), the developer of Thailand's [THIM](../brands/thim.md) immigration application.
 
 His corporate interests span government immigration infrastructure, biometric identity verification, commercial tourism partnerships and financial technology services.
 
