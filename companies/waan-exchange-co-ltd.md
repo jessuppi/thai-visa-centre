@@ -29,7 +29,7 @@ Thai business reporting in October 2023 and March 2024 identified three company 
 
 Chaval was identified as a director with authorized signing authority and subsequently as the company's chief executive officer.
 
-Finansia X PCL's published director biography identifies Pornpring as chairwoman of Waan Exchange.[^16]
+[Finansia X PCL](finansia-x-pcl.md)'s published director biography identifies Pornpring as chairwoman of Waan Exchange.[^16]
 
 He is the son of Chatchaval Jiaravanon, a member of the family associated with Thailand's Charoen Pokphand Group.
 
