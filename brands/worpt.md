@@ -2,7 +2,7 @@
 
 **WORPT** is a commercial financial technology platform enabling international travelers to convert cryptocurrency into Thai baht for spending through Thailand's electronic payment infrastructure.
 
-Operated jointly by [WiPay Co., Ltd.](../companies/wipay-co-ltd.md) and [Waan Exchange Co., Ltd.](../companies/waan-exchange-co-ltd.md), the platform incorporates biometric identity verification and maintains commercial connections with Thailand's THIM immigration application.
+Operated jointly by [WiPay Co., Ltd.](../companies/wipay-co-ltd.md) and [Waan Exchange Co., Ltd.](../companies/waan-exchange-co-ltd.md), the platform incorporates biometric identity verification and maintains commercial connections with Thailand's [THIM](thim.md) immigration application.
 
 - Website: https://www.worpt.com/
 
