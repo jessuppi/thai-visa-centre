@@ -31,6 +31,14 @@ In March 2021, reporting concerning Velo Labs' merger with blockchain technology
 
 His son Chaval's professional background also includes appointments at Lightnet and Velo Labs, preceding his leadership of Waan Exchange.
 
+## Inception Technology
+
+[Inception Technology Co., Ltd.](../companies/inception-technology-co-ltd.md), a subsidiary of Lightnet Group, identifies Chatchaval as its chairman and Tridbodi Arunanondchai as vice-chairman.[^17][^18]
+
+Inception provides electronic payment, digital wallet and international remittance services. Its LightGo wallet is identified as an electronic payment service in 1109 Prosper's advertised TouristDigiPay arrangement.[^19]
+
+The SEC's published participant register dated October 6, 2026, does not identify 1109 Prosper as an approved participant.[^20] Inception's direct involvement in WORPT or THIM remains unverified.
+
 ## Connections Through Finansia X
 
 Finansia X's published corporate biographies identify Chatchaval as chairman and document the historical directorship of [Pornpring Suksantisuwan](pornpring-suksantisuwan.md), Waan Exchange's chairwoman. She resigned from Finansia X's board on March 18, 2024.[^1][^6][^11]
@@ -115,3 +123,11 @@ The available disclosures do not establish Chatchaval's personal ownership of Wa
 [^15]: https://support.waanx.com/en/support/solutions/articles/1070000055756-disclosure-of-information-and-risks-relating-to-asset-custody
 
 [^16]: https://www.finansiax.com/uploads/pdf/annual-report/en/2023/ONEREPORTFSX_EN.pdf#page=258
+
+[^17]: https://www.inception.asia/about-us
+
+[^18]: https://www.lightremit.net/about
+
+[^19]: https://tdp.1109x.com/
+
+[^20]: https://www.sec.or.th/TH/Pages/Shortcut/DigitalCapitalMarketInnovationSandbox.aspx
