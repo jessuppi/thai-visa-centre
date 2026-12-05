@@ -49,7 +49,7 @@ These regulatory approvals preceded Waan Exchange's participation in the Tourist
 
 On September 25, 2026, Waan Exchange received SEC approval to participate in Thailand's TouristDigiPay regulatory sandbox, with an authorized participation period ending March 25, 2028.[^15]
 
-On October 26, 2026, Waan Exchange and [WiPay Co., Ltd.](wipay-co-ltd.md) announced the availability of WORPT, a mobile application allowing international travelers to convert supported cryptocurrencies into Thai baht for everyday spending.
+On October 26, 2026, Waan Exchange and [WiPay Co., Ltd.](wipay-co-ltd.md) announced the availability of [WORPT](../brands/worpt.md), a mobile application allowing international travelers to convert supported cryptocurrencies into Thai baht for everyday spending.
 
 WORPT initially supported USDT and USDC, with merchants receiving conventional Thai baht payments rather than cryptocurrencies.
 
