@@ -54,7 +54,27 @@ Her historical appointment alongside Chatchaval establishes a documented managem
 
 Pornpring's individual biography also identifies her as an independent director of Blue Whale Assets Co., Ltd.[^5]
 
-The precise corporate relationship between Blue Whale Assets and Blue Whale Enrich has not been established.
+### Distinction Between Blue Whale Enrich and Blue Whale Assets
+
+Blue Whale Assets Co., Ltd. is a Thai real estate investment management company incorporated on July 31, 2017, under registration number 0105560125481.
+
+KPNREIT's 2024 annual report identifies the following ownership structure as of December 31, 2024:[^15]
+
+| Shareholder | Shares | Ownership |
+| --- | ---: | ---: |
+| Pornthep Srisa-an | 2,592,500 | 42.50% |
+| Thitinan Kiatphaibool | 2,592,500 | 42.50% |
+| Rungyos Chantapasa | 305,000 | 5.00% |
+| Kittipong Wongvisanupong | 305,000 | 5.00% |
+| Natcha Seehabutr | 305,000 | 5.00% |
+
+The company had paid-up capital of 61 million baht.
+
+Pornpring Suksantisuwan was identified as an independent director but was not among its disclosed shareholders.
+
+Finansia X's August 2025 rights offering documentation separately identifies Blue Whale Enrich as an investment vehicle whose major shareholders include Chatchaval Jiaravanon's spouse and child.[^16]
+
+Despite their similar names, the available ownership disclosures do not establish common ownership or a corporate relationship between Blue Whale Assets and Blue Whale Enrich.
 
 ## Expansion Into Digital Asset Businesses
 
@@ -173,3 +193,7 @@ However, the reviewed disclosures do not establish direct ownership of Waan Exch
 [^13]: https://www.sec.or.th/EN/Pages/News_Detail.aspx?SECID=12909
 
 [^14]: https://market.sec.or.th/public/idisc/en/Viewmore/enforce-det?QueryType=ALL&VioTypeTxt=CASESSETTLED
+
+[^15]: https://hub.optiwise.io/storage/160/annual-report/2024/kpnpf-ar2024-en.pdf — PDF pages 45–46.
+
+[^16]: https://www.fnsyrus.com/e-ro/fsx/download/FSX-RO-Package_EN.pdf — PDF page 52.
