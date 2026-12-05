@@ -59,6 +59,22 @@ On April 20, 2026, [Astra Enterprise PCL](astra-enterprise-pcl.md), then known a
 
 The former custody arrangement preceded this acquisition. The available disclosures do not establish that Waan Exchange resumed its relationship with Rakkar following the acquisition.
 
+### Copper Markets and Regulatory Oversight
+
+Copper Markets (Switzerland) AG is a Swiss digital asset services company registered under corporate identification number CHE-477.629.838.
+
+The 2024 financial statements of Copper Technologies (UK) Limited identify the Swiss company as its wholly owned subsidiary.[^22]
+
+Waan Exchange's published custody disclosure identifies Copper as a third-party custodian and records its membership in the Swiss self-regulatory organization VQF under membership number 100999.[^23]
+
+VQF operates under FINMA oversight for anti-money laundering purposes. Copper's own regulatory disclosures clarify that neither the Swiss company nor its cryptocurrency services hold direct FINMA authorization.[^24][^25]
+
+Copper also states that its cryptocurrency services are excluded from Swiss deposit protection arrangements.
+
+WORPT's official website links directly to Waan Exchange's custody disclosure, establishing the relevance of these arrangements to WORPT customers.
+
+However, the proportion of WORPT customer assets held through Copper, the applicable contractual safeguards and the precise custody arrangements remain unverified.
+
 ## Participation in TouristDigiPay
 
 On September 25, 2026, Waan Exchange received SEC approval to participate in Thailand's TouristDigiPay regulatory sandbox, with an authorized participation period ending March 25, 2028.[^15]
@@ -128,3 +144,11 @@ Further details concerning WORPT's operations, commercial partnerships and data-
 [^20]: https://support.waanx.com/th/support/discussions/topics/1070000620226
 
 [^21]: https://weblink.set.or.th/dat/news/202605/0052NWS130520262047430870T.pdf
+
+[^22]: https://find-and-update.company-information.service.gov.uk/company/11148681/filing-history/MzQ4MTcyOTEyMGFkaXF6a2N4/document#page=39
+
+[^23]: https://support.waanx.com/en/support/solutions/articles/1070000055756-disclosure-of-information-and-risks-relating-to-asset-custody
+
+[^24]: https://copper.co/en-ch/disclosures
+
+[^25]: https://www.finma.ch/en/authorisation/self-regulatory-organisations-sros
