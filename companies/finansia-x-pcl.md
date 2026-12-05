@@ -115,6 +115,25 @@ Its April 2026 annual general meeting disclosed the following utilization of pro
 
 The available disclosures do not establish that these proceeds financed Waan Exchange or WORPT.
 
+## Regulatory Enforcement Against Finansia Syrus Securities
+
+On June 5, 2026, Thailand's Securities and Exchange Commission (SEC) announced that it had filed a criminal complaint against Finansia Syrus Securities PCL, a subsidiary of Finansia X, with the Economic Crime Suppression Division.[^13]
+
+The complaint followed a regulatory inspection conducted between April and May 2025 and subsequent examinations of the company's customer verification procedures.
+
+The SEC identified deficiencies between April 1, 2024, and December 21, 2025, including:
+
+- Inadequate identification of ultimate beneficial owners, particularly behind foreign corporate customers.
+- Insufficient verification of requests for substantial credit limit increases.
+- Inadequate scrutiny of transactions inconsistent with customers' documented financial resources.
+- Insufficient assessment of suspicious transactions for reporting to the Anti-Money Laundering Office (AMLO).
+
+The SEC determined that these deficiencies violated Section 113 of the Securities and Exchange Act, subject to penalties under Section 282.
+
+On November 12, 2026, the SEC's enforcement register records a criminal fine of **2,745,000 baht** against Finansia Syrus Securities under order No. 184/2569.[^14]
+
+The enforcement action concerns the securities brokerage subsidiary. It does not independently establish comparable deficiencies at Waan Exchange, WORPT or THIM, or personal wrongdoing by their executives.
+
 ## Connections to WORPT
 
 Waan Exchange provides licensed digital asset conversion services through [WORPT](../brands/worpt.md), a commercial financial platform associated with Thailand's [THIM](../brands/thim.md) immigration application.
@@ -150,3 +169,7 @@ However, the reviewed disclosures do not establish direct ownership of Waan Exch
 [^11]: https://eonemedia.setlink.set.or.th/report/1856/2025/1774395065707.pdf
 
 [^12]: https://www.thairath.co.th/money/investment/digital_assets/2740321
+
+[^13]: https://www.sec.or.th/EN/Pages/News_Detail.aspx?SECID=12909
+
+[^14]: https://market.sec.or.th/public/idisc/en/Viewmore/enforce-det?QueryType=ALL&VioTypeTxt=CASESSETTLED
