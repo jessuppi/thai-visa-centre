@@ -10,7 +10,7 @@ Thailand's Securities and Exchange Commission recorded Pavin's acquisition of ad
 
 QTCG's shareholder records reviewed on December 4, 2026, identified him as holding 197,435,000 shares, representing 6.92% of the publicly listed company.[^3]
 
-QTCG had previously disclosed its 50.99% ownership of [WorldTechPro Co., Ltd.](../companies/worldtechpro-co-ltd.md), the company subsequently identified as coordinating commercial partnerships within Thailand's THIM immigration application.
+QTCG had previously disclosed its 50.99% ownership of [WorldTechPro Co., Ltd.](../companies/worldtechpro-co-ltd.md), the company subsequently identified as coordinating commercial partnerships within Thailand's [THIM](../brands/thim.md) immigration application.
 
 Pavin's investment therefore establishes a financial connection between WiPay's founder and the majority shareholder of THIM's commercial partnership coordinator.
 
