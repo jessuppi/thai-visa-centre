@@ -82,6 +82,10 @@ Individual transactions remain subject to applicable customer risk classificatio
 
 WORPT Visa cards share the electronic wallet's balance and spending limits and cannot be used for cash withdrawals or money transfers.
 
+## Digital Asset Custody
+
+WORPT's official website links to Waan Exchange's custody disclosure, which identifies Copper Markets (Switzerland) AG as a third-party custodian.[^18][^19] Copper is a member of the Swiss self-regulatory organization VQF for anti-money laundering supervision, rather than directly authorized by FINMA. Its cryptocurrency services are excluded from Swiss deposit protection arrangements.[^20] The proportion of WORPT customer assets held through Copper and the precise custody arrangements remain unverified.
+
 ## Personal Data and Biometric Processing
 
 WORPT's Privacy Notice identifies WiPay and Waan Exchange as joint data controllers, while Hashpay and KYC Now act as data processors.[^4]
@@ -190,3 +194,9 @@ Application access is scheduled to be suspended 61 days after closure, although 
 [^16]: https://en.thairath.co.th/money/tech_innovation/digital_assets/2972141
 
 [^17]: https://www.smmagonline.com/2026/11/13/worpt-thai-qr-promptpay/
+
+[^18]: https://www.worpt.com/
+
+[^19]: https://support.waanx.com/en/support/solutions/articles/1070000055756-disclosure-of-information-and-risks-relating-to-asset-custody
+
+[^20]: https://copper.co/en-ch/disclosures
