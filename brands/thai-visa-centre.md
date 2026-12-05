@@ -812,7 +812,7 @@ The available evidence does not establish that Thai Visa Centre purchased favora
 
 ## May 2026 Registration of THIM Domain Following Government Announcement
 
-On May 28, 2026, Amazon Web Services announced the launch of Thailand's Immigration Management System (**THIM**), developed by Digital Identity Co., Ltd. in partnership with Thailand's Immigration Bureau.[^72]
+On May 28, 2026, Amazon Web Services announced the launch of Thailand's Immigration Management System (**[THIM](thim.md)**), developed by Digital Identity Co., Ltd. in partnership with Thailand's Immigration Bureau.[^72]
 
 Just one day later, on **May 29, 2026**, AGENTS CO., LTD., the company Thai Visa Centre identifies as its digital operations arm, registered the domain `thim.in.th`. Historical THNIC WHOIS records identify AGENTS CO., LTD. as the domain holder.[^73]
 
