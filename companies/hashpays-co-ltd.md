@@ -61,26 +61,13 @@ Hashpay's precise involvement in THIM's development or initial distribution rema
 
 WORPT's Terms and Conditions, effective September 25, 2026, explicitly identify Hashpay Company Limited as the company responsible for developing and maintaining the [WORPT](../brands/worpt.md) application.[^4]
 
-WORPT operates under Thailand's TouristDigiPay regulatory sandbox, with responsibilities distributed among four private companies:
+WORPT's Privacy Notice identifies Hashpay and [KYC Now Co., Ltd.](kyc-now-co-ltd.md) as personal data processors acting on behalf of [WiPay Co., Ltd.](wipay-co-ltd.md) and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md).[^5]
 
-| Company | Responsibility |
-| --- | --- |
-| [WiPay Co., Ltd.](wipay-co-ltd.md) | Electronic money services |
-| [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md) | Digital asset services |
-| Hashpay Co., Ltd. | Platform development and maintenance |
-| [KYC Now Co., Ltd.](kyc-now-co-ltd.md) | Biometric identity verification |
+KYC Now also provides biometric verification for THIM and was the original majority shareholder of Digital Identity.
 
-WORPT's Privacy Notice identifies both Hashpay and KYC Now as personal data processors acting on behalf of WiPay and Waan Exchange.[^5]
+WiPay promotes prepaid financial products through THIM, while The Mall Group announced a commercial strategy connecting THIM, Wi Wallet and WORPT on November 11, 2026.[^6]
 
-## Connection to THIM's Commercial Ecosystem
-
-KYC Now is also identified as a biometric verification provider for THIM and was the original majority shareholder of Digital Identity.
-
-WiPay promotes its prepaid financial products through THIM, while The Mall Group announced a commercial strategy connecting THIM, Wi Wallet, and WORPT on November 11, 2026.[^6]
-
-These disclosures place Hashpay within the same commercial and technological network as several companies involved in Thailand's official immigration application.
-
-The documented involvement of Hashpay and KYC Now in WORPT is particularly notable given the earlier reports concerning Hashpays' association with THIM.
+These relationships connect Hashpay to THIM's wider commercial network, although its precise role in THIM itself remains unresolved.
 
 ## References
 
