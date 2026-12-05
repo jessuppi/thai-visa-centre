@@ -57,41 +57,31 @@ These disclosures establish overlapping ownership and management between three c
 
 The companies responsible for THIM's biometric processing, application development, and commercial partnerships are therefore connected through documented corporate ownership, rather than merely participating as independent service providers.
 
-## Immigration and Biometric Processing
+## Biometric and Identity Verification Services
 
-THIM's published Privacy Notice identifies KYC Now as a processor responsible for biometric and document verification, while Digital Identity is identified as the application developer and technical service provider.[^4]
+KYC Now performs sensitive identity-verification services for both government immigration infrastructure and commercial financial services.
 
-The immigration platform processes sensitive personal information, including passport records, facial biometric templates, and electronic passport-chip data.
+| Platform | Responsibilities |
+| --- | --- |
+| [THIM](../brands/thim.md) | Biometric and document verification |
+| [WORPT](../brands/worpt.md) | Passport authentication, electronic passport-chip processing, facial matching and liveness detection |
 
-These disclosures establish that two historically connected private companies perform distinct technical functions within Thailand's government immigration infrastructure.
+THIM's Privacy Notice identifies KYC Now as a personal data processor alongside Digital Identity as its application developer and technical service provider.[^4]
 
-## Commercial Cryptocurrency Services
-
-KYC Now also provides identity-verification services to [WORPT](../brands/worpt.md), a commercial cryptocurrency-conversion platform operated by [WiPay Co., Ltd.](wipay-co-ltd.md) and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md).
-
-WORPT's Privacy Notice identifies KYC Now as responsible for:[^5]
-
-- Passport authentication.
-- Electronic passport-chip processing.
-- Facial matching.
-- Liveness detection.
-
-WORPT's Privacy Notice also identifies [Hashpay Co., Ltd.](hashpays-co-ltd.md) as a technology provider and personal data processor for the platform.[^5]
-
-The same technology provider therefore performs sensitive identity-verification functions for both government immigration services and commercial financial services.
+WORPT's Privacy Notice identifies KYC Now and [Hashpay Co., Ltd.](hashpays-co-ltd.md) as personal data processors acting on behalf of [WiPay Co., Ltd.](wipay-co-ltd.md) and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md).[^5]
 
 ## Separation of Government and Commercial Data
 
-The overlapping use of KYC Now raises questions concerning the technical and organizational separation of government immigration records from commercial customer information.
+KYC Now's participation in both platforms raises unresolved questions concerning:
 
-Relevant unresolved questions include:
-
-- Whether separate biometric-processing environments are maintained.
-- Which organizations control the underlying verification infrastructure.
-- Whether identity-verification results can be reused across different services.
-- How government and commercial processing agreements restrict data access and retention.
+- Separation of biometric-processing environments.
+- Ownership and control of verification infrastructure.
+- Potential reuse of identity-verification results.
+- Contractual restrictions on data access and retention.
 
 The available disclosures do not establish that THIM and WORPT share customer records or biometric databases, or that unauthorized transfers of personal information have occurred.
+
+Further details concerning the respective data-processing arrangements are documented in the dedicated THIM and WORPT profiles.
 
 ## References
 
