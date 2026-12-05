@@ -1,6 +1,6 @@
 # thim.in.th
 
-`thim.in.th` is a privately operated immigration-information website registered by [Agents Co., Ltd.](../companies/agents-co-ltd.md), a company associated with [Thai Visa Centre](../brands/thai-visa-centre.md). The website uses the name and branding of Thailand's THIM immigration platform to attract travelers and promote commercial Thailand Digital Arrival Card (TDAC) submission services.[^1][^2]
+`thim.in.th` is a privately operated immigration-information website registered by [Agents Co., Ltd.](../companies/agents-co-ltd.md), a company associated with [Thai Visa Centre](../brands/thai-visa-centre.md). The website uses the name and branding of Thailand's [THIM](../brands/thim.md) immigration platform to attract travelers and promote commercial Thailand Digital Arrival Card (TDAC) submission services.[^1][^2]
 
 ## May 2026 Registration and Commercial Use of THIM Branding
 
