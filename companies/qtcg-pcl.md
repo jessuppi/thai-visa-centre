@@ -49,6 +49,24 @@ Thailand's SEC also identifies [Parnpim Ngurnnumchokethanarat](../people/parnpim
 
 These overlapping corporate interests connect QTCG to the companies developing, processing biometric information for, and commercializing Thailand's [THIM](../brands/thim.md) immigration application, as well as businesses participating in the WORPT cryptocurrency-conversion platform.
 
+## E-Wallet Development and Revenue Sharing
+
+In its November 11, 2026 management discussion and analysis, QTCG disclosed that a subsidiary had recorded **26.04 million baht in intangible assets under development** as of September 30, 2026, relating to a system development and revenue-sharing agreement.[^8]
+
+The agreement concerns an electronic wallet application enabling foreign nationals to make digital payments through Thailand's payment infrastructure.
+
+The application commenced commercial operations in October 2026.
+
+QTCG reiterated these disclosures in its November 30, 2026 response concerning the Stock Exchange of Thailand's placement of a CB (Business) cautionary designation on its securities.[^9]
+
+The application's described functionality, target customers and commercial launch date correspond with those of [WORPT](../brands/worpt.md).
+
+However, neither disclosure explicitly identifies the application, the subsidiary involved or the other contractual parties.
+
+Given QTCG's majority ownership of WorldTechPro and its documented shareholder connections to WiPay and Hashpay, the disclosed revenue-sharing agreement warrants further examination.
+
+The reported asset value does not represent realized revenue. The agreement's revenue-sharing percentages and any financial connection to THIM's commercial promotions remain unverified.
+
 ## References
 
 [^1]: https://www.set.or.th/en/market/product/stock/quote/qtcg/factsheet
@@ -64,3 +82,7 @@ These overlapping corporate interests connect QTCG to the companies developing, 
 [^6]: https://market.sec.or.th/public/idisc/en/Viewmore/r246-2
 
 [^7]: https://market.sec.or.th/public/idisc/en/CompanyProfile/Listed/QTCG
+
+[^8]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202611%2F1861NWS111120261842491870E.pdf — QTCG management discussion and analysis, November 11, 2026, page 4.
+
+[^9]: https://weblink.set.or.th/dat/news/202611/1861NWS301120261902562550T.pdf — QTCG stock exchange disclosure, November 30, 2026, page 1.
