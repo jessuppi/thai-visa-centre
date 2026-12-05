@@ -47,7 +47,7 @@ The identical Thai name ฟ้าสาง ปริวุฒิพงศ์ app
 
 Thailand's SEC also identifies [Parnpim Ngurnnumchokethanarat](../people/parnpim-ngurnnumchokethanarat.md), WorldTechPro's announced CEO, as QTCG's company secretary.[^7]
 
-These overlapping corporate interests connect QTCG to the companies developing, processing biometric information for, and commercializing Thailand's THIM immigration application, as well as businesses participating in the WORPT cryptocurrency-conversion platform.
+These overlapping corporate interests connect QTCG to the companies developing, processing biometric information for, and commercializing Thailand's [THIM](../brands/thim.md) immigration application, as well as businesses participating in the WORPT cryptocurrency-conversion platform.
 
 ## References
 
