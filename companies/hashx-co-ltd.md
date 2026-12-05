@@ -37,7 +37,7 @@ Based on these disclosed shareholdings, TNDT's combined indirect economic intere
 
 HashX's disclosed business activities include collecting payments and operational fees associated with cryptocurrency-to-baht conversion through financial transaction platforms.[^2]
 
-TNDT's 2025 annual report explicitly identifies HashX as managing the WORPT application under Thailand's TouristDigiPay regulatory sandbox.[^3]
+TNDT's 2025 annual report explicitly identifies HashX as managing the [WORPT](../brands/worpt.md) application under Thailand's TouristDigiPay regulatory sandbox.[^3]
 
 However, WORPT's published Terms and Conditions identify [WiPay Co., Ltd.](wipay-co-ltd.md) and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md) as its financial service providers and Hashpay as its application developer.[^4]
 
