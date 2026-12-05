@@ -83,7 +83,7 @@ Waan Exchange's published asset custody and risk disclosure identifies six exter
 | --- | --- | --- |
 | AlphaPoint Global S.A. de C.V. | El Salvador | Digital asset service provider, registration PSAD-0005 |
 | FalconX Limited | Malta | Crypto-asset service provider authorized under MiCA |
-| Phimaker Co., Ltd. | Thailand | Registered company; no specific license identified in Waan's disclosure |
+| [Phimaker Co., Ltd.](phimaker-co-ltd.md) | Thailand | Registered company; no specific license identified in Waan's disclosure |
 | B2C2 Overseas Ltd. | Cayman Islands | Registered virtual asset service provider |
 | Bybit Georgia Limited LLC | Georgia | Virtual asset service provider regulated by the National Bank of Georgia |
 | Bitkub Online Co., Ltd. | Thailand | Licensed digital asset exchange and broker |
