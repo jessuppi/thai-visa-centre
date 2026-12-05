@@ -12,7 +12,7 @@ His published corporate biographies identify numerous senior appointments across
 
 | Organization | Position |
 | --- | --- |
-| Finansia X PCL | Chairman and authorized director |
+| [Finansia X PCL](../companies/finansia-x-pcl.md) | Chairman and authorized director |
 | Finansia Syrus Securities PCL | Chairman |
 | Lightnet Group | Co-founder and chairman |
 | Beryl 8 Plus PCL | Chairman |
@@ -33,7 +33,7 @@ His son Chaval's professional background also includes appointments at Lightnet 
 
 ## Connections Through Finansia X
 
-Finansia X's published corporate biographies identify Chatchaval as chairman and [Pornpring Suksantisuwan](pornpring-suksantisuwan.md), Waan Exchange's chairwoman, as a director.[^1][^6]
+Finansia X's published corporate biographies identify Chatchaval as chairman and document the historical directorship of [Pornpring Suksantisuwan](pornpring-suksantisuwan.md), Waan Exchange's chairwoman. She resigned from Finansia X's board on March 18, 2024.[^1][^6][^11]
 
 Finansia X's shareholder register dated March 12, 2026, additionally identifies the following individual shareholders:[^7]
 
@@ -42,7 +42,11 @@ Finansia X's shareholder register dated March 12, 2026, additionally identifies 
 | Chayuda Jiaravanon | 9,500,000 | 0.83% |
 | Chaval Jiaravanon | 9,500,000 | 0.83% |
 
-These disclosures establish overlapping management and financial interests involving Chatchaval, Waan Exchange's chairwoman and its chief executive officer.
+Finansia X's 2023 annual report disclosed a combined Jiaravanon family interest of 59,191,611 shares (10.21%) as of December 28, 2023. This included 40,191,611 shares held through Blue Whale Enrich Co., Ltd., with Morgan Stanley & Co. International PLC acting as custodian. Chatchaval's spouse and child were identified as major shareholders of Blue Whale Enrich.[^12]
+
+Whether the custodial arrangement remained unchanged in March 2026 is unverified.
+
+These disclosures establish historical management connections and documented family financial interests involving Waan Exchange's leadership.
 
 The shareholder register does not establish that Finansia X holds an ownership interest in Waan Exchange.
 
@@ -54,7 +58,7 @@ Chatchaval's appointment as chairman of DV8 was announced in February 2026.[^8]
 
 The company has diversified into Bitcoin-related investment and treasury activities.
 
-These appointments establish a second documented corporate management connection between Chatchaval and Waan Exchange's chairwoman, alongside their respective positions at Finansia X.
+These appointments establish a second documented corporate management connection between Chatchaval and Waan Exchange's chairwoman, alongside their historical board connection at Finansia X.
 
 ## Media Ownership
 
@@ -66,7 +70,7 @@ The acquisition was completed in December 2018 and was described as a personal i
 
 Chatchaval's son serves as chief executive officer of [Waan Exchange Co., Ltd.](../companies/waan-exchange-co-ltd.md), which provides regulated digital asset conversion services through [WORPT](../brands/worpt.md).
 
-Pornpring's overlapping corporate appointments at Waan Exchange, Finansia X and Astra Enterprise establish additional management connections between these businesses.
+Pornpring's appointments at Waan Exchange and Astra Enterprise, together with her former Finansia X directorship, establish additional management connections between these businesses.
 
 The available disclosures do not establish Chatchaval's personal ownership of Waan Exchange, direct participation in WORPT or any contractual relationship with Thailand's Immigration Bureau.
 
@@ -91,3 +95,7 @@ The available disclosures do not establish Chatchaval's personal ownership of Wa
 [^9]: https://www.cooley.com/news/coverage/2018/2018-11-29-meredith-sells-fortune-brand-for-150-million
 
 [^10]: https://fortune.com/2018/12/21/term-sheet-friday-december-21/
+
+[^11]: https://www.finansiax.com/uploads/pdf/annual-report/en/2024/ONEREPORTFSX_EN.pdf
+
+[^12]: https://www.finansiax.com/uploads/pdf/annual-report/en/2023/ONEREPORTFSX_EN.pdf — Page 52.
