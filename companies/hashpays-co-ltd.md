@@ -49,7 +49,7 @@ These shareholder overlaps reveal additional connections between the companies i
 
 ## Disputed Association With THIM
 
-On June 2, 2026, a [Reddit discussion](../threads/2026-06-02-reddit-crypto-exchange-immigration-app.md) drew attention to the apparent association between Hashpays and the newly launched THIM immigration application on Google Play.
+On June 2, 2026, a [Reddit discussion](../threads/2026-06-02-reddit-crypto-exchange-immigration-app.md) drew attention to the apparent association between Hashpays and the newly launched [THIM](../brands/thim.md) immigration application on Google Play.
 
 A [subsequent discussion](../threads/2026-06-02-reddit-thim-immigration-app-developer.md) identified Hashpays as the reported publisher, despite promotional announcements crediting [Digital Identity Co., Ltd.](digital-identity-co-ltd.md) with developing THIM.
 
