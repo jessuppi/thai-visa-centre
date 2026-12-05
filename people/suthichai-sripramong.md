@@ -1,6 +1,6 @@
 # Suthichai Sripramong
 
-**Suthichai Sripramong** (สุติชัย ศรีประมงค์) is a financial technology executive and chief executive officer of [WiPay Co., Ltd.](../companies/wipay-co-ltd.md), a licensed electronic money service provider involved in the commercialization of Thailand's THIM immigration application and the operation of WORPT.
+**Suthichai Sripramong** (สุติชัย ศรีประมงค์) is a financial technology executive and chief executive officer of [WiPay Co., Ltd.](../companies/wipay-co-ltd.md), a licensed electronic money service provider involved in the commercialization of Thailand's THIM immigration application and the operation of [WORPT](../brands/worpt.md).
 
 ## Executive Leadership of WiPay
 
