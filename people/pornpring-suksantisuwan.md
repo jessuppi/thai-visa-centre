@@ -20,9 +20,9 @@ Her additional professional appointments have included directorships at SBI Thai
 
 ## Corporate Leadership of Waan Exchange
 
-Finansia X PCL's published director biography identifies Pornpring as both a director of Finansia X and chairwoman of Waan Exchange.[^1]
+[Finansia X PCL](../companies/finansia-x-pcl.md)'s published director biography identifies Pornpring as chairwoman of Waan Exchange. She previously served as a director of Finansia X, resigning on March 18, 2024, according to its 2024 annual report.[^1][^6]
 
-Finansia X also identifies [Chatchaval Jiaravanon](chatchaval-jiaravanon.md), the father of Waan Exchange's chief executive officer, as its chairman.[^5] Their appointments at Finansia X establish an additional management connection alongside their respective positions at Astra Enterprise.
+Finansia X also identifies [Chatchaval Jiaravanon](chatchaval-jiaravanon.md), the father of Waan Exchange's chief executive officer, as its chairman.[^5] Their historical appointments at Finansia X establish an additional management connection alongside their respective positions at Astra Enterprise.
 
 Waan Exchange provides licensed digital asset exchange and conversion services for [WORPT](../brands/worpt.md), operated jointly with [WiPay Co., Ltd.](../companies/wipay-co-ltd.md).
 
@@ -69,3 +69,5 @@ Her personal financial interests in WORPT and any direct contractual relationshi
 [^4]: https://www.thaipr.net/en/finance_en/3781621
 
 [^5]: https://www.finansiax.com/en/about-us/board-of-director/Chatchaval-Jiaravanon.aspx
+
+[^6]: https://www.finansiax.com/uploads/pdf/annual-report/en/2024/ONEREPORTFSX_EN.pdf
