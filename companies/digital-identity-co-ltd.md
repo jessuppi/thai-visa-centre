@@ -61,203 +61,59 @@ Updated shareholder registers and director filings, particularly following Digit
 
 ## THIM Immigration Platform
 
-On May 28, 2026, Amazon Web Services announced that Digital Identity had developed the **[Thailand Immigration Management System (THIM)](../brands/thim.md)** in partnership with Thailand's Immigration Bureau, using AWS infrastructure in Bangkok.[^4]
+On May 28, 2026, Amazon Web Services announced that Digital Identity had developed the [Thailand Immigration Management System (THIM)](../brands/thim.md) in partnership with Thailand's Immigration Bureau, using AWS infrastructure in Bangkok.[^4]
 
-The same announcement identified [Natakorn Tanachaihirun](../people/natakorn-tanachaihirun.md), founder and majority shareholder of KYC Now, as chief executive officer of Digital Identity.[^4]
+The announcement identified [Natakorn Tanachaihirun](../people/natakorn-tanachaihirun.md), founder and majority shareholder of KYC Now, as Digital Identity's chief executive officer.
 
-THIM's published Privacy Notice identifies Digital Identity as its application developer and technical service provider. It separately names **KYC Now Co., Ltd. as a processor handling biometric and document verification**.[^5]
+THIM's Privacy Notice identifies Digital Identity as its application developer and technical service provider, alongside KYC Now as its biometric and document-verification processor.[^5]
 
-The system processes sensitive immigration information, including passport records, facial biometric templates, and electronic passport-chip data.[^5]
+### Disputed Initial Publishing Arrangements
 
-Separately, [Agents Co., Ltd.](agents-co-ltd.md), which is associated with [Thai Visa Centre](../brands/thai-visa-centre.md), registered the domain [thim.in.th](../domains/thim.in.th.md) on May 29, 2026, and used it to promote paid TDAC submission services.
+June 2026 [Reddit discussions](../threads/2026-06-02-reddit-thim-immigration-app-developer.md) identified an apparent association between THIM and [Hashpay Co., Ltd.](hashpays-co-ltd.md), despite official announcements identifying Digital Identity as its developer.
 
-The timing and shared THIM branding warrant examination, although **no corporate or contractual relationship between Digital Identity and Agents Co., Ltd. has been established**.
+On June 3, a traveler reported that immigration officers at Suvarnabhumi Airport could not retrieve an arrival card submitted through THIM and subsequently entered the information manually.
 
-## June 2026: Disputed App Publisher Identity
+By November 25, 2026, both Google Play and Apple's App Store identified the Royal Thai Police as THIM's publisher. Google Play separately listed Digital Identity's corporate domain as the application's support contact.[^6][^7]
 
-On June 2, 2026, a [Reddit discussion](../threads/2026-06-02-reddit-crypto-exchange-immigration-app.md) highlighted THIM's apparent association with [Hashpay Co., Ltd.](hashpays-co-ltd.md), operating under the Hashpays brand, despite promotional announcements identifying Digital Identity as the application's developer. The discussion was reportedly flagged as spam and removed within hours.
+Hashpay's precise involvement in THIM's initial distribution remains unresolved.
 
-A [subsequent discussion](../threads/2026-06-02-reddit-thim-immigration-app-developer.md) questioned the conflicting company identities and highlighted similarities between THIM and the recently released Thai TDAC Arrival Card Helper application.
+## Personal Data and Technical Responsibilities
 
-On June 3, a traveler reported that immigration officers at Suvarnabhumi Airport were unfamiliar with THIM and could not retrieve the arrival card submitted through the application. An officer reportedly entered the information manually and advised the traveler to use the correct TDAC website in the future.
+Digital Identity's responsibilities involve government immigration infrastructure processing passport records, facial biometric templates and electronic passport-chip information.
 
-By November 2026, both Google Play and Apple's App Store identified the Royal Thai Police as THIM's publisher, while Google Play listed Digital Identity's corporate domain as the application's support contact.[^6][^7]
+THIM's Privacy Notice also describes automated security risk scoring, although the respective technical responsibilities of Digital Identity and KYC Now in developing and maintaining these systems remain undisclosed.[^5]
 
-The circumstances surrounding Hashpays' reported involvement and THIM's initial publishing arrangements remain unresolved.
+Discrepancies between THIM's official Privacy Notice and its app-store disclosures are documented in the dedicated [THIM profile](../brands/thim.md), alongside applicable Apple and Google disclosure requirements.[^6][^7][^8][^9]
 
-## Discrepancies in THIM's App Store Privacy Disclosures
+## Commercial Partnerships
 
-The official THIM application is distributed through Google Play and Apple's App Store under the Royal Thai Police's developer identity.
+Digital Identity's disclosed 48.99% ownership of [WorldTechPro Co., Ltd.](worldtechpro-co-ltd.md) establishes a corporate connection between THIM's application developer and its commercial partnership coordinator.[^19]
 
-However, its Google Play listing identifies Digital Identity's corporate domain, `di.co.th`, as the application's support contact, further documenting the company's operational involvement.[^6]
+On November 2, 2026, WorldTechPro announced a network of more than 40 commercial partners participating in THIM.[^10]
 
-### Apple's Incomplete Privacy Labels
+These arrangements include prepaid financial products offered by [WiPay Co., Ltd.](wipay-co-ltd.md) and retail promotions involving The Mall Group.[^11][^12]
 
-As of November 25, 2026, THIM's Apple App Store privacy disclosure identifies the user's name as the only category of collected information linked to their identity.[^7]
+The contractual terms, referral commissions and potential financial benefits accruing to Digital Identity from these arrangements remain unverified.
 
-Email addresses, telephone numbers, user identifiers, and diagnostic information are classified as information not linked to the user's identity.
+## Connections to WORPT
 
-The disclosure does not separately identify the collection of biometric information or passport records.
+[WORPT](../brands/worpt.md), operated jointly by WiPay and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md), employs KYC Now for passport authentication and biometric verification.[^13][^18]
 
-However, Sections III and IV of THIM's official Privacy Notice, version 3.0, dated October 9, 2026, describe the collection of passport details, facial biometric templates, machine-readable passport information, electronic passport-chip data, and potentially location information.[^5]
+Digital Identity and WORPT therefore share a technology provider through KYC Now, which was also Digital Identity's original majority shareholder.
 
-Apple's developer documentation expressly includes biometrics within its sensitive-information category and requires developers to account for data collected by their third-party partners.[^8]
+WORPT's development and management involve Hashpay and [HashX Co., Ltd.](hashx-co-ltd.md), respectively, according to published agreements and TNDT's corporate disclosures.[^18][^20][^21]
 
-**The application's published App Store privacy labels do not adequately reflect the scope of identity verification and sensitive-data processing described in its official Privacy Notice.**
+On November 5 and November 16, 2026, [The Thaiger](../brands/the-thaiger.md) published promotional articles concerning WORPT, the latter identified as a press release.[^14][^15]
 
-### Google Play's Data-Sharing Declaration
+Neither reviewed article explained WORPT's scheduled March 2028 service closure or the associated continuing financial obligations, including account-maintenance charges for inactive accounts.[^16][^17]
 
-THIM's Google Play listing states that no data is shared with third parties.[^6]
+The documented relationships do not establish that Digital Identity participates directly in WORPT's operations or that government immigration records are transferred into commercial financial systems.
 
-The application's Privacy Notice nevertheless identifies several categories of potential recipients, including government agencies, law-enforcement authorities, and contracted technology providers such as KYC Now Co., Ltd.[^5]
+## Unofficial Use of THIM Branding
 
-Google's Data Safety rules contain exceptions for service providers processing information on behalf of developers and certain legally required disclosures.[^9]
+On May 29, 2026, [Agents Co., Ltd.](agents-co-ltd.md), associated with [Thai Visa Centre](../brands/thai-visa-centre.md), registered the domain [thim.in.th](../domains/thim.in.th.md) and subsequently used it to promote paid TDAC submission services.
 
-Consequently, the Google Play declaration does not independently establish a policy violation. However, travelers should not interpret it as an assurance that their information remains exclusively within the Immigration Bureau.
-
-### Biometric Processing and Automated Risk Assessment
-
-The official Privacy Notice establishes a general three-year retention period calculated from collection or the most recent processing activity, subject to specified extensions.
-
-Section XIV also identifies automated security risk scoring among the application's processing activities, alongside biometric matching and document authentication.
-
-The notice provides for human oversight, immigration-officer appeals, manual intervention, and algorithmic auditing.[^5]
-
-However, it does not identify the specific criteria used in automated risk assessments or clarify the respective technical responsibilities of Digital Identity and KYC Now in developing and maintaining these systems.
-
-The available evidence does not establish unauthorized access, unlawful disclosure, or improper automated immigration decisions.
-
-Nevertheless, the discrepancies warrant clarification given the sensitivity of the records involved and the potentially significant consequences of immigration risk assessments.
-
-**The Immigration Bureau and its contracted technology providers should ensure that public app-store disclosures accurately communicate the categories of personal and biometric information collected through THIM.**
-
-## Commercial Partnerships and Monetization of Immigration Services
-
-Thailand's official THIM application has expanded beyond immigration administration into commercial promotions, financial services, telecommunications, transportation, retail, hospitality, and healthcare.
-
-On November 2, 2026, [WorldTechPro Co., Ltd.](worldtechpro-co-ltd.md) announced that it was coordinating a network of more than 40 commercial partners providing services and promotional benefits through THIM.[^10]
-
-Named participants include:
-
-- True Corporation.
-- Grab Thailand.
-- The Mall Group.
-- [WiPay Co., Ltd.](wipay-co-ltd.md).
-- Minor International and Minor Food Group.
-- Bangkok Dusit Medical Services (BDMS).
-
-The announcement identifies WorldTechPro as responsible for recruiting and coordinating commercial partners for the immigration application.
-
-### Financial Products Promoted Through THIM
-
-On September 28, 2026, WiPay announced a promotional campaign specifically targeting foreign THIM users.[^11]
-
-Travelers receiving promotional codes through the immigration application could purchase Wi Wallet prepaid Visa cards for 1,000 baht, with temporary transaction-fee exemptions and conditional cashback benefits.
-
-On November 11, 2026, The Mall Group separately announced a commercial strategy connecting THIM, Wi Wallet, and WORPT to increase spending by international visitors.[^12]
-
-THIM users can obtain shopping vouchers and promotional benefits before arriving in Thailand.
-
-**The official immigration application therefore also functions as a distribution channel for selected commercial businesses.**
-
-### Shared Biometric Technology Provider
-
-The relationship becomes particularly relevant when examining [WORPT](../brands/worpt.md), a commercial cryptocurrency-conversion platform operated by [WiPay Co., Ltd.](wipay-co-ltd.md) and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md)
-
-WORPT's Privacy Notice explicitly identifies KYC Now Co., Ltd. as a processor responsible for passport authentication, electronic passport-chip processing, facial matching, and liveness detection.[^13]
-
-The same company is identified as a biometric and document-verification processor in THIM's official Privacy Notice.[^5]
-
-KYC Now was also Digital Identity's original majority shareholder and acquired East Coast Furnitech's remaining 25% interest in May 2025.[^2][^3]
-
-These disclosures establish an overlapping technology provider serving both government immigration infrastructure and commercial financial services targeting international travelers.
-
-They do not establish that immigration records are transferred between the two platforms or that their biometric databases are interconnected.
-
-### Commercial Transparency and Purpose Limitation
-
-Section IX of THIM's official Privacy Notice identifies immigration administration, identity verification, security screening, government recordkeeping, and service improvement among its processing purposes.[^5]
-
-It does not expressly identify commercial advertising, financial-product marketing, or retail customer acquisition as separate processing purposes.
-
-Displaying general promotional offers does not necessarily require disclosing immigration records to participating businesses.
-
-Nevertheless, the expansion of commercial partnerships raises important accountability questions:
-
-- How are commercial partners selected?
-- Do participating businesses pay referral fees or commissions?
-- Which organizations receive revenue from commercial activities within THIM?
-- Are promotional offers personalized using immigration information?
-- How are government and commercial biometric-processing environments kept separate?
-
-The available evidence does not establish unlawful data sharing, improper procurement, or undisclosed financial compensation.
-
-**However, the integration of commercial promotions into an official immigration application warrants greater transparency concerning financial arrangements, partner selection, and the separation of government records from commercial customer data.**
-
-## WORPT Financial Services, Media Promotion, and Overlapping Identity Infrastructure
-
-On November 5 and November 16, 2026, [The Thaiger](../brands/the-thaiger.md) published articles promoting WORPT, the cryptocurrency-conversion platform operated by [WiPay Co., Ltd.](wipay-co-ltd.md) and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md)[^14][^15]
-
-The first appeared under Business News, while the second was identified as a press release.
-
-These publications establish another connection between The Thaiger's commercial coverage and businesses participating in the wider THIM tourism-services ecosystem.
-
-[TNDT](thai-nondestructive-testing-pcl.md)'s 2025 annual report additionally identifies [HashX Co., Ltd.](hashx-co-ltd.md) as responsible for managing WORPT.[^20] HashX is jointly owned by [RPX](rpx-co-ltd.md) (59.998%) and [Hashpay](hashpays-co-ltd.md) (39.998%), with its disclosed business activities including the collection of operational fees associated with cryptocurrency-to-baht conversion.[^21]
-
-HashX is not identified among the service providers named in WORPT's published Terms and Conditions.[^18] Its documented involvement introduces an additional commercial entity into WORPT's operational structure.
-
-### Government and Commercial Data Processing
-
-Although THIM and WORPT both employ KYC Now Co., Ltd. for identity verification, their published data-processing arrangements differ substantially.[^5][^13]
-
-| Subject | THIM | WORPT |
-| --- | --- | --- |
-| Primary purpose | Immigration administration | Financial transactions |
-| Biometric processor | KYC Now | KYC Now |
-| Additional records | Immigration and security information | Financial histories, immigration stamps and cryptocurrency transactions |
-| Targeted advertising | Not expressly specified as a processing purpose | Permitted with consent |
-| Retention | Three years, subject to extensions | Potentially ten years for legal claims |
-
-WORPT's Privacy Notice also permits international transfers of passport and biometric information under specified legal conditions.
-
-Its disclosed information sources include government authorities where legally permitted.
-
-These provisions do not establish that WORPT obtains information from THIM. However, they reinforce the importance of maintaining independently controlled government and commercial identity-verification environments.
-
-### Temporary Regulatory Approval and Continuing Commercial Obligations
-
-WORPT operates under Thailand's TouristDigiPay regulatory sandbox, which permits approved financial businesses to test their services for up to 18 months.[^16]
-
-The company's published exit plan identifies March 25, 2028, as its scheduled service-closure date.[^17]
-
-The plan provides for automatic conversion of remaining baht balances into USDT and the continuation of account-maintenance charges for inactive accounts after service closure.
-
-Neither of The Thaiger's reviewed articles explains these specific financial conditions.
-
-### Relevance to the Wider Commercial Network
-
-The overlapping relationships now encompass an official immigration application, private biometric infrastructure, regulated financial services, tourism promotions, and commercial media coverage.
-
-**The same technology provider processes sensitive identity information within government immigration infrastructure and a commercial financial platform promoted by The Thaiger.**
-
-The respective businesses should clarify how their processing environments remain separated and how commercial relationships are governed.
-
-The published records do not establish unauthorized information transfers between THIM and WORPT or direct involvement by AGENTS CO., LTD.
-
-## THIM–WORPT Corporate Relationships
-
-| Company | Role |
-| --- | --- |
-| Digital Identity Co., Ltd. | THIM development and technical services; disclosed 48.99% ownership of WorldTechPro in June 2026.[^4][^5][^19] |
-| [KYC Now Co., Ltd.](kyc-now-co-ltd.md) | Original majority shareholder of Digital Identity; acquired East Coast Furnitech's remaining shares in May 2025; disclosed 91% holding in June 2026; biometric verification for THIM and WORPT.[^2][^3][^5][^13][^19] |
-| [WorldTechPro Co., Ltd.](worldtechpro-co-ltd.md) | THIM commercial partnership coordination; disclosed ownership of 50.99% by QTCG and 48.99% by Digital Identity.[^10][^19] |
-| QTCG PCL | Disclosed 50.99% shareholder of WorldTechPro in June 2026.[^19] |
-| [WiPay Co., Ltd.](wipay-co-ltd.md) | THIM financial promotions and WORPT electronic money services.[^11][^18] |
-| [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md) | WORPT digital asset services.[^18] |
-| [Hashpay Co., Ltd.](hashpays-co-ltd.md) | WORPT development and maintenance; reported association with THIM's initial listing remains unresolved.[^18] |
-| [HashX Co., Ltd.](hashx-co-ltd.md) | WORPT application management according to TNDT's annual report; disclosed business objectives include cryptocurrency conversion fees.[^20][^21] |
-
-The documented operational overlap does not establish common ownership of all listed companies or shared immigration and commercial databases.
+No corporate or contractual relationship between Digital Identity and Agents Co., Ltd. has been established.
 
 ## References
 
