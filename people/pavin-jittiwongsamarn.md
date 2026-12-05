@@ -1,6 +1,6 @@
 # Pavin Jittiwongsamarn
 
-**Pavin Jittiwongsamarn** (ปวิณ จิตติวงศ์สมาน), also spelled Pavin Jittiwongsaman, is a Thai financial technology entrepreneur, co-founder of [WiPay Co., Ltd.](../companies/wipay-co-ltd.md) and co-founder of the WORPT cryptocurrency-conversion platform.
+**Pavin Jittiwongsamarn** (ปวิณ จิตติวงศ์สมาน), also spelled Pavin Jittiwongsaman, is a Thai financial technology entrepreneur, co-founder of [WiPay Co., Ltd.](../companies/wipay-co-ltd.md) and co-founder of the [WORPT](../brands/worpt.md) cryptocurrency-conversion platform.
 
 His published professional background includes computer science studies at Mahidol University and a position as Chief Technology Officer at Snocko Technologies.[^1]
 
