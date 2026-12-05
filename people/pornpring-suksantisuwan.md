@@ -18,6 +18,8 @@ Her published corporate biographies identify the following historical appointmen
 
 Her additional professional appointments have included directorships at SBI Thai Online Securities, SBI Royal Securities in Cambodia, ACL Securities and FSS International Investment Advisory Securities.
 
+KPNREIT's 2024 annual report identifies Pornpring as an independent director of Blue Whale Assets Co., Ltd., a real estate investment management company. She was not among its disclosed shareholders as of December 31, 2024. The available ownership disclosures do not establish a corporate relationship between Blue Whale Assets and the Jiaravanon family's Blue Whale Enrich investment vehicle.[^7]
+
 ## Corporate Leadership of Waan Exchange
 
 [Finansia X PCL](../companies/finansia-x-pcl.md)'s published director biography identifies Pornpring as chairwoman of Waan Exchange. She previously served as a director of Finansia X, resigning on March 18, 2024, according to its 2024 annual report.[^1][^6]
@@ -71,3 +73,5 @@ Her personal financial interests in WORPT and any direct contractual relationshi
 [^5]: https://www.finansiax.com/en/about-us/board-of-director/Chatchaval-Jiaravanon.aspx
 
 [^6]: https://www.finansiax.com/uploads/pdf/annual-report/en/2024/ONEREPORTFSX_EN.pdf
+
+[^7]: https://hub.optiwise.io/storage/160/annual-report/2024/kpnpf-ar2024-en.pdf — PDF pages 45–46.
