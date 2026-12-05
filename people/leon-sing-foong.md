@@ -45,7 +45,9 @@ The tender offer disclosed the following corporate ownership relationships:
 
 Based on these disclosed shareholdings, Leon's proportional indirect economic interest in Mythos BitYield was approximately 29.59%.
 
-DV8 subsequently became Astra Enterprise PCL, chaired by [Chatchaval Jiaravanon](chatchaval-jiaravanon.md), with Waan Exchange chairwoman [Pornpring Suksantisuwan](pornpring-suksantisuwan.md) serving as an independent director.
+Mythos BitYield acquired 32.4 million DV8 shares, representing approximately 2.00% of its issued capital upon completion of the tender offer on August 22, 2025.[^7] Based on the disclosed ownership structure, Leon's estimated indirect economic interest in DV8 was approximately 0.59% at completion, assuming the underlying ownership relationships remained unchanged.
+
+DV8 subsequently became [Astra Enterprise PCL](../companies/astra-enterprise-pcl.md), chaired by [Chatchaval Jiaravanon](chatchaval-jiaravanon.md), with Waan Exchange chairwoman [Pornpring Suksantisuwan](pornpring-suksantisuwan.md) serving as an independent director.
 
 These corporate relationships establish an additional investment and management connection between Waan Exchange's leadership and Astra Enterprise.
 
@@ -74,3 +76,5 @@ Leon's appointment date, personal shareholding in Waan Exchange and any direct c
 [^5]: https://en.thairath.co.th/money/tech_innovation/digital_assets/2972141
 
 [^6]: https://www.smmagonline.com/2026/11/13/worpt-thai-qr-promptpay/
+
+[^7]: https://iis.aastocks.com/20260209/12019802-0.PDF — February 2026 shareholder circular, pages 33–34.
