@@ -67,7 +67,7 @@ These disclosures establish that two historically connected private companies pe
 
 ## Commercial Cryptocurrency Services
 
-KYC Now also provides identity-verification services to WORPT, a commercial cryptocurrency-conversion platform operated by [WiPay Co., Ltd.](wipay-co-ltd.md) and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md).
+KYC Now also provides identity-verification services to [WORPT](../brands/worpt.md), a commercial cryptocurrency-conversion platform operated by [WiPay Co., Ltd.](wipay-co-ltd.md) and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md).
 
 WORPT's Privacy Notice identifies KYC Now as responsible for:[^5]
 
