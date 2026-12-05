@@ -32,7 +32,7 @@ These percentages represent the acquired shares relative to DV8's issued capital
 
 ## Mythos Ownership and Waan Exchange
 
-[Leon Sing Foong](../people/leon-sing-foong.md), a director of Waan Exchange and former head of Asia-Pacific at Binance, was identified in DV8's July 2025 tender offer documentation as holding 40% of Mythos Group Limited.[^4]
+[Leon Sing Foong](../people/leon-sing-foong.md), a director of Waan Exchange and former head of Asia-Pacific at Binance, was identified in DV8's July 2025 tender offer documentation as holding 40% of [Mythos Group Limited](mythos-group-ltd.md).[^4]
 
 The same disclosure identified the following corporate ownership relationships:
 
@@ -43,7 +43,9 @@ The same disclosure identified the following corporate ownership relationships:
 | Mythos Group | Mythos BitYield | 49% |
 | Mythos Spiral | Mythos BitYield | 51% |
 
-Based on these disclosed relationships, Leon's proportional indirect economic interest in Mythos BitYield was approximately 29.59%.
+Based on these disclosed relationships, Mythos Group's combined direct and indirect economic interest in Mythos BitYield was approximately 73.98%, and Leon's proportional indirect economic interest was approximately 29.59%.
+
+Mythos Group's calculated economic interest through Mythos BitYield's acquired DV8 shares corresponded to approximately 1.48% of DV8's issued capital upon completion of the tender offer, assuming the underlying ownership relationships remained unchanged. This calculation excludes the separately managed fund's holdings.
 
 Applying this percentage to Mythos BitYield's acquired DV8 shares produces an estimated indirect economic interest of approximately 0.59% in DV8 at the completion of the tender offer, assuming the underlying ownership structure remained unchanged.
 
