@@ -27,7 +27,7 @@ WiPay was subsequently identified among the commercial partners coordinated by [
 
 ## Cryptocurrency Conversion Through WORPT
 
-On October 26, 2026, WiPay and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md) announced the availability of WORPT under Thailand's TouristDigiPay regulatory sandbox.[^4]
+On October 26, 2026, WiPay and [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md) announced the availability of [WORPT](../brands/worpt.md) under Thailand's TouristDigiPay regulatory sandbox.[^4]
 
 The platform allows international travelers to convert supported cryptocurrencies, initially USDT and USDC, into Thai baht for spending through Thailand's existing payment infrastructure.
 
