@@ -23,7 +23,11 @@ Its registered office is located in the S-Metro Building in Watthana district, B
 
 ## Historical Corporate Ownership
 
-Reservepay previously operated as a subsidiary of Sabuy Technology PCL, subsequently renamed WSOL PCL.
+Reservepay previously operated as a subsidiary of Sabuy Technology PCL, subsequently renamed [WSOL PCL](wsol-pcl.md).
+
+Sabuy Technology's 2021 annual report identifies an August 2020 acquisition of 699,998 shares for 10,499,970 baht, increasing its ownership of Sabuy Money to approximately 99.99%. In 2021, it subscribed for an additional 20 million newly issued shares for 200 million baht, with the remaining subscription paid on October 8, 2021.[^12]
+
+These transactions represent specific documented investments totaling 210,499,970 baht, rather than Sabuy Technology's entire historical investment in the subsidiary.
 
 On April 28, 2025, Sabuy Technology disposed of its 80% interest in Sabuy Money, comprising 24 million shares with a nominal value of 10 baht per share.
 
@@ -146,3 +150,5 @@ The available records do not establish Lightnet's ownership of Reservepay, the i
 [^10]: https://tdp.1109x.com/fees-limits/
 
 [^11]: https://www.reservepay.com/privacy
+
+[^12]: https://wsol.co.th/wp-content/uploads/2022/04/annual_report_2021_en.pdf — Financial statement note 11.
