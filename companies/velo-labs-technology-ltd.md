@@ -116,6 +116,8 @@ The amount of the UOB investment, its financial instrument and any resulting equ
 
 ## Regional Payment Infrastructure
 
+On March 11, 2021, [Bitazza Co., Ltd.](bitazza-co-ltd.md) and Lightnet announced a US$6 million share acquisition involving Bitazza and a strategic partnership with Velo Labs. The announcement described VELO as facilitating transfers between participating financial platforms, alongside Bitazza's BTZ utility token.[^12] The current scope of these arrangements remains unverified.
+
 In January 2022, Velo identified Bitazza and [Inception Technology Co., Ltd.](inception-technology-co-ltd.md) among its commercial partners.[^4]
 
 Velo described Inception as a remittance partner covering Indonesia, the Philippines, Singapore and other markets. Bitazza was identified as a partner covering Thailand.
@@ -175,3 +177,5 @@ The available records do not establish whether VELO tokens or Velo's blockchain 
 [^10]: https://www.prnewswire.com/apac/news-releases/worpt-now-available-under-thailands-tourist-digipay-regulatory-sandbox-302919257.html
 
 [^11]: https://www.businesstimes.com.sg/startups-tech/startups/thai-tycoons-lightnet-sued-in-singapore-over-crypto-tokens-allegedly-owed-to-ex-staff — January 28, 2022.
+
+[^12]: https://scitechanddigital.news/2021/03/11/bitazza-lightnet-and-velo-to-create-next-generation-financial-ecosystem-and-to-become-the-go-to-cedefi-bridge/ — March 11, 2021.
