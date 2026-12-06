@@ -88,7 +88,7 @@ T2P was not named among the subjects of the SEC complaint. Its role as card issu
 
 ## Bitazza DigiPay
 
-Bitazza's DigiPay terms, updated November 27, 2026, identify Bitazza and T2P as the joint operators of the application under Thailand's TouristDigiPay regulatory sandbox.
+The [Bitazza DigiPay](../brands/bitazza-digipay.md) terms, updated November 27, 2026, identify Bitazza and T2P as the joint operators of the application under Thailand's TouristDigiPay regulatory sandbox.
 
 Their respective financial service responsibilities are divided as follows:
 
@@ -120,7 +120,9 @@ It also provides for disclosure to authorized service providers, affiliates and 
 
 Personal information may be retained for up to ten years, or longer where necessary for applicable purposes and legal obligations.[^10]
 
-The published notice does not identify the specific third-party biometric verification provider used by DigiPay.
+Sections 4.2, 5 and 7 of the Privacy Notice describe separate data storage by the companies or authorized providers, disclosures to third-party electronic KYC and authentication providers, and international transfers to identity verification, cloud infrastructure and other technology service providers.[^10]
+
+The published notice does not identify the specific third-party biometric verification provider used by DigiPay or the countries involved in these international transfers. It also permits cross-application authentication within participating Bitazza and T2P applications, subject to additional verification for financial services.[^10]
 
 ## Connections to WORPT and THIM
 
