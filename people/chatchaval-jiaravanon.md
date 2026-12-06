@@ -23,7 +23,9 @@ His published corporate biographies identify numerous senior appointments across
 
 ## Lightnet and Blockchain Infrastructure
 
-Chatchaval co-founded Lightnet Group with Tridbodi Arunanondchai to develop blockchain-based infrastructure for international payments and financial settlement.
+Chatchaval co-founded [Lightnet Group](../companies/lightnet-pte-ltd.md) with Tridbodi Arunanondchai to develop blockchain-based infrastructure for international payments and financial settlement.
+
+Lightnet's June 7, 2024 disclosure concerning its proposed investment in Sabuy Technology identified Chatchaval as holding 169,369,982 shares (69.54%) as of March 31, 2024. Co-founder Hirankrit Arunanondchai, formerly Tridbodi Arunanondchai, held 29,437,516 shares (12.09%). Their combined historical ownership was approximately 81.63%. Current ownership percentages remain unverified.[^21]
 
 In January 2020, Lightnet announced a US$31.2 million Series A financing round involving institutional investors including UOB Venture Management, Seven Bank, HashKey Capital and Hanwha Investment and Securities.[^3][^4]
 
@@ -131,3 +133,5 @@ The available disclosures do not establish Chatchaval's personal ownership of Wa
 [^19]: https://tdp.1109x.com/
 
 [^20]: https://www.sec.or.th/TH/Pages/Shortcut/DigitalCapitalMarketInnovationSandbox.aspx
+
+[^21]: https://sabuytech.com/wp-content/uploads/2024/06/5.-Attachment-5-Form-247-EN-20240607.pdf — Pages 5–7.
