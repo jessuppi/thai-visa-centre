@@ -85,6 +85,30 @@ Velo's December 2025 MiCA white paper identifies Chatchaval and Chaval as direct
 
 Lightnet's precise ownership interest in Velo Labs and the current allocation of VELO digital tokens among affiliated companies remain unverified.
 
+## VELO Token Compensation Dispute
+
+On January 28, 2022, The Business Times reported that former employees Ilya Zusman and Crystal Ma had sued Lightnet Pte. Ltd. in Singapore over VELO compensation promised under employment and consultancy agreements concluded in 2020.[^17]
+
+Their reported contractual allocations were calculated at a reference price of US$0.05 per token:
+
+| Employee | Contractual token allocation (calculated) | Contractual reference value |
+| --- | ---: | ---: |
+| Ilya Zusman | 4,000,000 | US$200,000 |
+| Crystal Ma | 600,000 | US$30,000 |
+| **Total** | **4,600,000** | **US$230,000** |
+
+The claimants sought approximately US$1.37 million in damages and the release of outstanding tokens. Lightnet disputed their claims, citing limited token liquidity, forfeiture conditions and probation requirements. The claimants disputed the applicability and existence of the company's separate token incentive plan.[^17][^18]
+
+On February 16, 2022, Lightnet's board publicly rejected the claims.[^19]
+
+The reported contractual arrangements and Lightnet's response document the use of VELO tokens in its employee compensation arrangements. The source of the tokens and aggregate employee allocations remain unverified. The original pleadings and final disposition of the litigation have not been independently established.
+
+## Bitazza Investment
+
+In its February 2022 response to The Business Times, Lightnet Group identified itself as an equity investor in Bitazza, a Thai digital asset brokerage.[^18]
+
+The statement establishes a historical company-disclosed investment but does not identify the precise investing entity, shareholding percentage or current ownership.
+
 ## Cancelled Investment in Sabuy Technology
 
 In April 2024, Sabuy Technology PCL proposed issuing 1.2 billion ordinary shares to Lightnet at 2.30 baht per share, representing a proposed investment of 2.76 billion baht.
@@ -178,3 +202,9 @@ The available disclosures do not establish that Lightnet directly owns Waan Exch
 [^15]: https://www.prnewswire.com/apac/news-releases/velo-protocol-lightnet-and-openeden-form-joint-venture-to-launch-treasury-as-a-service-and-asean-settlement-network-302555141.html — September 12, 2025.
 
 [^16]: https://storage.googleapis.com/exponential-science-project1.appspot.com/VELO_MiCAR_White_Paper-V1.0_1772549839661.pdf — December 17, 2025.
+
+[^17]: https://www.businesstimes.com.sg/startups-tech/startups/thai-tycoons-lightnet-sued-in-singapore-over-crypto-tokens-allegedly-owed-to-ex-staff — January 28, 2022.
+
+[^18]: https://www.businesstimes.com.sg/startups-tech/startups/cryptic-token-incentive-plan-at-heart-of-lightnets-dispute-with-former-staff — February 16, 2022.
+
+[^19]: https://www.straitstimes.com/business/companies-markets/thai-tycoons-fintech-firm-calls-lawsuit-by-two-former-staff-in-singapore-wholly-unmeritorious — February 16, 2022.
