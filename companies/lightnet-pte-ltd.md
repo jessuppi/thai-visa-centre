@@ -165,7 +165,7 @@ The precise ownership percentages of Lightnet's regional operating companies rem
 
 Lightnet's documented connections to [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md) include the professional appointments of Chaval Jiaravanon and the controlling interest historically held by his father in Lightnet.
 
-Lightnet subsidiary Inception Technology also provides electronic payment infrastructure through LightGo, identified in 1109 Prosper's advertised TouristDigiPay service.
+Lightnet subsidiary Inception Technology also provides electronic payment infrastructure through LightGo, identified in [1109 Prosper's](1109-prosper-co-ltd.md) advertised TouristDigiPay service. The SEC's published participant register dated October 6, 2026, does not identify 1109 Prosper as an approved participant.[^21][^22]
 
 Waan Exchange separately operates digital asset conversion services through [WORPT](../brands/worpt.md), alongside WiPay and other financial technology providers.
 
@@ -212,3 +212,7 @@ The available disclosures do not establish that Lightnet directly owns Waan Exch
 [^19]: https://www.straitstimes.com/business/companies-markets/thai-tycoons-fintech-firm-calls-lawsuit-by-two-former-staff-in-singapore-wholly-unmeritorious — February 16, 2022.
 
 [^20]: https://scitechanddigital.news/2021/03/11/bitazza-lightnet-and-velo-to-create-next-generation-financial-ecosystem-and-to-become-the-go-to-cedefi-bridge/ — March 11, 2021.
+
+[^21]: https://tdp.1109x.com/
+
+[^22]: https://www.sec.or.th/TH/Pages/Shortcut/DigitalCapitalMarketInnovationSandbox.aspx
