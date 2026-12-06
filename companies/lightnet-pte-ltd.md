@@ -65,7 +65,7 @@ Chatchaval serves as Lightnet's chairman. His son, [Chaval Jiaravanon](../people
 
 ## Velo Labs and Blockchain Infrastructure
 
-Lightnet has historically utilized blockchain settlement technology developed by Velo Labs to support international payments and remittances.
+Lightnet has historically utilized blockchain settlement technology developed by [Velo Labs Technology Ltd.](velo-labs-technology-ltd.md) to support international payments and remittances.
 
 On March 15, 2021, Velo Labs announced the integration of the Interstellar technology team into its operations, with continued support from Lightnet and the Stellar Development Foundation.[^5]
 
@@ -75,7 +75,15 @@ Lightnet's 2022 financing announcement subsequently identified Velo Labs as its 
 
 These relationships establish common leadership and documented financial and technological cooperation.
 
-Lightnet's precise ownership interest in Velo Labs and the allocation of VELO digital tokens among affiliated companies remain unverified.
+On January 8, 2022, Velo chief executive officer Mike Kennedy announced that Velo's founders were investing 340 million VELO tokens into Lightnet. Lightnet committed to retaining 306 million tokens for two years and allocating 34 million tokens to ecosystem development and employee incentives.[^14]
+
+The announcement did not identify the individual contributing founders, their respective contributions, the receiving wallets or any resulting equity interests. Completion of the transfers and subsequent disposition of the tokens remain unverified.
+
+On September 12, 2025, Lightnet, Velo and OpenEden announced the expansion of their joint venture involving treasury management and regional settlement services, incorporating tokenized US Treasury bills and contemplating stablecoin-based settlement in several Asian currencies, including the Thai baht.[^15]
+
+Velo's December 2025 MiCA white paper identifies Chatchaval and Chaval as directors of Velo Labs Technology and lists no parent company.[^16]
+
+Lightnet's precise ownership interest in Velo Labs and the current allocation of VELO digital tokens among affiliated companies remain unverified.
 
 ## Cancelled Investment in Sabuy Technology
 
@@ -164,3 +172,9 @@ The available disclosures do not establish that Lightnet directly owns Waan Exch
 [^12]: https://lei.bloomberg.com/leis/view/875500C0IT2S4HOC2E87
 
 [^13]: https://eservices.mas.gov.sg/fid/institution/detail/242497-LIGHTNET-SINGAPORE-PTE-LTD
+
+[^14]: https://veloprotocol.medium.com/a-message-from-our-ceo-mike-kennedy-e1e537a745ac — January 8, 2022.
+
+[^15]: https://www.prnewswire.com/apac/news-releases/velo-protocol-lightnet-and-openeden-form-joint-venture-to-launch-treasury-as-a-service-and-asean-settlement-network-302555141.html — September 12, 2025.
+
+[^16]: https://storage.googleapis.com/exponential-science-project1.appspot.com/VELO_MiCAR_White_Paper-V1.0_1772549839661.pdf — December 17, 2025.
