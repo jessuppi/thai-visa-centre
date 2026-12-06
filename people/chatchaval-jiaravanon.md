@@ -29,6 +29,8 @@ Lightnet's June 7, 2024 disclosure concerning its proposed investment in Sabuy T
 
 In January 2020, Lightnet announced a US$31.2 million Series A financing round involving institutional investors including UOB Venture Management, Seven Bank, HashKey Capital and Hanwha Investment and Securities.[^3][^4]
 
+On March 11, 2021, Lightnet and [Bitazza Co., Ltd.](../companies/bitazza-co-ltd.md) announced a US$6 million share acquisition involving Bitazza and a strategic partnership with Velo Labs. Chatchaval, identified as chairman of Velo, discussed prospective expansion through local commercial partners including True and 7-Eleven.[^23] His personal shareholding in Bitazza remains unverified.
+
 In March 2021, reporting concerning Velo Labs' merger with blockchain technology company Interstellar identified Chatchaval as chairman of both Velo Labs and Lightnet.[^5]
 
 The December 17, 2025 MiCA white paper for [Velo Labs Technology Ltd.](../companies/velo-labs-technology-ltd.md) identifies Chatchaval and his son Chaval as directors of the British Virgin Islands company.[^22] Their individual shareholdings in Velo remain unverified.
@@ -137,3 +139,5 @@ The available disclosures do not establish Chatchaval's personal ownership of Wa
 [^21]: https://sabuytech.com/wp-content/uploads/2024/06/5.-Attachment-5-Form-247-EN-20240607.pdf — Pages 5–7.
 
 [^22]: https://storage.googleapis.com/exponential-science-project1.appspot.com/VELO_MiCAR_White_Paper-V1.0_1772549839661.pdf — December 17, 2025.
+
+[^23]: https://scitechanddigital.news/2021/03/11/bitazza-lightnet-and-velo-to-create-next-generation-financial-ecosystem-and-to-become-the-go-to-cedefi-bridge/ — March 11, 2021.
