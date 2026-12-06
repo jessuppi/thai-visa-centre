@@ -92,6 +92,7 @@ The goal is to document these connections through historical records, archived w
 
 | Label | Country | Description |
 |---|---|---|
+| [1109 Prosper Co., Ltd.](companies/1109-prosper-co-ltd.md) | Thailand | Licensed digital asset dealer operating as 1109x, advertising cryptocurrency-conversion services for international visitors through Inception Technology's LightGo and Reservepay. Formal TouristDigiPay participation remains unverified. |
 | [Agents Co., Ltd.](companies/agents-co-ltd.md) | Thailand | Thai company registered on December 12, 2019. Public corporate records list visa and work-permit brokerage among its business activities, alongside web programming and online hotel reservation services. [Thai Visa Centre](brands/thai-visa-centre.md) publicly identified the company as the operator of [tdac.in.th](domains/tdac.in.th.md) and [tdac.agents.co.th](domains/tdac.agents.co.th.md) in May 2025. |
 | [A Plus Fintech Pte. Ltd.](companies/aplus-fintech-pte-ltd.md) | Singapore | Singaporean financial technology company incorporated in 2016 and identified in 2021 corporate disclosures as wholly owned by Paul Wan. Led by Parin Sathianpagilanagorn, the company acquired a 34% interest in MVP Coin's issuer and subsequently promoted Metaverse Thailand. |
 | [Astra Enterprise PCL](companies/astra-enterprise-pcl.md) | Thailand | Listed company formerly known as DV8, with digital asset investments and documented management and investment connections to Waan Exchange's leadership. |
