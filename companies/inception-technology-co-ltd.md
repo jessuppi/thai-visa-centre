@@ -2,7 +2,7 @@
 
 **INCEPTION TECHNOLOGY COMPANY LIMITED** (บริษัท อินเซปชั่น เทคโนโลยี จำกัด) is a Thai financial technology company providing electronic payment services, digital wallets and international money transfers.
 
-The company operates as a subsidiary of Lightnet Group, with documented management connections to Waan Exchange's leadership.
+The company operates as a subsidiary of [Lightnet Group](lightnet-pte-ltd.md), with documented management connections to Waan Exchange's leadership.
 
 - Website: https://www.inception.asia/
 
