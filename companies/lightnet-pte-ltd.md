@@ -1,0 +1,166 @@
+# Lightnet Pte. Ltd.
+
+**LIGHTNET PTE. LTD.**, operating under the Lightnet Group brand, is a Singaporean financial technology holding company specializing in international payments, remittance infrastructure and blockchain-based financial settlement.
+
+The company was incorporated on May 28, 2018, under registration number 201818079H by Thai businessmen Chatchaval Jiaravanon and Tridbodi Arunanondchai.[^1]
+
+- Website: https://www.lightnet.io/
+
+## Institutional Investment
+
+In January 2020, Lightnet announced a US$31.2 million Series A financing round involving several Asian institutional investors, including UOB Venture Management, Seven Bank, Hanwha Investment & Securities, HashKey Capital, Signum Capital, Hopeshine Ventures, Du Capital and Uni-President Asset Holdings.[^2]
+
+On August 28, 2022, Lightnet announced a US$50 million capital commitment from LDA Capital, with an option to increase the commitment to US$100 million over three years.[^3]
+
+The announced financing was intended to support Lightnet's international expansion and the development of blockchain infrastructure associated with its technology partner, Velo Labs.
+
+The capital commitment does not independently establish that the entire amount was subsequently provided.
+
+## Corporate Ownership
+
+Lightnet's June 7, 2024 disclosure concerning its proposed investment in Sabuy Technology PCL identified the following shareholders as of March 31, 2024:[^4]
+
+| Shareholder | Shares | Ownership |
+| --- | ---: | ---: |
+| Chatchaval Jiaravanon | 169,369,982 | 69.54% |
+| Hirankrit Arunanondchai | 29,437,516 | 12.09% |
+| Hanwha Investment & Securities Co., Ltd. | 10,695,188 | 4.39% |
+| Asean China Investment Fund IV L.P. | 5,651,862 | 2.32% |
+| Seven Bank, Ltd. | 5,347,594 | 2.20% |
+| Lightyear Corporation | 5,000,000 | 2.05% |
+| Thongsai Burapachaisri | 3,850,000 | 1.58% |
+| John Ng Pangilinan | 3,262,033 | 1.34% |
+| Hopeshine Ventures Pte. Ltd. | 3,208,557 | 1.32% |
+| Raffles Digital Holdings Limited | 1,847,660 | 0.76% |
+| Du Capital Pte. Ltd. | 1,069,519 | 0.44% |
+| Chew Ghim Bok | 1,069,519 | 0.44% |
+| Hashkey Fintech Investment Fund LP | 1,069,519 | 0.44% |
+| Uni-President Asset Holdings Ltd. | 1,069,518 | 0.44% |
+| Asean China Investment Fund (US) IV L.P. | 875,069 | 0.36% |
+| EVG Financial Limited | 739,579 | 0.30% |
+| **Total** | **243,563,115** | **100.00%** |
+
+The issued shares comprised 166,190,789 ordinary shares and 77,372,326 preferred shares, with equivalent voting rights per share.
+
+The disclosure identifies Hirankrit Arunanondchai as the former Tridbodi Arunanondchai.
+
+Lightnet's two founders collectively held approximately 81.63% of its issued shares and voting rights.
+
+These figures establish Chatchaval's historical controlling interest in Lightnet rather than ownership by Charoen Pokphand Group itself.
+
+Subsequent capital increases and investment transactions may have altered these percentages.
+
+## Corporate Management
+
+The same disclosure identified the following board members as of March 31, 2024:[^4]
+
+| Director | Position |
+| --- | --- |
+| [Chatchaval Jiaravanon](../people/chatchaval-jiaravanon.md) | Director |
+| Hirankrit Arunanondchai | Director |
+| Ng Teck Sim | Director |
+| Kok Hoong Chwan | Alternate director |
+
+Chatchaval serves as Lightnet's chairman. His son, [Chaval Jiaravanon](../people/chaval-jiaravanon.md), has also held professional appointments associated with Lightnet and Velo Labs.
+
+## Velo Labs and Blockchain Infrastructure
+
+Lightnet has historically utilized blockchain settlement technology developed by Velo Labs to support international payments and remittances.
+
+On March 15, 2021, Velo Labs announced the integration of the Interstellar technology team into its operations, with continued support from Lightnet and the Stellar Development Foundation.[^5]
+
+Contemporary reporting identified Chatchaval as chairman of both Lightnet and Velo Labs.[^6]
+
+Lightnet's 2022 financing announcement subsequently identified Velo Labs as its technology partner and disclosed plans to allocate part of the LDA Capital commitment toward Velo's technological and operational development.[^3]
+
+These relationships establish common leadership and documented financial and technological cooperation.
+
+Lightnet's precise ownership interest in Velo Labs and the allocation of VELO digital tokens among affiliated companies remain unverified.
+
+## Cancelled Investment in Sabuy Technology
+
+In April 2024, Sabuy Technology PCL proposed issuing 1.2 billion ordinary shares to Lightnet at 2.30 baht per share, representing a proposed investment of 2.76 billion baht.
+
+The proposed transaction also included 800 million warrants and contemplated Lightnet obtaining approximately 40.38% of Sabuy's issued shares, potentially increasing to 47.83% under the disclosed assumptions following full warrant exercise.[^4]
+
+Sabuy subsequently cancelled the original investment plan following declining share prices and the prospective investors' withdrawal.
+
+Its August 14, 2024 financial disclosure confirmed the cancellation.[^7]
+
+The proposed transaction therefore does not establish completed ownership of Sabuy by Lightnet.
+
+## Partnership With Siam Commercial Bank
+
+In October 2024, Siam Commercial Bank announced the commercialization of a stablecoin-based international payment and remittance service developed in partnership with Lightnet and utilizing Fireblocks infrastructure.
+
+The project had completed testing under the Bank of Thailand's regulatory sandbox.[^8]
+
+This initiative preceded Thailand's subsequent TouristDigiPay program and represented a separate regulatory and commercial arrangement.
+
+## Investment by Easou Technology
+
+On August 6, 2025, Hong Kong-listed Easou Technology Holdings Limited entered into a share subscription agreement with Lightnet and its founders.
+
+The agreement contemplated an investment of US$5 million in exchange for approximately 1.23% of Lightnet's equity following subscription.[^9]
+
+Easou subsequently confirmed completion of its strategic investment in Lightnet in its 2025 annual report published on April 30, 2026.[^10]
+
+Lightnet's updated shareholder register following this investment remains unverified.
+
+## Regional Financial Services Operations
+
+Lightnet's published terms identify several regulated entities operating within its financial services network:[^11]
+
+| Company | Jurisdiction | Regulatory authority |
+| --- | --- | --- |
+| Lightnet (Singapore) Pte. Ltd. | Singapore | Monetary Authority of Singapore |
+| [Inception Technology Co., Ltd.](inception-technology-co-ltd.md) | Thailand | Bank of Thailand |
+| Inception Technology Philippines Corporation | Philippines | Bangko Sentral ng Pilipinas |
+| PT Madam Express Remitindo | Indonesia | Bank Indonesia |
+| Lightbridge Limited | Hong Kong | Companies Registry |
+
+Lightnet (Singapore) Pte. Ltd. is a separately incorporated entity established on April 13, 2020, under registration number 202011351C.[^12]
+
+The Monetary Authority of Singapore identifies this company as a licensed Major Payment Institution authorized to provide account issuance and cross-border money transfer services.[^13]
+
+Lightnet's published terms clarify that its Singaporean payment institution is not licensed to provide digital payment token services, which are instead supplied through independently licensed providers.[^11]
+
+The precise ownership percentages of Lightnet's regional operating companies remain unverified.
+
+## Connections to Waan Exchange and WORPT
+
+Lightnet's documented connections to [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md) include the professional appointments of Chaval Jiaravanon and the controlling interest historically held by his father in Lightnet.
+
+Lightnet subsidiary Inception Technology also provides electronic payment infrastructure through LightGo, identified in 1109 Prosper's advertised TouristDigiPay service.
+
+Waan Exchange separately operates digital asset conversion services through [WORPT](../brands/worpt.md), alongside WiPay and other financial technology providers.
+
+The available disclosures do not establish that Lightnet directly owns Waan Exchange, provides WORPT's settlement infrastructure or participates in Thailand's [THIM](../brands/thim.md) immigration application.
+
+## References
+
+[^1]: https://www.sgpbusiness.com/company/Lightnet-Pte-Ltd
+
+[^2]: https://en.prnasia.com/releases/apac/lightnet-group-velo-labs-and-asia-digital-bank-to-develop-cross-border-business-solutions-in-asia-306046.shtml
+
+[^3]: https://www.prnewswire.com/news-releases/lightnet-receives-50-million-capital-commitment-from-lda-capital-to-boost-velo-blockchain-technology-301613538.html
+
+[^4]: https://sabuytech.com/wp-content/uploads/2024/06/5.-Attachment-5-Form-247-EN-20240607.pdf — Pages 1, 5–7.
+
+[^5]: https://www.prnewswire.com/news-releases/interstellar-and-velo-labs-join-forces-301246928.html
+
+[^6]: https://www.theblock.co/news/macro/2021-03-15-cp-velo-stellar-merger-98274
+
+[^7]: https://market.sec.or.th/public/idisc/Download?FILEID=dat%2Fnews%2F202408%2F1575NWS150820240719500694E.pdf — August 14, 2024 management discussion and analysis.
+
+[^8]: https://www.scb.co.th/en/about-us/news/oct-2024/scb-partners-stablecoin.html
+
+[^9]: https://www1.hkexnews.hk/listedco/listconews/sehk/2025/0807/2025080700055.pdf
+
+[^10]: https://www1.hkexnews.hk/listedco/listconews/sehk/2026/0430/2026043002334.pdf — Page 17.
+
+[^11]: https://www.lightnet.io/term-and-conditions
+
+[^12]: https://lei.bloomberg.com/leis/view/875500C0IT2S4HOC2E87
+
+[^13]: https://eservices.mas.gov.sg/fid/institution/detail/242497-LIGHTNET-SINGAPORE-PTE-LTD
