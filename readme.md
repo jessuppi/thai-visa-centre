@@ -143,6 +143,7 @@ The goal is to document these connections through historical records, archived w
 | [WEED.TH Co., Ltd.](companies/weed-th-co-ltd.md) | Thailand | |
 | [WiPay Co., Ltd.](companies/wipay-co-ltd.md) | Thailand | Thai electronic money services company incorporated in 2017, with registered capital of 400 million baht. WiPay promotes prepaid financial products through THIM and jointly operates WORPT with Waan Exchange, using technology provided by Hashpay and KYC Now. |
 | [WorldTechPro Co., Ltd.](companies/worldtechpro-co-ltd.md) | Thailand | Thai technology company incorporated in January 2026, less than five months before THIM's public announcement. WorldTechPro coordinates THIM's commercial partnerships, announcing a network of more than 40 participating businesses in November 2026.
+| [WSOL PCL](companies/wsol-pcl.md) | Thailand | Technology company formerly known as Sabuy Technology, with documented historical investments in Sabuy Money (now Reservepay), a cancelled 2.76 billion baht Lightnet investment proposal and subsequent financial restructuring. Reservepay's purchaser remains unidentified. |
 
 ## Brands
 
