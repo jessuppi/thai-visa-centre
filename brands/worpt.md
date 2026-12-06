@@ -63,6 +63,8 @@ These ownership percentages relate to WORPT's participating companies, rather th
 
 Waan Exchange's approved TouristDigiPay participation period extends from September 25, 2026, through March 25, 2028.[^2]
 
+[Bitazza DigiPay](bitazza-digipay.md) is a separate service operated by Bitazza and T2P under the same regulatory sandbox. Bitazza's approved participation period extends from September 9, 2026, through March 9, 2028.[^2] The available disclosures do not establish shared biometric infrastructure or customer databases between the two services.
+
 The regulatory sandbox permits digital asset conversion into Thai baht for tourist spending through electronic money services, separately from conventional cryptocurrency investment trading.[^7]
 
 WORPT's published terms establish the following financial limits:[^1]
