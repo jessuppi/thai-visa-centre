@@ -10,7 +10,7 @@ Chaval's published professional biographies identify several appointments within
 | --- | --- |
 | Snapask Thailand | Former CEO |
 | [Lightnet Group](../companies/lightnet-pte-ltd.md) | Former Chief Digital Officer |
-| Velo Labs | Former Director |
+| [Velo Labs Technology Ltd.](../companies/velo-labs-technology-ltd.md) | Director (December 2025 disclosure) |
 | Infinity Ventures Crypto (IVC) | Partner |
 | Waan Exchange Co., Ltd. | CEO and Director |
 
@@ -22,7 +22,9 @@ Chaval is the son of [Chatchaval Jiaravanon](chatchaval-jiaravanon.md), a busine
 
 His father has also held significant executive positions within blockchain and financial technology ventures, including Lightnet.
 
-Chaval's earlier appointments at Lightnet and Velo therefore overlap with his father's commercial interests in blockchain-based financial infrastructure.
+Chaval's earlier appointment at Lightnet and his disclosed Velo directorship overlap with his father's commercial interests in blockchain-based financial infrastructure.
+
+Velo's December 17, 2025 MiCA white paper identifies both Chaval and Chatchaval as directors of its British Virgin Islands company, with the same Bangkok business address.[^15] Their individual shareholdings in Velo remain unverified.
 
 However, these family and professional relationships do not independently establish ownership of Waan Exchange by Charoen Pokphand Group.
 
@@ -100,3 +102,5 @@ His personal financial interests in WORPT, individual involvement in its technol
 [^13]: https://www.finansiax.com/en/about-us/board-of-director/Pornpring-Suksantisuwan.aspx
 
 [^14]: https://www.finansiax.com/uploads/pdf/annual-report/en/2024/ONEREPORTFSX_EN.pdf
+
+[^15]: https://storage.googleapis.com/exponential-science-project1.appspot.com/VELO_MiCAR_White_Paper-V1.0_1772549839661.pdf — December 17, 2025.
