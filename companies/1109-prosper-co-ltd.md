@@ -24,9 +24,9 @@ The company's published corporate disclosures identify three major shareholders 
 
 | Shareholder | Thai name |
 | --- | --- |
-| Sumet Damrongchaitham | สุเมธ ดำรงชัยธรรม |
-| Wutthiphum Jurangkool | วุฒิภูมิ จุฬางกูร |
-| Thaveechat Jurangkool | ทวีฉัตร จุฬางกูร |
+| [Sumet Damrongchaitham](../people/sumet-damrongchaitham.md) | สุเมธ ดำรงชัยธรรม |
+| [Wutthiphum Jurangkool](../people/wutthiphum-jurangkool.md) | วุฒิภูมิ จุฬางกูร |
+| [Thaveechat Jurangkool](../people/thaveechat-jurangkool.md) | ทวีฉัตร จุฬางกูร |
 
 Their combined ownership therefore exceeds 30%.
 
@@ -56,6 +56,24 @@ The company's website identifies the following licenses:[^2][^3]
 | Digital token dealing | 110280030003 |
 
 These authorizations are distinct from approval to participate in the TouristDigiPay regulatory sandbox.
+
+## J Ventures and 1109 Prime
+
+On April 10, 2026, 1109 Prosper and J Ventures Co., Ltd., a technology business within Jaymart Group, announced a strategic partnership involving digital asset trading through LINE Official Accounts and JFIN Chain.[^11]
+
+The announcement identified the following executives:
+
+| Name | Position |
+| --- | --- |
+| Sumet Damrongchaitham | Founder and executive director, 1109x |
+| กิตติพงษ์ หิริโอตัปปะ | Founder and non-executive director, 1109x |
+| ธนาวินท์ รัฐเมธา | Deputy CEO, J Ventures |
+
+The platform operates under the 1109 Prime brand and was described as supporting non-custodial digital asset transactions.
+
+J Ventures identified its Olympus system as the identity verification technology integrated into the platform. The system combines electronic customer identification, anti-money-laundering risk assessment and investment suitability checks.[^11]
+
+The available disclosures establish a specific identity verification technology partnership involving 1109 Prime but do not establish whether Olympus is also utilized in 1109 Prosper's advertised TouristDigiPay services.
 
 ## Advertised TouristDigiPay Services
 
@@ -99,7 +117,7 @@ The advertised registration process requires customers to obtain approval from b
 
 The published requirements include passport verification, facial matching, liveness detection and customer risk assessment.[^7]
 
-The specific identity verification technology providers remain unidentified.
+The specific identity verification technology providers for the advertised TouristDigiPay services remain unidentified.
 
 ## Personal Data Processing
 
@@ -164,3 +182,5 @@ The available disclosures do not establish Lightnet's ownership of 1109 Prosper,
 [^9]: https://app.bot.or.th/BOTLicenseCheck/License/ViewDetail?id=403
 
 [^10]: https://www.marketscreener.com/quote/stock/SABUY-TECHNOLOGY-119075382/news/An-undisclosed-buyer-acquired-80-stake-in-SABUY-Money-Company-Limited-from-Sabuy-Technology-Public-49748890/
+
+[^11]: https://news.trueid.net/detail/gRwdDj2Yyvwx — April 10, 2026.
