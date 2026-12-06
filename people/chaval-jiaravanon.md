@@ -9,7 +9,7 @@ Chaval's published professional biographies identify several appointments within
 | Organization | Position |
 | --- | --- |
 | Snapask Thailand | Former CEO |
-| Lightnet Group | Former Chief Digital Officer |
+| [Lightnet Group](../companies/lightnet-pte-ltd.md) | Former Chief Digital Officer |
 | Velo Labs | Former Director |
 | Infinity Ventures Crypto (IVC) | Partner |
 | Waan Exchange Co., Ltd. | CEO and Director |
