@@ -105,7 +105,9 @@ The reported contractual arrangements and Lightnet's response document the use o
 
 ## Bitazza Investment
 
-In its February 2022 response to The Business Times, Lightnet Group identified itself as an equity investor in Bitazza, a Thai digital asset brokerage.[^18]
+On March 11, 2021, Lightnet Group and [Bitazza Co., Ltd.](bitazza-co-ltd.md) announced a US$6 million share acquisition involving Bitazza and a strategic partnership with Velo Labs covering international payments, digital asset brokerage and blockchain infrastructure.[^20]
+
+In its February 2022 response to The Business Times, Lightnet Group identified itself as an equity investor in Bitazza.[^18]
 
 The statement establishes a historical company-disclosed investment but does not identify the precise investing entity, shareholding percentage or current ownership.
 
@@ -208,3 +210,5 @@ The available disclosures do not establish that Lightnet directly owns Waan Exch
 [^18]: https://www.businesstimes.com.sg/startups-tech/startups/cryptic-token-incentive-plan-at-heart-of-lightnets-dispute-with-former-staff — February 16, 2022.
 
 [^19]: https://www.straitstimes.com/business/companies-markets/thai-tycoons-fintech-firm-calls-lawsuit-by-two-former-staff-in-singapore-wholly-unmeritorious — February 16, 2022.
+
+[^20]: https://scitechanddigital.news/2021/03/11/bitazza-lightnet-and-velo-to-create-next-generation-financial-ecosystem-and-to-become-the-go-to-cedefi-bridge/ — March 11, 2021.
