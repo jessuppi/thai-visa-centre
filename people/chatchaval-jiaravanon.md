@@ -31,7 +31,7 @@ In January 2020, Lightnet announced a US$31.2 million Series A financing round i
 
 In March 2021, reporting concerning Velo Labs' merger with blockchain technology company Interstellar identified Chatchaval as chairman of both Velo Labs and Lightnet.[^5]
 
-His son Chaval's professional background also includes appointments at Lightnet and Velo Labs, preceding his leadership of Waan Exchange.
+The December 17, 2025 MiCA white paper for [Velo Labs Technology Ltd.](../companies/velo-labs-technology-ltd.md) identifies Chatchaval and his son Chaval as directors of the British Virgin Islands company.[^22] Their individual shareholdings in Velo remain unverified.
 
 ## Inception Technology
 
@@ -135,3 +135,5 @@ The available disclosures do not establish Chatchaval's personal ownership of Wa
 [^20]: https://www.sec.or.th/TH/Pages/Shortcut/DigitalCapitalMarketInnovationSandbox.aspx
 
 [^21]: https://sabuytech.com/wp-content/uploads/2024/06/5.-Attachment-5-Form-247-EN-20240607.pdf — Pages 5–7.
+
+[^22]: https://storage.googleapis.com/exponential-science-project1.appspot.com/VELO_MiCAR_White_Paper-V1.0_1772549839661.pdf — December 17, 2025.
