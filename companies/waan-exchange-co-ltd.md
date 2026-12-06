@@ -114,6 +114,8 @@ The absence of a specified digital asset license in Waan Exchange's disclosure d
 
 On September 25, 2026, Waan Exchange received SEC approval to participate in Thailand's TouristDigiPay regulatory sandbox, with an authorized participation period ending March 25, 2028.[^15]
 
+The SEC's October 6, 2026 participant register also identifies [Bitazza Co., Ltd.](bitazza-co-ltd.md), whose participation period began on September 9, 2026, and is scheduled to end on March 9, 2028.[^15] Their separate approvals do not establish shared operations or common ownership.
+
 On October 26, 2026, the company and [WiPay Co., Ltd.](wipay-co-ltd.md) announced the availability of [WORPT](../brands/worpt.md).
 
 The announcement identified [Pavin Jittiwongsamarn](../people/pavin-jittiwongsamarn.md) and [Janeboon Roonnaphaya](../people/janeboon-roonnaphaya.md) as WORPT's co-founders.[^6]
