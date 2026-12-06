@@ -56,7 +56,7 @@ Its published website identifies two electronic payment service arrangements:[^6
 | Service | Electronic money provider |
 | --- | --- |
 | 1109xICT | LightGo, operated by Inception Technology |
-| 1109xRP | Reservepay Travel Wallet |
+| 1109xRP | Reservepay Travel Wallet, operated by [Reservepay Co., Ltd.](reservepay-co-ltd.md) |
 
 Under the advertised arrangement, 1109 Prosper converts USDT into Thai baht, while Inception provides electronic wallet and QR payment services through LightGo.
 
