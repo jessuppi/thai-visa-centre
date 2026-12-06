@@ -49,14 +49,14 @@ The current scope of the partnership and any use of Velo infrastructure in Light
 
 ## LightGo and TouristDigiPay
 
-1109 Prosper Co., Ltd., operating under the 1109x brand, promotes a cryptocurrency-conversion service for international visitors under the TouristDigiPay framework.
+[1109 Prosper Co., Ltd.](1109-prosper-co-ltd.md), operating under the 1109x brand, promotes a cryptocurrency-conversion service for international visitors under the TouristDigiPay framework.
 
 Its published website identifies two electronic payment service arrangements:[^6]
 
 | Service | Electronic money provider |
 | --- | --- |
 | 1109xICT | LightGo, operated by Inception Technology |
-| 1109xRP | Reservepay |
+| 1109xRP | Reservepay Travel Wallet |
 
 Under the advertised arrangement, 1109 Prosper converts USDT into Thai baht, while Inception provides electronic wallet and QR payment services through LightGo.
 
