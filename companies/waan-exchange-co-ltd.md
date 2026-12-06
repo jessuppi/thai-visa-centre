@@ -35,7 +35,9 @@ Business reporting on November 12–13, 2026, identified [Leon Sing Foong](../pe
 
 He is the son of Chatchaval Jiaravanon, a member of the family associated with Thailand's Charoen Pokphand Group.
 
-Earlier professional appointments attributed to Chaval include directorships at Velo and Lightnet Group and a partnership role at blockchain investment firm Infinity Ventures Crypto.[^13]
+Earlier professional appointments attributed to Chaval include appointments at Velo and Lightnet Group and a partnership role at blockchain investment firm Infinity Ventures Crypto.[^13]
+
+The December 17, 2025 MiCA white paper for [Velo Labs Technology Ltd.](velo-labs-technology-ltd.md) identifies Chaval and his father Chatchaval as directors of the British Virgin Islands company associated with the VELO cryptocurrency.[^34] This disclosure does not establish that Velo owns shares in Waan Exchange or supplies settlement infrastructure to WORPT.
 
 Waan Exchange's historical and current shareholder registers remain unverified. Chaval's family relationships do not independently establish ownership or financial participation by Charoen Pokphand Group.
 
@@ -201,3 +203,5 @@ Further details concerning WORPT's operations, commercial partnerships and data-
 [^32]: https://www.phimaker.com/
 
 [^33]: https://www.finansiax.com/uploads/pdf/shareholder-meeting/en/2024-03-29/01_Notice_of_the_2024_Annual_General_Meeting_of_Shareholders_%28The_entire_book%29.pdf#page=29 — Printed page 25.
+
+[^34]: https://storage.googleapis.com/exponential-science-project1.appspot.com/VELO_MiCAR_White_Paper-V1.0_1772549839661.pdf — December 17, 2025.
