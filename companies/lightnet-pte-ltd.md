@@ -113,7 +113,7 @@ The statement establishes a historical company-disclosed investment but does not
 
 ## Cancelled Investment in Sabuy Technology
 
-In April 2024, Sabuy Technology PCL proposed issuing 1.2 billion ordinary shares to Lightnet at 2.30 baht per share, representing a proposed investment of 2.76 billion baht.
+In April 2024, Sabuy Technology PCL (subsequently renamed [WSOL PCL](wsol-pcl.md)) proposed issuing 1.2 billion ordinary shares to Lightnet at 2.30 baht per share, representing a proposed investment of 2.76 billion baht.
 
 The proposed transaction also included 800 million warrants and contemplated Lightnet obtaining approximately 40.38% of Sabuy's issued shares, potentially increasing to 47.83% under the disclosed assumptions following full warrant exercise.[^4]
 
