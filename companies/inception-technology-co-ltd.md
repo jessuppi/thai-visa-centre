@@ -43,6 +43,10 @@ These figures represent company-reported transaction volumes rather than corpora
 
 Inception identifies operations in Thailand, the Philippines and Indonesia, including an Indonesian operation under the name PT Madame Express Remitindo.[^5]
 
+In January 2022, [Velo Labs Technology Ltd.](velo-labs-technology-ltd.md) identified Inception as a remittance partner covering Indonesia, the Philippines, Singapore and other markets.[^9] Velo's December 2023 litepaper subsequently described Inception as utilizing its blockchain infrastructure for remittance services.[^10]
+
+The current scope of the partnership and any use of Velo infrastructure in LightGo remain unverified.
+
 ## LightGo and TouristDigiPay
 
 1109 Prosper Co., Ltd., operating under the 1109x brand, promotes a cryptocurrency-conversion service for international visitors under the TouristDigiPay framework.
@@ -87,3 +91,7 @@ The available disclosures do not establish that Inception supplies services dire
 [^7]: https://tdp.1109x.com/th/services/terms/
 
 [^8]: https://www.sec.or.th/TH/Pages/Shortcut/DigitalCapitalMarketInnovationSandbox.aspx
+
+[^9]: https://veloprotocol.medium.com/a-message-from-our-ceo-mike-kennedy-e1e537a745ac — January 8, 2022.
+
+[^10]: https://www.securities.io/wp-content/uploads/2024/08/velowhitepaperpdf.pdf — December 2023.
