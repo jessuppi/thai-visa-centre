@@ -64,9 +64,11 @@ These authorizations are distinct from approval to participate in the TouristDig
 | Service | Electronic money provider |
 | --- | --- |
 | 1109xICT | LightGo, operated by [Inception Technology Co., Ltd.](inception-technology-co-ltd.md) |
-| 1109xRP | Reservepay Travel Wallet, operated by Reservepay Co., Ltd. |
+| 1109xRP | Reservepay Travel Wallet, operated by [Reservepay Co., Ltd.](reservepay-co-ltd.md) |
 
 Under the advertised arrangements, 1109 Prosper handles cryptocurrency conversion, while the respective electronic money providers handle domestic payments and wallet balances.[^4]
+
+Reservepay, formerly Sabuy Money Co., Ltd., holds four payment services authorizations dating from March 12, 2020. Its former parent, Sabuy Technology PCL, disposed of its 80% shareholding in April 2025. The purchaser and current ownership remain unverified.[^9][^10]
 
 The company's published draft terms identify USDT as the initially supported digital asset.
 
@@ -158,3 +160,7 @@ The available disclosures do not establish Lightnet's ownership of 1109 Prosper,
 [^7]: https://tdp.1109x.com/eligibility/
 
 [^8]: https://tdp.1109x.com/services/privacy/
+
+[^9]: https://app.bot.or.th/BOTLicenseCheck/License/ViewDetail?id=403
+
+[^10]: https://www.marketscreener.com/quote/stock/SABUY-TECHNOLOGY-119075382/news/An-undisclosed-buyer-acquired-80-stake-in-SABUY-Money-Company-Limited-from-Sabuy-Technology-Public-49748890/
