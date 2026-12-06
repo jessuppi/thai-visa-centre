@@ -123,6 +123,8 @@ Its August 14, 2024 financial disclosure confirmed the cancellation.[^7]
 
 The proposed transaction therefore does not establish completed ownership of Sabuy by Lightnet.
 
+Sabuy Technology subsequently disposed of its 80% interest in Sabuy Money Co., Ltd. in April 2025. The subsidiary was renamed [Reservepay Co., Ltd.](reservepay-co-ltd.md) in August 2025. The purchaser and current ownership remain unverified.[^23][^24]
+
 ## Partnership With Siam Commercial Bank
 
 In October 2024, Siam Commercial Bank announced the commercialization of a stablecoin-based international payment and remittance service developed in partnership with Lightnet and utilizing Fireblocks infrastructure.
@@ -165,7 +167,7 @@ The precise ownership percentages of Lightnet's regional operating companies rem
 
 Lightnet's documented connections to [Waan Exchange Co., Ltd.](waan-exchange-co-ltd.md) include the professional appointments of Chaval Jiaravanon and the controlling interest historically held by his father in Lightnet.
 
-Lightnet subsidiary Inception Technology also provides electronic payment infrastructure through LightGo, identified in [1109 Prosper's](1109-prosper-co-ltd.md) advertised TouristDigiPay service. The SEC's published participant register dated October 6, 2026, does not identify 1109 Prosper as an approved participant.[^21][^22]
+Lightnet subsidiary Inception Technology also provides electronic payment infrastructure through LightGo, identified in [1109 Prosper's](1109-prosper-co-ltd.md) advertised TouristDigiPay service. The same advertised service identifies Reservepay as an alternative electronic money partner. These arrangements do not establish Lightnet's ownership of Reservepay. The SEC's published participant register dated October 6, 2026, does not identify 1109 Prosper as an approved participant.[^21][^22]
 
 Waan Exchange separately operates digital asset conversion services through [WORPT](../brands/worpt.md), alongside WiPay and other financial technology providers.
 
@@ -216,3 +218,7 @@ The available disclosures do not establish that Lightnet directly owns Waan Exch
 [^21]: https://tdp.1109x.com/
 
 [^22]: https://www.sec.or.th/TH/Pages/Shortcut/DigitalCapitalMarketInnovationSandbox.aspx
+
+[^23]: https://www.marketscreener.com/quote/stock/SABUY-TECHNOLOGY-119075382/news/An-undisclosed-buyer-acquired-80-stake-in-SABUY-Money-Company-Limited-from-Sabuy-Technology-Public-49748890/
+
+[^24]: https://www.dataforthai.com/company/0105560060533/
