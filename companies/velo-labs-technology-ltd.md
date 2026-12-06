@@ -100,6 +100,12 @@ The announcement did not identify the individual contributing founders, their re
 
 The completion of the announced transfers and the subsequent disposition of the tokens remain unverified.
 
+## Lightnet Employee Compensation
+
+In January 2022, The Business Times reported that two former Lightnet employees had filed claims in Singapore concerning VELO compensation under agreements concluded in 2020. Lightnet disputed the claims but acknowledged token grants under its employee incentive arrangements.[^11]
+
+The dispute is documented in the [Lightnet company profile](lightnet-pte-ltd.md#velo-token-compensation-dispute). The source of the employee tokens, aggregate allocations and final outcome of the litigation remain unverified.
+
 ## Institutional Financing
 
 In August 2022, Lightnet announced a US$50 million financing commitment from LDA Capital, part of which was intended to support the expansion of Velo's blockchain technology.[^6]
@@ -167,3 +173,5 @@ The available records do not establish whether VELO tokens or Velo's blockchain 
 [^9]: https://www.prnewswire.com/apac/news-releases/velo-protocol-lightnet-and-openeden-form-joint-venture-to-launch-treasury-as-a-service-and-asean-settlement-network-302555141.html — September 12, 2025.
 
 [^10]: https://www.prnewswire.com/apac/news-releases/worpt-now-available-under-thailands-tourist-digipay-regulatory-sandbox-302919257.html
+
+[^11]: https://www.businesstimes.com.sg/startups-tech/startups/thai-tycoons-lightnet-sued-in-singapore-over-crypto-tokens-allegedly-owed-to-ex-staff — January 28, 2022.
