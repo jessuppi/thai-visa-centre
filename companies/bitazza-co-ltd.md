@@ -28,7 +28,7 @@ Corporate announcements and regulatory disclosures identify the following indivi
 | Tanawat Sutuntivorakoon | Chief executive officer, February 2026 |
 | Wee Kiat Kevin Heng | Chief strategy officer, March 2021 |
 
-Kavin and Kevin Heng have also served as authorized directors of FreedomVerse Co., Ltd.[^2][^3][^4]
+Kavin and Kevin Heng have also served as authorized directors of [FreedomVerse Co., Ltd.](freedomverse-co-ltd.md).[^2][^3][^4]
 
 ## Lightnet Investment
 
@@ -111,6 +111,10 @@ The SEC reported finding no evidence that the relevant transactions were routed 
 
 Kavin and Kevin Heng were identified as authorized FreedomVerse directors and signatories to the agreement between FreedomVerse and Bitazza.[^4]
 
+FreedomVerse's published cardholder agreement identifies [T2P Co., Ltd.](t2p-co-ltd.md) as the issuer and owner of the Freedom Card's physical and virtual Visa prepaid cards. Customers are required to maintain FreedomVerse and T2P DeepPocket wallets and complete T2P's identity verification procedures.[^12]
+
+T2P was not named among the subjects of the March 2026 complaint. Its role as card issuer does not establish involvement in the alleged unauthorized digital asset dealing.
+
 The complaints do not constitute convictions. The final judicial outcome of these proceedings remains unverified.
 
 ## Advertising and Internal Compliance
@@ -142,7 +146,7 @@ Sandbox participation does not independently establish the dismissal or resoluti
 
 ## T2P and Electronic Payment Services
 
-Bitazza's DigiPay service agreement, updated November 27, 2026, identifies T2P Co., Ltd. as its electronic money service partner.
+Bitazza's DigiPay service agreement, updated November 27, 2026, identifies [T2P Co., Ltd.](t2p-co-ltd.md) as its electronic money service partner.
 
 Under the published agreement, responsibilities are divided between the two companies:
 
@@ -152,6 +156,10 @@ Under the published agreement, responsibilities are divided between the two comp
 | T2P | Electronic money wallets and PromptPay payment services |
 
 The service enables foreign visitors to convert cryptocurrency into Thai baht credited to an electronic wallet for domestic payments.[^10]
+
+DigiPay's published Privacy Notice identifies Bitazza and T2P as joint data controllers. The disclosed categories include passport and NFC passport data, immigration entry stamps and visa information, facial biometrics and liveness verification data, financial information, cryptocurrency wallet addresses, blockchain transaction identifiers and device and location information.[^13]
+
+The notice describes information exchange for identity verification, financial transactions, customer support and regulatory compliance, and provides for retention for up to ten years or longer where necessary. The specific third-party biometric verification provider remains unidentified.
 
 ## Connections to WORPT and THIM
 
@@ -188,3 +196,7 @@ The available records do not establish common ownership of Bitazza and Waan Exch
 [^10]: https://bitazza.com/digipay/user-agreement
 
 [^11]: https://storage.googleapis.com/exponential-science-project1.appspot.com/VELO_MiCAR_White_Paper-V1.0_1772549839661.pdf
+
+[^12]: https://freedomcard.freedom.world/terms-and-conditions
+
+[^13]: https://bitazza.com/digipay/privacy
