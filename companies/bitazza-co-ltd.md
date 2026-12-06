@@ -146,7 +146,7 @@ Sandbox participation does not independently establish the dismissal or resoluti
 
 ## T2P and Electronic Payment Services
 
-Bitazza's DigiPay service agreement, updated November 27, 2026, identifies [T2P Co., Ltd.](t2p-co-ltd.md) as its electronic money service partner.
+The [Bitazza DigiPay](../brands/bitazza-digipay.md) service agreement, updated November 27, 2026, identifies [T2P Co., Ltd.](t2p-co-ltd.md) as its electronic money service partner.
 
 Under the published agreement, responsibilities are divided between the two companies:
 
@@ -160,6 +160,12 @@ The service enables foreign visitors to convert cryptocurrency into Thai baht cr
 DigiPay's published Privacy Notice identifies Bitazza and T2P as joint data controllers. The disclosed categories include passport and NFC passport data, immigration entry stamps and visa information, facial biometrics and liveness verification data, financial information, cryptocurrency wallet addresses, blockchain transaction identifiers and device and location information.[^13]
 
 The notice describes information exchange for identity verification, financial transactions, customer support and regulatory compliance, and provides for retention for up to ten years or longer where necessary. The specific third-party biometric verification provider remains unidentified.
+
+## Sumsub Partnership
+
+On August 6, 2026, Sumsub disclosed that it had worked with Bitazza Thailand since 2025 on customer identity verification, anti-money-laundering compliance and risk management. The partnership subsequently expanded to Travel Rule infrastructure for exchanging transaction-related information between digital asset service providers.[^14]
+
+The announcement does not identify Sumsub as the specific biometric verification provider for DigiPay. Further details are documented in the [DigiPay brand profile](../brands/bitazza-digipay.md).
 
 ## Connections to WORPT and THIM
 
@@ -200,3 +206,5 @@ The available records do not establish common ownership of Bitazza and Waan Exch
 [^12]: https://freedomcard.freedom.world/terms-and-conditions
 
 [^13]: https://bitazza.com/digipay/privacy
+
+[^14]: https://sumsub.com/newsroom/thailand-advances-toward-global-digital-asset-standards-as-bitazza-achieves-travel-rule-readiness-with-sumsub/ — August 6, 2026.
