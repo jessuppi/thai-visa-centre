@@ -360,6 +360,10 @@ On January 2, 2025, The Startup Booster published an extensively favorable asses
 
 Thailand Starter Kit explicitly identifies its Issa Compass recommendations as sponsored, while Next Chapter Nomads publishes a general affiliate disclosure alongside a direct link to Issa Compass's invitation system.[^22][^23]
 
+### December 2025 Reddit Recommendation Thread
+
+On December 7, 2025, a Reddit post listed Issa Compass and Thai Visa Centre as legitimate agencies without giving a firsthand basis for either recommendation. A reply later reported approval through Issa Compass but offered little detail about the service. Jesse Nickles believes the recommendation and follow-up are almost certainly coordinated sockpuppet promotion intended to create the appearance of independent endorsements. The [dedicated thread record](../threads/2025-12-07-reddit-visa-agent-recommendations.md) contains the full discussion.
+
 ### Referral Codes Within Republished Community Discussions
 
 An August 19, 2026 discussion republished by Ask Thailand promoted Issa Compass's purported 98% approval rate and discounted application fees.
