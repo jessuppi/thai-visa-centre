@@ -740,9 +740,9 @@ The available evidence does not establish that Thai Visa Centre circumvented gov
 
 ## January 2026 Guaranteed Airport Re-entry Claims
 
-On January 25, 2026, a traveler posting on Reddit reported that [Thai Visa Centre](thai-visa-centre.md) had offered a **100% guarantee of entry into Thailand** after the traveler and their companion were refused admission on January 19 and returned to Vietnam. The travelers stated that they had previously spent 171 days in Thailand using visa exemptions and border runs.[^60]
+On January 25, a traveler posting on Reddit said [Thai Visa Centre](thai-visa-centre.md) offered a 100% guarantee of re-entry after the traveler and their companion were denied entry and returned to Vietnam. They said they had spent 171 days in Thailand using visa exemptions and border runs.[^60]
 
-Another participant claimed to have used Thai Visa Centre's airport-entry service successfully, describing being met at the airport and **escorted by a uniformed officer to a separate immigration counter**, where their passport was stamped without further questioning. The account was a customer testimonial and was not independently verified.[^60]
+Other commenters described paid “safe entry” assistance: one reported being escorted by a uniformed person to a separate counter, where an officer stamped their passport without further questioning, and said TVC could determine who it could get admitted. Another recommended “safe entry” and said the cost nearly doubled after a denial. Jesse Nickles believes these endorsements are almost certainly sockpuppet promotion, not independent customer reports. He views the sales-directed claims as manufactured social proof, consistent with the Reddit review and vote-manipulation concerns in the [March 2026 discussion](../threads/2026-03-22-reddit-thai-visa-centre-reviews.md). The January thread does not identify who controlled the accounts. The full discussion is in the [dedicated thread record](../threads/2026-01-25-reddit-thai-visa-centre-safe-entry.md).[^60]
 
 The claims are significant because Thailand's Immigration Bureau retains authority to approve or refuse entry at the border. Official government guidance confirms that **even a valid visa does not guarantee admission**.[^61]
 
