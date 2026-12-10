@@ -17,6 +17,7 @@
 - Preserve relevant facts and citations when summarizing or cross-linking. A link does not replace a citation needed to support the summary.
 - Do not remove unique, sourced information merely to reduce overlap. Before consolidating, compare the full text and citations in both files and retain every material fact, qualification, date, and source in the appropriate record.
 - Use relative Markdown links for repository files. Preserve existing filenames and links unless a requested change requires otherwise.
+- Treat the README as the repository-wide index. In narrative files, add cross-links only when they clarify a specific relationship or lead to the fuller account; don’t add link lists just to surface other related files.
 - Keep distinct entities and similar names separate unless evidence establishes they are the same or formally related. In particular, do not conflate **Thai Visa Centre** with **Thai Visa Center**.
 
 ## Research and Writing
