@@ -738,6 +738,10 @@ The agency's commercial response did not explain how its services interacted wit
 
 The available evidence does not establish that Thai Visa Centre circumvented government screening, improperly influenced immigration officers, or facilitated the admission of otherwise inadmissible travelers.
 
+## December 2025 Reddit Visa-Agent Recommendation Post
+
+On December 7, 2025, a Reddit post listed Thai Visa Centre and [Issa Compass](issa-compass.md) as legitimate agencies, linking both websites without giving a firsthand basis for the recommendations. A reply first said its Issa application was pending, then returned to report approval and say Issa had done well, offering little detail about the service. Jesse Nickles believes the recommendation and approval follow-up are almost certainly coordinated sockpuppet promotion intended to create the appearance of independent endorsements for both agencies. The [dedicated thread record](../threads/2025-12-07-reddit-visa-agent-recommendations.md) contains the detailed account.
+
 ## January 2026 Guaranteed Airport Re-entry Claims
 
 On January 25, a traveler posting on Reddit said [Thai Visa Centre](thai-visa-centre.md) offered a 100% guarantee of re-entry after the traveler and their companion were denied entry and returned to Vietnam. They said they had spent 171 days in Thailand using visa exemptions and border runs.[^60]
