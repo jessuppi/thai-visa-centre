@@ -20,6 +20,14 @@ The Thai Visa Centre website distinguishes its in-person visa services from digi
 
 As a result, “TVC” alone does not resolve which service, website, trade name, or legal company a particular source means. Where the source does not make that clear, the referent remains unresolved.
 
+## Registered-address overlap and unresolved relationships
+
+DataForThai records list the same registered address for **TVC. Visa Agent Co., Ltd.** and **Agents Co., Ltd.** The record for **TVC Co., Ltd.** lists a different registered address.[^1][^2][^3]
+
+The shared registered address is a documented connection between TVC. Visa Agent Co., Ltd. and Agents Co., Ltd. It does not, by itself, establish shared ownership, common directors, or operational control. The different address for TVC Co., Ltd. likewise does not establish whether that company was otherwise connected to either entity.
+
+The cited records do not provide historical shareholder or director information sufficient to resolve these relationships. They remain unestablished on the evidence documented here.
+
 ## References
 
 - [Thai Visa Centre](thai-visa-centre.md)
@@ -27,3 +35,7 @@ As a result, “TVC” alone does not resolve which service, website, trade name
 - [TVC. Visa Agent Co., Ltd.](../companies/tvc-visa-agent-co-ltd.md)
 - [TVC Co., Ltd.](../companies/tvc-co-ltd.md)
 - [Agents Co., Ltd.](../companies/agents-co-ltd.md)
+
+[^1]: https://www.dataforthai.com/company/0115563017485/ — TVC. Visa Agent Co., Ltd.
+[^2]: https://www.dataforthai.com/company/0115562031107/ — Agents Co., Ltd.
+[^3]: https://www.dataforthai.com/company/0105568195331/ — TVC Co., Ltd.
