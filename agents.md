@@ -2,7 +2,7 @@
 
 ## Investigation and Evidence
 
-- Document the Thai Visa Centre and Issa Compass networks using reliable, publicly accessible sources.
+- Focus on the Thai Visa Centre and Issa Compass investigations. Document adjacent immigration, identity, payment, or corporate networks when reliable evidence establishes a material connection to those investigations.
 - Prioritize official records and primary sources; distinguish them from independent reporting, archived material, forum posts, customer accounts, and search-result excerpts.
 - Separate verified facts, attributed claims, allegations, and investigative conclusions. Do not present an allegation or inference as an established finding.
 - Do not infer common ownership, control, or coordination from shared branding, website design, contacts, or commercial practices alone.
