@@ -18,6 +18,8 @@ Issa Systems is one of two companies publicly identified as operating **[Issa Co
 
 Issa Compass advertises visa applications, document preparation, immigration consultations, and related services across Southeast Asia.
 
+Under the Privacy Policy effective August 23, 2026, Issa Systems handles in-person services and physical documents in Thailand. The November 24, 2026 Terms of Service identify Issara Platforms as the contractual service provider. The published documents do not specify which company receives payments for locally delivered services or administers refunds.[^3][^7]
+
 ## Customer Data and Singapore Operations
 
 Issa Compass's Privacy Policy identifies **Issara Platforms Pte. Ltd. as the controller of customers' digital visa files**, while Issa Systems handles in-person services and physical documents in Thailand.[^3]
