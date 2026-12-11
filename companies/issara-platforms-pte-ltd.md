@@ -6,6 +6,8 @@ Singapore corporate records classify its primary activity as software and applic
 
 The company operates the [Issa Compass](../brands/issa-compass.md) visa assistance platform alongside Thailand's [Issa Systems Co., Ltd.](issa-systems-co-ltd.md).[^2]
 
+Issa Compass’s Terms of Service, updated November 24, 2026, identify Issara Platforms Pte. Ltd. as the contractual service provider. The Privacy Policy separately identifies it as the controller of customers’ digital visa files.[^13][^3]
+
 ## Control of Customer Immigration Records
 
 Issa Compass's Privacy Policy identifies **Issara Platforms as the controller of customers' digital visa files**, while Issa Systems handles in-person services and physical documents in Thailand.[^3]
