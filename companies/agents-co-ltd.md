@@ -12,6 +12,8 @@ The agency's own website also describes AGENTS CO., LTD. as its digital operatio
 
 In a [May 2026 Reddit discussion](../threads/2026-05-reddit-thailand-90-day-online-reporting.md), Thai Visa Centre acknowledged charging 375–500 baht for assisted immigration reporting through [90day.in.th](../domains/90day.in.th.md).[^6] A THNIC WHOIS record independently identifies AGENTS CO., LTD. as the registered holder of that domain.[^3]
 
+The paid early-submission service has its own published TDAC Terms & Conditions and Privacy Policy.[^24][^19] Those documents apply to the TDAC platform. The [company record for TVC. Visa Agent Co., Ltd.](tvc-visa-agent-co-ltd.md#unidentified-contracting-company) covers the separate question of who contracts with customers under the Thai Visa Centre trade name.
+
 ## Associated Domains
 
 A THNIC WHOIS record dated October 2, 2026 identifies AGENTS CO., LTD. as the registered domain-holder organization for [90day.in.th](../domains/90day.in.th.md).[^3]
