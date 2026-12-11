@@ -8,7 +8,7 @@ The company was registered in Bangkok's Chatuchak district. Its declared busines
 
 According to Creden Data's corporate records, TVC CO., LTD. was **dissolved on March 24, 2026**, less than six months after incorporation. Its liquidation was recorded as completed on **May 8, 2026**.[^2]
 
-The company's registration and closure occurred during a period when [Thai Visa Centre](../brands/thai-visa-centre.md) was expanding its network of immigration-related websites and digital services.
+Corporate records list a different registered address for TVC Co., Ltd. than the address shared by TVC. Visa Agent Co., Ltd. and Agents Co., Ltd.[^1][^3][^5] The [TVC entity comparison](../brands/tvc.md#registered-address-overlap-and-unresolved-relationships) explains what the records establish about the three companies.
 
 ## Relationship to Thai Visa Centre
 
@@ -24,3 +24,4 @@ Although the similar company names warrant examination, **the available records 
 [^2]: https://data.creden.co/company/general/0105568195331
 [^3]: https://www.dataforthai.com/company/0115563017485/
 [^4]: `https://tvc.co.th/scam`
+[^5]: https://www.dataforthai.com/company/0115562031107/ — AGENTS CO., LTD. corporate record.
