@@ -738,6 +738,10 @@ The agency's commercial response did not explain how its services interacted wit
 
 The available evidence does not establish that Thai Visa Centre circumvented government screening, improperly influenced immigration officers, or facilitated the admission of otherwise inadmissible travelers.
 
+## November 2025 Reddit Vote and Spam Report Allegations
+
+On November 12, 2025, an r/Thailand discussion alleged that visa agencies used coordinated downvotes, mass spam reports, and sockpuppet accounts to suppress criticism. Commenters singled out Thai Visa Centre, alleging that accounts posted favorable testimonials and defended the agency. Moderators from r/ThailandTourism said Reddit’s automated systems removed at least one disputed thread and explained that subreddit moderators cannot control voting. The [thread record](../threads/2025-11-12-reddit-visa-agent-manipulation.md) covers the customer complaints, the agency account’s response, and the original Reddit source.
+
 ## December 2025 Reddit Visa-Agent Recommendation Post
 
 On December 7, 2025, a Reddit post listed Thai Visa Centre and [Issa Compass](issa-compass.md) as legitimate agencies, linking both websites without giving a firsthand basis for the recommendations. A reply first said its Issa application was pending, then returned to report approval and say Issa had done well, offering little detail about the service. Jesse Nickles believes the recommendation and approval follow-up are almost certainly coordinated sockpuppet promotion intended to create the appearance of independent endorsements for both agencies. The [dedicated thread record](../threads/2025-12-07-reddit-visa-agent-recommendations.md) contains the detailed account.
