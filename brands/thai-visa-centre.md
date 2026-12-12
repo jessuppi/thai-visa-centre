@@ -764,6 +764,14 @@ On March 22, 2026, a discussion on Reddit's r/digitalnomad questioned Thai Visa 
 
 In another exchange, a commenter accused the agency of blocking them on LINE after questions about its Thailand Privilege Visa services. Thai Visa Centre disputed the complaint and warned that the accusations could constitute defamation. A separate commenter alleged that the agency had publicly disclosed their real name in a reply subsequently removed by Reddit moderators.[^16]
 
+Similar allegations emerged on March 29, 2026, in a Reddit discussion concerning Issa Compass's unusually rapid accumulation of positive online reviews and its promotion by Thai Visa Centre.
+
+The discussion was reposted on May 6 after its original submission was allegedly removed following coordinated spam reports by Thai Visa Centre-linked accounts.
+
+Jesse Nickles believes the promotional accounts appearing in these discussions belong to the same suspected sockpuppet network used to promote both agencies and discredit their critics.
+
+See the [dedicated thread record](../threads/2026-03-29-reddit-issa-compass-google-maps-reviews.md) for the archived discussions and associated allegations.
+
 ## June 2026 Review Award Uses Incorrect Corporate Credentials
 
 In June 2026, the privately operated website Thai Visa Reviews named Thai Visa Centre its **Agency of the Month**, presenting the business as an exceptional immigration-services provider.[^75]
