@@ -370,6 +370,26 @@ A longstanding Meta Stack Exchange discussion also supports preserving legitimat
 
 Although Stack Exchange permits moderators to take action against abusive accounts, JonathanReez's publicly announced policy of deleting suspected contributions regardless of their individual merit raises questions about how these moderation decisions were justified and whether valuable travel information was unnecessarily removed.
 
+## December 2026: Deleting a Visa Security Question Over Suspected Sockpuppetry
+
+In November 2026, a Travel Stack Exchange user asked whether publicly sharing a photograph of a Schengen visa on Reddit, with all information obscured except the visa number, could expose them to forgery or other forms of misuse.
+
+The question received an answer addressing the practical security implications of exposing a visa number, biometric verification, and the potential reversibility of improperly applied image blurring.
+
+Rory Alsop participated in closing the question as **opinion-based** before personally deleting it, according to a [preserved screenshot of the original discussion](https://i.sstatic.net/KnnQzEoG.png).
+
+On December 7, longtime contributor Franck Dernoncourt [publicly challenged the deletion](https://travel.meta.stackexchange.com/questions/9132/why-was-this-question-about-publicly-sharing-a-picture-of-a-visa-deleted-by-a-mo), questioning why moderator intervention was necessary when most questions closed as off-topic remain accessible.
+
+On December 8, Alsop [responded](https://travel.meta.stackexchange.com/questions/9132/why-was-this-question-about-publicly-sharing-a-picture-of-a-visa-deleted-by-a-mo#comment18428_9132) by directing Dernoncourt to an earlier comment identifying the author as a **“likely sock puppet for a troll”** associated with previous questions about passport damage and security.
+
+Dernoncourt [challenged that reasoning](https://travel.meta.stackexchange.com/questions/9132/why-was-this-question-about-publicly-sharing-a-picture-of-a-visa-deleted-by-a-mo#comment18429_9132), maintaining that the underlying question remained valid and proposing canonical questions addressing passport damage and visa security.
+
+**The formal closure reason concerned the question's supposedly subjective nature, while Alsop's subsequent public explanation focused on the suspected identity and behavior of its author.**
+
+Alsop provided no public evidence in the exchange substantiating the sockpuppet allegation or explaining why retaining the existing security advice would have been harmful.
+
+The incident illustrates how suspicions concerning an individual contributor can result in the removal of potentially useful immigration and travel security information, even when other experienced community members dispute the necessity of deletion.
+
 [^1]: https://travel.meta.stackexchange.com/questions/8887/are-these-two-questions-about-thailand-tdac-really-duplicates
 [^2]: https://meta.stackexchange.com/questions/217585/how-does-internal-linking-of-questions-impact-stack-exchange-seo
 [^3]: https://travel.meta.stackexchange.com/questions/9108/why-did-all-these-questions-get-deleted-this-week
