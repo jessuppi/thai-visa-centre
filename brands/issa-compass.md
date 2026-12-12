@@ -20,6 +20,37 @@ Passport copies, financial records, and other sensitive immigration documents ar
 
 The policy states that customer information is stored primarily in Singapore and accessed from both countries.[^2]
 
+## Incomplete Apple App Store Privacy Disclosures
+
+Apple's App Store identifies Singapore-based **Issara Platforms Pte. Ltd.** as the seller of the Issa Compass iOS application, which explicitly advertises document uploading and visa application management among its principal features.[^26]
+
+The application's developer-submitted privacy disclosures acknowledge collecting financial information, contact information, user identifiers, usage data, and diagnostic information. They also acknowledge that usage data may be used to track customers across applications and websites operated by other companies.[^26]
+
+However, **the published disclosures omit several categories of information central to the company's immigration services.**
+
+Issa Compass's own Privacy Policy, which expressly covers its iOS application, describes collecting passport pages, photographs, evidence of financial resources, and potentially medical records, criminal records, and information concerning applicants' dependents.[^2]
+
+| Information | Issa Compass Privacy Policy | Apple App Store Disclosure |
+|---|---|---|
+| Contact information | Disclosed | Disclosed |
+| Financial information | Disclosed | Disclosed |
+| Passport documents | Disclosed | Not specifically identified |
+| Photographs | Disclosed | Not listed |
+| Health records | Where required | Not listed |
+| Criminal records | Where required | Not specifically identified |
+
+Apple's developer guidelines require applications offering specific media-upload functionality to disclose the corresponding categories of information collected. Its general exemption for optional disclosures requires, among other conditions, that collection occur infrequently and outside the application's principal functionality.[^27]
+
+Document collection is a central advertised function of Issa Compass.
+
+The application therefore raises a significant disclosure question concerning how immigration documents are collected, transmitted, and retained through its mobile platform.
+
+Although the company's broader Privacy Policy covers multiple submission channels, its App Store disclosures do not explain which immigration documents are collected through the application itself and which are handled exclusively through other channels.
+
+**Customers evaluating the application through Apple's privacy disclosures could consequently receive an incomplete understanding of the sensitive personal information involved in using the service.**
+
+Apple expressly states that the developer's privacy representations have not been independently verified by Apple.[^26]
+
 ## November 2026 Money-Back Guarantee Restrictions
 
 Issa Compass prominently advertises its money-back guarantee as evidence of its reliability. Its security guide describes a **"Full refund guarantee"**, while promotional articles emphasize protection against unsuccessful visa applications.[^3][^4]
@@ -424,6 +455,10 @@ The available evidence does not establish that the individual contributors recei
 [^24]: https://asq.in.th/question/how-was-your-experience-with-dtv-approval-in-vientiane-laos-and-what-can-you-share-about-the-process — August 19, 2026.
 
 [^25]: https://asq.in.th/question/what-is-the-experience-like-applying-for-a-dtv-from-the-new-zealand-thai-embassy
+
+[^26]: [Apple App Store — Issa Compass](https://apps.apple.com/us/app/issa-compass/id6544788009)
+
+[^27]: [Apple Developer — App Privacy Details](https://developer.apple.com/app-store/app-privacy-details/)
 
 ## Additional Sources
 
