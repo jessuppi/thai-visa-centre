@@ -108,6 +108,28 @@ Alsop confirmed that he had voted to close the question, arguing that the electr
 
 The exchange is relevant to Alsop's later handling of Thailand-related visa questions. It documents his willingness to defend a closure even after the community reversed it, while openly discouraging contributors from seeking explanations for moderation decisions.
 
+## July–December 2024: Accusing a Space Exploration Contributor of Lying
+
+On July 21, 2024, a Space Exploration Stack Exchange contributor using the name **Miss Understands** [publicly challenged a question ban](https://space.meta.stackexchange.com/questions/3129/how-come-im-banned-for-asking-bad-questions-when-ive-never-asked-any-questions), claiming that her account displayed no previous questions or answers.
+
+Other participants explained that previously deleted questions were responsible for the apparent discrepancy.
+
+On July 27, moderator Rory Alsop publicly responded:
+
+> This is not a question asked in good faith.
+
+Alsop accused the contributor of lying about her posting history, criticized her behavior toward other participants, and emphasized that her earlier questions had received substantial community downvotes.
+
+One minute later, Alsop moved the comments into a separate chat room and warned against continuing the discussion beneath the question.
+
+On December 9, 2024, another contributor, **Bear**, opened a [separate Meta discussion](https://space.meta.stackexchange.com/questions/3177/temporary-suspension-for-violating-be-nice-miss-understands-and-expected-cond) questioning what conduct had ultimately resulted in Miss Understands receiving a temporary suspension.
+
+Bear identified Alsop as the possible moderator responsible for the suspension, citing a chat message while acknowledging uncertainty about the decision.
+
+Other contributors described repeated incidents of hostile behavior. One participant, Starship, reported personally submitting more than 50 flags against the user and periodically monitoring her network-wide activity for additional violations.
+
+The incident provides an earlier example of Alsop publicly questioning a contributor's honesty and good faith during a dispute over Stack Exchange moderation, outside his more extensively documented activities on Travel Stack Exchange.
+
 ## December 2024: Accusing a User of “Gaming Results”
 
 On December 29, 2024, Travel Stack Exchange contributor Franck Dernoncourt challenged the closure of his question about finding the locations of a city's tallest buildings. The question had been closed under rules prohibiting tasks normally performed by travel agents, despite asking how to locate buildings on a map rather than arrange an itinerary.[^66][^67]
