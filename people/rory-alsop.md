@@ -8,6 +8,20 @@ Nickles alleges that the censorship escalated throughout 2026, with dozens of us
 
 ## Alsop's Earlier Statements on Moderation
 
+### September 2011: Acknowledging Premature Closures and Moderation Mistakes
+
+During the September 2011 Information Security Stack Exchange moderator election, Rory Alsop was asked about the most difficult aspects of serving as a provisional moderator.[^77]
+
+Alsop acknowledged making mistakes early in his moderation career, including closing questions without initially realizing that his moderator vote took immediate effect and **“being a bit quick on following a flag.”**[^77]
+
+He also recalled two occasions when community members challenged his closure decisions in chat and had them reversed, describing the experience as embarrassing.
+
+Elsewhere in the same election discussion, Alsop advocated waiting for flags when uncertain, discussing questionable cases in chat, and recognizing that closed questions could subsequently be reopened, revised, or migrated.[^77]
+
+These statements establish that Alsop was personally familiar with the consequences of premature moderator intervention and the importance of community review more than a decade before his subsequent disputes over immigration-related content on Travel Stack Exchange.
+
+### 2018 Travel Stack Exchange Moderator Election
+
 During the 2018 Travel Stack Exchange moderator election, Rory Alsop described his moderation philosophy as assuming the best of contributors and treating them respectfully. He said moderators should be welcoming, discuss disagreements before taking action, and encourage useful edits rather than unnecessarily restricting contributors.[^39]
 
 Alsop also described guidance and warnings as steps to take before suspending users. When asked how he would handle disagreements between moderators, he emphasized discussing the reasons behind decisions and acknowledged that either moderator could be mistaken.[^39]
@@ -488,3 +502,4 @@ The incident illustrates how suspicions concerning an individual contributor can
 [^74]: https://travel.stackexchange.com/questions/184079/where-to-put-vibrator-when-transit-flight-goes-through-uae-and-dubai
 [^75]: https://travel.meta.stackexchange.com/questions/8201/why-was-this-question-about-early-check-in-closed-as-opinion-based
 [^76]: https://travel.stackexchange.com/questions/171357/whats-the-point-of-checking-in-several-days-before-a-flight
+[^77]: https://security.meta.stackexchange.com/questions/566/2011-moderator-election-town-hall-chat-digest/567
