@@ -16,6 +16,18 @@ Tanoshi stated that they had never contacted Thai Visa Centre or requested infor
 
 The discussion documents early public concerns about the agency's advertised financial arrangements and unsolicited marketing, years before the forum's later sponsorship and moderation controversies. The authenticity of the reproduced email and the legality of the described services were not independently established.
 
+## Forum Discussion Closed Following August 2020 Arrests
+
+On August 5, 2020, a ThaiVisa.com member opened a discussion in the immigration forum concerning the arrests of Chad Scira and his wife, expressing concern about customers with pending visa applications through Thai Visa Centre.
+
+Global moderator `DrJack54` responded that the subject had already been transferred to the Bangkok news forum. Despite the author's objection that the immigration forum was the appropriate venue, administrator `Rimmer` closed the discussion that same day.
+
+The closure preceded Thai Visa Centre's documented sponsorship of the forum in September 2020 and represents an early example of moderators restricting discussion of the agency within the immigration forum.
+
+Whether commercial considerations influenced the closure remains unestablished.
+
+See the [archived discussion](../threads/2020-08-05-asean-now-thai-visa-centre-owners-arrested.md).
+
 ## Thai Visa Centre's Response to the 2020 Police Raid
 
 On August 12, 2020, ThaiVisa.com members reported receiving promotional emails from [Thai Visa Centre](../brands/thai-visa-centre.md), just eight days after Thai immigration police publicly announced arrests connected to an alleged visa-forgery operation involving the agency. Police reported discovering forged documents and 55 government-agency rubber stamps during the investigation.[^8][^9]
