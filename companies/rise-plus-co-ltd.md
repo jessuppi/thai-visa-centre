@@ -11,15 +11,21 @@ An April 9, 2026 stock exchange disclosure identified the following ownership st
 | Shareholder | Shares | Ownership |
 | --- | ---: | ---: |
 | [Thai Nondestructive Testing PCL](thai-nondestructive-testing-pcl.md) | 700,000 | 70% |
-| Mingmongkhon Internationaltrading Co., Ltd. | 300,000 | 30% |
+| [Mingmongkhon Internationaltrading Co., Ltd.](mingmongkhon-internationaltrading-co-ltd.md) | 300,000 | 30% |
 
 The disclosure identified three directors:
 
 - [Thanun Satavuthi](../people/thanun-satavuthi.md) — Representative of TNDT.
-- Thiraphat Kaeokhiao.
+- [Thiraphat Kaeokhiao](../people/thiraphat-kaeokhiao.md).
 - [Jumphol Vatasunthonkul](../people/jumphol-vatasunthonkul.md) — Representative of TNDT.
 
 Mingmongkhon Internationaltrading is a Thai company incorporated in March 2015 under registration number 0725558000442, whose reported commercial activities include wholesale rice and rice-milling products.[^3]
+
+Thiraphat Kaeokhiao was among Rise Plus's original directors in August 2024 and subsequently acquired a nominal personal shareholding in RPX.
+
+Through its 30% ownership of Rise Plus, Mingmongkhon Internationaltrading holds calculated indirect economic interests of approximately 7.5% in Hashpay and 21% in HashX.
+
+This ownership structure extends the financial technology investment network beyond TNDT and its shareholders to include its agricultural trading partner.
 
 ## Expansion Into Financial Technology
 
