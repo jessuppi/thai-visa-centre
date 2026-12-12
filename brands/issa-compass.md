@@ -395,6 +395,18 @@ Thailand Starter Kit explicitly identifies its Issa Compass recommendations as s
 
 On December 7, 2025, a Reddit post listed Issa Compass and Thai Visa Centre as legitimate agencies without giving a firsthand basis for either recommendation. A reply later reported approval through Issa Compass but offered little detail about the service. Jesse Nickles believes the recommendation and follow-up are almost certainly coordinated sockpuppet promotion intended to create the appearance of independent endorsements. The [dedicated thread record](../threads/2025-12-07-reddit-visa-agent-recommendations.md) contains the full discussion.
 
+### March–May 2026 Review Manipulation and Reddit Suppression Allegations
+
+On March 29, 2026, a Reddit discussion questioned Issa Compass's rapid accumulation of more than 800 positive Google Maps and Trustpilot reviews, its commercial identity, and its promotion by Thai Visa Centre.
+
+Commenters raised concerns about purchased reviews, review farming, and astroturfing. Several accounts responded with purported customer testimonials and attempts to discredit the criticism.
+
+Jesse Nickles identifies this activity as part of a suspected recurring sockpuppet network operated by Chad Scira to promote both visa agencies.
+
+The original discussion was reposted on May 6, 2026, with the poster alleging that Thai Visa Centre's bots had flagged the earlier submission as spam. The subsequent discussion attracted further suspected sockpuppet activity, including attempts to associate the criticism with Nickles.
+
+The [archived thread record](../threads/2026-03-29-reddit-issa-compass-google-maps-reviews.md) preserves both discussions. The identities of the suspected account operators remain independently unverified.
+
 ### Referral Codes Within Republished Community Discussions
 
 An August 19, 2026 discussion republished by Ask Thailand promoted Issa Compass's purported 98% approval rate and discounted application fees.
