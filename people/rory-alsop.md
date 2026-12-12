@@ -196,6 +196,22 @@ At 17:12, Alsop edited the locked scam-warning question, replacing a link to ano
 
 At 17:23, Alsop warned Nickles that his activity was "skirting the wrong side" of Stack Exchange's spam rules and that he risked being blocked.[^5] The revision records show that Alsop removed legitimate links between related travel questions and an official government fraud warning while accusing their author of self-promotion and spam.
 
+### Earlier Stack Exchange Guidance on Internal Linking and Self-Promotion
+
+Alsop's characterization of internal links between related TDAC discussions as self-promotion contrasts with longstanding guidance published on Meta Stack Exchange.
+
+On May 19, 2015, contributors discussing whether users could legitimately reference their own previous answers distinguished relevant internal references from promotional spam.[^78]
+
+Multiple answers supported linking to related contributions when those references supplemented substantive answers, provided additional context, and did not merely duplicate an existing question.[^78]
+
+Travel Stack Exchange's own published guidance similarly emphasizes the relevance of supporting links and the disclosure of commercial affiliations.[^79]
+
+**The links Alsop removed connected discussions about Thailand's entry requirements, immigration procedures, and fraudulent TDAC websites within Stack Exchange itself.** They did not direct readers to Nickles's commercial websites, solicit purchases, or advertise paid immigration services.[^16][^17][^18][^24][^25]
+
+The distinction is particularly significant given that Alsop also removed an official Thai Immigration Bureau fraud warning during the same sequence of edits.[^17][^19]
+
+Although moderators retain discretion to remove redundant or irrelevant material, **the usefulness of an internal reference and whether its author is engaging in promotional spam are separate editorial questions.**
+
 ### June 17–18: Arrival Card Tag Request
 
 On June 17, 2025, Jesse Nickles proposed creating an `arrival-cards` tag on Travel Stack Exchange, explaining that digital arrival cards were becoming increasingly common worldwide and that related questions would benefit from a dedicated category.[^12]
@@ -503,3 +519,5 @@ The incident illustrates how suspicions concerning an individual contributor can
 [^75]: https://travel.meta.stackexchange.com/questions/8201/why-was-this-question-about-early-check-in-closed-as-opinion-based
 [^76]: https://travel.stackexchange.com/questions/171357/whats-the-point-of-checking-in-several-days-before-a-flight
 [^77]: https://security.meta.stackexchange.com/questions/566/2011-moderator-election-town-hall-chat-digest/567
+[^78]: https://meta.stackexchange.com/questions/256748/can-i-refer-to-my-other-answers-when-answering
+[^79]: https://travel.stackexchange.com/help/promotion
