@@ -6,7 +6,7 @@ The company historically specialized in industrial testing, inspection and safet
 
 ## Family Leadership and Corporate Governance
 
-TNDT maintains a longstanding family leadership structure, with four related individuals occupying senior executive and board positions.
+TNDT has a longstanding family leadership structure, with four related individuals occupying senior executive and board positions as documented in its 2025 annual report.
 
 The company's 2025 annual report discloses the following family relationships and individual shareholdings:[^5]
 
@@ -29,7 +29,11 @@ The shareholder register dated March 10, 2026, reproduced in TNDT's 2025 annual 
 
 The seven shareholders collectively held 305,638,240 shares, representing **17.65% of TNDT's outstanding shares**. The four executives' combined 17.1% interest forms part of this wider family shareholding.
 
-Suwat, Chomduen and Krirkkiat have served on TNDT's board since April 2007, preceding the company's public listing.
+Suwat, Chomduen and Krirkkiat joined TNDT's board in April 2007, preceding the company's public listing.
+
+On August 14, 2026, TNDT announced that Krirkkiat had resigned from the board effective August 15, 2026. Associate Professor Dr. Sanyalux Panwattanalikit was appointed to complete his remaining term.[^8]
+
+The change reduced the number of family members occupying board positions but does not establish any corresponding change in the family's shareholdings. The ownership figures above reflect the historical annual-report disclosures.
 
 Thanun assumed the position of chief executive officer in 2025, following more than a decade in the company's senior management. The annual report additionally identifies him as an investment committee member, acting chief strategy officer and acting chief technology officer.
 
@@ -125,3 +129,5 @@ These investments also connect TNDT to the wider commercial network associated w
 [^6]: https://www.irplus.in.th/Listed/TNDT/general_meeting/agm_20240710145354_T.pdf
 
 [^7]: https://www.tndt.co.th/en/aboutus/board-group/investment-committee/57/
+
+[^8]: https://www.settrade.com/th/news-and-articles/news/106348100?symbol=TNDT
