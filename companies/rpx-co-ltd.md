@@ -14,9 +14,9 @@ An April 9, 2026 stock exchange disclosure by [Thai Nondestructive Testing PCL](
 | --- | ---: | ---: |
 | [Rise Plus Co., Ltd.](rise-plus-co-ltd.md) | 49,998 | 99.996% |
 | [Thanun Satavuthi](../people/thanun-satavuthi.md) | 1 | 0.002% |
-| Thiraphat Kaeokhiao | 1 | 0.002% |
+| [Thiraphat Kaeokhiao](../people/thiraphat-kaeokhiao.md) | 1 | 0.002% |
 
-The disclosure identified [Jumphol Vatasunthonkul](../people/jumphol-vatasunthonkul.md) and Hansawat Khantyapirattakul as directors.
+The disclosure identified [Jumphol Vatasunthonkul](../people/jumphol-vatasunthonkul.md) and [Hansawat Khantyapirattakul](../people/hansawat-khantyapirattakul.md) as directors. TNDT classified Hansawat as a non-connected person for the purposes of its April 2026 disclosure.[^2]
 
 TNDT holds 70% of Rise Plus, establishing its indirect controlling interest in RPX.
 
