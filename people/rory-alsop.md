@@ -306,6 +306,22 @@ Stack Exchange's published moderator guidelines say moderators should be "patien
 
 Alsop's public accusation that a contributor reporting suspicious voting and flagging activity was lying stands in contrast to those expectations. Although Alsop claimed the contributor already knew why he had been suspended, he provided no explanation in the public discussion identifying what he believed was false.[^13]
 
+### Subsequent Removal of the Serial Downvoting Complaint
+
+By December 2026, Ryan Vasiya's February 1 complaint concerning coordinated downvoting of Thailand-related content had been removed from Travel Meta Stack Exchange. The original URL now displays a notice explicitly attributing its removal to moderation.[^13]
+
+The deleted discussion had documented several significant developments in the controversy:
+
+- Vasiya's account of Stack Exchange detecting and reversing serial downvotes.
+- Rory Alsop's public accusation that Borsos Vidor had lied about his suspension.
+- Stack Exchange staff moderator Frog's March 12 intervention marking the complaint `status-completed`.
+
+**The removal has eliminated public access to a central discussion documenting both the original allegations of voting abuse and the subsequent conduct of moderators and staff.**
+
+An earlier search-engine listing preserved the question's title, author, opening complaint, and completed status.[^81]
+
+The public removal notice does not identify who deleted the discussion, when it was deleted, or the specific moderation grounds.
+
 ## February 5–8: Dispute Over Visa Agents Near Bangkok Immigration
 
 On February 5, 2026, Travel Stack Exchange contributor Borsos Vidor challenged the closure of his question asking whether visa agents operating near Bangkok's Immigration Division 1 could legally arrange visa extensions without applicants appearing in person.[^26][^27]
@@ -534,3 +550,4 @@ The incident illustrates how suspicions concerning an individual contributor can
 [^78]: https://meta.stackexchange.com/questions/256748/can-i-refer-to-my-other-answers-when-answering
 [^79]: https://travel.stackexchange.com/help/promotion
 [^80]: https://meta.stackexchange.com/questions/125268/my-account-has-been-temporarily-suspended-what-does-that-mean
+[^81]: https://travel.meta.stackexchange.com/questions?tab=Trending — Earlier indexed listing for “Serial down-voting about topics involving Thailand (abuse)” by Ryan Vasiya, tagged `discussion` and `status-completed`. The live trending list changes over time.
