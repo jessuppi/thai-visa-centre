@@ -14,7 +14,7 @@ The identified questions covered:
 - Airline footwear restrictions.
 - International flights from Hua Hin Airport.
 
-A moderator explained that the moderation team and Stack Exchange administrators strongly suspected that the contributions originated from an individual engaged in persistent platform abuse.
+Moderator [JonathanReez](../moderators/jonathanreez.md), subsequently known as **MilkLife**, explained that the moderation team and Stack Exchange administrators strongly suspected that the contributions originated from an individual engaged in persistent platform abuse.
 
 The moderator characterized the resulting enforcement strategy as a **"scorched Earth" campaign**, rather than an individual assessment of each contribution's quality.
 
