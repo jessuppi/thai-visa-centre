@@ -27,6 +27,9 @@
 - Distinguish current website content from archived or historical versions, and identify the relevant observation or publication date.
 - Write clearly, professionally, and chronologically where useful. Avoid sensational wording, speculation, and repetitive disclaimers.
 - Correct inaccuracies when evidence warrants it, regardless of whether the correction strengthens or weakens an existing conclusion.
+- Prioritize substantive investigative progress, including new evidence, factual corrections, documented connections, chronology, and meaningful expansion of existing records.
+- Attribute investigative assessments clearly where necessary. Once the source and nature of an assessment are clear, avoid repeatedly restating attribution or qualifications unless needed to prevent misunderstanding.
+- Do not propose edits merely to add disclaimers, cross-references, introductory context, or stylistic refinements when the existing text is already accurate, understandable, and adequately supported.
 
 ## Repository Changes
 
