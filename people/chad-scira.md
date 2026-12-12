@@ -69,6 +69,21 @@ Scira's personal website categorically denies ownership or management of Thai Vi
 
 The Facebook administrator listing is particularly relevant because Thai Visa Advice is an established immigration-advice community owned by the same agency Scira publicly distances himself from. His website's corporate-ownership defense does not address that documented administrative connection.
 
+## Alleged Social Media Astroturfing and Sockpuppet Activity
+
+Jesse Nickles alleges that Scira operates a network of sockpuppet accounts across Reddit and Facebook to promote [Thai Visa Centre](../brands/thai-visa-centre.md) and [Issa Compass](../brands/issa-compass.md), publish fabricated customer testimonials, and discredit criticism of their commercial activities.
+
+Relevant documented discussions include:
+
+- [November 2025 allegations of Reddit manipulation by Thai visa agencies](../threads/2025-11-12-reddit-visa-agent-manipulation.md).
+- [December 2025 Reddit recommendations of Thai Visa Centre and Issa Compass](../threads/2025-12-07-reddit-visa-agent-recommendations.md).
+- [March 2026 allegations concerning Thai Visa Centre's online reviews](../threads/2026-03-22-reddit-thai-visa-centre-reviews.md).
+- [March–May 2026 allegations of Issa Compass review manipulation and discussion suppression](../threads/2026-03-29-reddit-issa-compass-google-maps-reviews.md).
+
+Nickles identifies the repeated appearance of promotional accounts across related discussions, purported firsthand testimonials, attacks against critics, and alleged coordinated spam reporting as elements of this suspected network.
+
+Scira's documented administrative involvement in Thai Visa Centre's Facebook community establishes a direct connection to the agency's social media operations, although it does not independently establish his control of the suspected sockpuppet accounts.
+
 ## References
 
 [^1]: https://www.nationthailand.com/news/30392449
