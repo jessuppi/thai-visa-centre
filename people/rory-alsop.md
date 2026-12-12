@@ -384,11 +384,23 @@ The public record does not establish whether Scira's complaint directly triggere
 
 ### Public Records of the 100-Year Suspensions
 
-Stack Exchange's public account records confirm that several contributors involved in the Thailand moderation disputes received exceptionally long suspensions. The profiles of Ryan Vasiya, Borsos Vidor, Chris, ZMF, and Jesse Nickles all show suspension end dates of February 16, 2126, with expiration times clustered between 13:53 and 17:07.[^40][^41][^42][^43][^44]
+Stack Exchange's public profiles list the following suspension expiration dates and times for five contributors involved in the Thailand moderation disputes.
 
-Stack Exchange staff moderator Frog was also involved. On March 12, 2026, Frog edited Ryan Vasiya's complaint about serial downvoting of Thailand-related content and marked the discussion `status-completed`.[^13] The intervention coincided with the enforcement action affecting multiple accounts that had participated in discussions about Thailand.
+| Account | Expiration date | Time |
+|---|---|---|
+| Borsos Vidor[^41] | February 16, 2126 | 13:53 |
+| ZMF[^43] | February 16, 2126 | 13:53 |
+| Chris[^42] | February 16, 2126 | 14:12 |
+| Ryan Vasiya[^40] | February 16, 2126 | 15:27 |
+| Jesse Nickles[^44] | February 16, 2126 | 17:07 |
 
-Stack Exchange's published guidance states that ordinary site moderators cannot issue suspensions longer than 365 days. Network-wide suspensions and longer penalties require staff intervention.[^45]
+**March 12, 2026, is exactly 36,500 days before February 16, 2126.** That interval equals 100 years calculated at 365 days per year, without adding leap days.
+
+Borsos Vidor and ZMF share the same expiration time down to the minute. The other three suspensions expire within the following three hours and fourteen minutes. If all five accounts received identical 36,500-day terms, their suspensions began between 13:53 and 17:07 on March 12, 2026.
+
+That day, Stack Exchange staff moderator Frog edited Ryan Vasiya's complaint about serial downvoting of Thailand-related content and marked the discussion `status-completed`.[^13] Stack Exchange's published guidance limits ordinary site moderators to suspensions of 365 days. Only employees can impose network-wide suspensions, which can exceed that limit.[^45][^80]
+
+The timing is consistent with a common enforcement operation coinciding with Frog's intervention. The public records do not establish who initiated the investigation or whether staff applied the penalties manually or automatically.
 
 Nickles alleges that Rory Alsop helped direct the investigation toward users discussing Thailand-related scams, with Frog and other Stack Exchange staff involved in the resulting enforcement. The public records confirm Frog's intervention and the unusually severe suspensions, although they do not identify which staff member issued each penalty or what evidence was used.
 
@@ -521,3 +533,4 @@ The incident illustrates how suspicions concerning an individual contributor can
 [^77]: https://security.meta.stackexchange.com/questions/566/2011-moderator-election-town-hall-chat-digest/567
 [^78]: https://meta.stackexchange.com/questions/256748/can-i-refer-to-my-other-answers-when-answering
 [^79]: https://travel.stackexchange.com/help/promotion
+[^80]: https://meta.stackexchange.com/questions/125268/my-account-has-been-temporarily-suspended-what-does-that-mean
