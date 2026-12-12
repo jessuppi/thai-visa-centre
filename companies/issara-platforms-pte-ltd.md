@@ -77,6 +77,32 @@ However, Sections 4 and 5 of its Privacy Policy describe external contractor acc
 
 The security assurances therefore present a narrower description of customer-data handling than the company's legal disclosures.
 
+### AI Processing of Sensitive Immigration Documents
+
+Issa Compass advertises an AI-powered verification engine that examines customer applications against official immigration requirements, embassy-specific conditions, and unpublished processing practices.[^16]
+
+Its Privacy Policy, effective August 23, 2026, explicitly acknowledges using automated tools to examine uploaded documents. These documents may include passport pages, photographs, financial statements, medical records, criminal records, and information concerning applicants' dependents.[^3]
+
+The company's security page separately assures customers that documents are handled exclusively within its application and never by third-party agents.[^4]
+
+**However, the company's published disclosures leave significant questions unanswered about the infrastructure processing these documents.**
+
+Neither its Privacy Policy nor its public explanation of the AI verification engine identifies:
+
+- The underlying AI models or external AI providers, if any.
+- Whether identity documents and financial records are transmitted to external AI services.
+- Whether personal identifiers are removed before automated analysis.
+- Whether uploaded documents or extracted information are retained for AI model training or evaluation.
+- Whether applicants can obtain document verification without automated processing.
+
+The distinction between third-party immigration agents and third-party technology providers is particularly important. Issa Compass acknowledges sharing customer information with external service providers and processing some information outside Singapore and Thailand.[^3]
+
+Its assurance concerning third-party agents therefore does not establish that sensitive immigration documents remain exclusively within infrastructure controlled by Issara Platforms.
+
+The company also states that a human remains accountable for immigration filings. Human oversight of the resulting application, however, does not resolve questions concerning the preceding automated processing, transmission, or retention of customer information.
+
+**Customers are asked to entrust highly sensitive identity and financial documents to an AI verification system whose underlying processing arrangements remain largely undisclosed.**
+
 ### Commercial Reuse of Immigration Application Data
 
 In an article published April 14, 2026, and updated October 17, immigration consultant Kat Hewett describes how completed customer applications contribute information to Issa Compass's proprietary immigration requirements database.[^16]
