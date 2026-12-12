@@ -20,6 +20,20 @@
 - Treat the README as the repository-wide index. In narrative files, add cross-links only when they clarify a specific relationship or lead to the fuller account; don’t add link lists just to surface other related files.
 - Keep distinct entities and similar names separate unless evidence establishes they are the same or formally related. In particular, do not conflate **Thai Visa Centre** with **Thai Visa Center**.
 
+## Investigative and Editorial Priorities
+
+When reviewing the repository or proposing improvements, consider the following opportunities:
+
+- Expand existing records with additional evidence, historical context, documented connections, and relevant investigative findings.
+- Discover and evaluate new sources, including primary records, independent reporting, archived material, and relevant public discussions.
+- Create new files when a subject warrants independent treatment under the repository’s existing structure.
+- Revise, correct, or update existing information when warranted by evidence or improved understanding.
+- Consolidate fragmented information where appropriate so the file dedicated to a subject contains its most comprehensive account, while other files retain relevant context and link to that account where useful.
+- Improve clarity and brevity without sacrificing substantive information, investigative reasoning, important qualifications, or supporting citations. Avoid unnecessary repetition, particularly within the same file.
+- Identify unresolved questions, contradictions, missing evidence, and promising leads for further investigation.
+
+Prioritize meaningful investigative and editorial improvements over cosmetic changes. Exercise judgment based on the material available rather than treating these opportunities as a checklist. Do not propose changes solely for the sake of making changes.
+
 ## Research and Writing
 
 - Check existing files and references before creating a new record or repeating research.
@@ -27,7 +41,6 @@
 - Distinguish current website content from archived or historical versions, and identify the relevant observation or publication date.
 - Write clearly, professionally, and chronologically where useful. Avoid sensational wording, speculation, and repetitive disclaimers.
 - Correct inaccuracies when evidence warrants it, regardless of whether the correction strengthens or weakens an existing conclusion.
-- Prioritize substantive investigative progress, including new evidence, factual corrections, documented connections, chronology, and meaningful expansion of existing records.
 - Attribute investigative assessments clearly where necessary. Once the source and nature of an assessment are clear, avoid repeatedly restating attribution or qualifications unless needed to prevent misunderstanding.
 - Do not propose edits merely to add disclaimers, cross-references, introductory context, or stylistic refinements when the existing text is already accurate, understandable, and adequately supported.
 
