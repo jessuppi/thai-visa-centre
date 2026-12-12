@@ -26,6 +26,26 @@ However, he explicitly permitted established contributors to recreate the delete
 
 The policy extended beyond removing individual advertisements, abusive statements, or demonstrably inaccurate information. It expressly prioritized preventing a suspected contributor's participation over evaluating the usefulness of each submission.
 
+## July 2026: Republishing Deleted Thai Immigration Content
+
+On July 25, 2026, JonathanReez published a question titled [Does THIM (official app for Thai immigration) work well at the moment?](https://travel.stackexchange.com/questions/204198/does-thim-official-app-for-thai-immigration-work-well-at-the-moment), concerning the functionality and security of Thailand's official immigration application.
+
+In a comment beneath his own question, JonathanReez acknowledged that he had:
+
+> Merged the (useful) answers from an older (now admin-deleted) question on the same topic.
+
+He subsequently cited this replacement question in the July 2026 mass deletion discussion, explaining that he had recreated and substantially edited material originally posted by a different suspected spammer.[^3]
+
+**The original contributor's question was removed, while substantially similar subject matter was republished under the moderator's own account, retaining useful answers from the deleted discussion.**
+
+## August 2026: Replacement of the Hua Hin Airport Question
+
+On August 10, 2026, Franck Dernoncourt published a [replacement question](https://travel.stackexchange.com/questions/204388/are-there-any-international-commercial-flights-operating-out-of-hua-hin-airport) concerning international commercial flights operating from Thailand's Hua Hin Airport.
+
+Dernoncourt explicitly identified his contribution as a rephrased version of another person's question, referencing the earlier moderation discussion.[^3] The [original question URL](https://travel.stackexchange.com/questions/204134/does-the-hua-hin-airport-have-any-international-flights/) now redirects to Dernoncourt's replacement.
+
+These two examples demonstrate that the proposed practice of deleting and recreating useful contributions was implemented in multiple Thailand-related discussions, including by JonathanReez himself.
+
 ## References
 
 [^1]: [Historical JonathanReez profile](https://travel.stackexchange.com/users/9009/jonathanreez)
