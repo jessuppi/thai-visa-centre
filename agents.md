@@ -3,6 +3,7 @@
 ## Investigation and Evidence
 
 - Focus on the Thai Visa Centre and Issa Compass investigations. Document adjacent immigration, identity, payment, or corporate networks when reliable evidence establishes a material connection to those investigations.
+- Keep the investigation centered on Thai Visa Centre, Issa Compass, and their associated networks. Broader investigations into unrelated TDAC intermediaries and suspected TDAC scams belong in the separate `jessuppi/tdac-scams` repository. Document third-party services here when they materially illuminate the conduct, relationships, commercial interests, or activities of the subjects under investigation.
 - Prioritize official records and primary sources; distinguish them from independent reporting, archived material, forum posts, customer accounts, and search-result excerpts.
 - Verify that cited sources support the specific claims attributed to them. Trace repeated claims to their original source where possible, and do not mistake multiple publications repeating the same underlying account for independent corroboration.
 - Separate verified facts, attributed claims, allegations, and investigative conclusions. Do not present an allegation or inference as an established finding.
