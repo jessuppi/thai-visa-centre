@@ -5,6 +5,7 @@
 - Focus on the Thai Visa Centre and Issa Compass investigations. Document adjacent immigration, identity, payment, or corporate networks when reliable evidence establishes a material connection to those investigations.
 - Prioritize official records and primary sources; distinguish them from independent reporting, archived material, forum posts, customer accounts, and search-result excerpts.
 - Separate verified facts, attributed claims, allegations, and investigative conclusions. Do not present an allegation or inference as an established finding.
+- Actively examine patterns, inconsistencies, timelines, relationships, and cumulative evidence. Draw reasonable investigative conclusions where supported, explaining the underlying reasoning and distinguishing conclusions from independently verified facts.
 - Do not infer common ownership, control, or coordination from shared branding, website design, contacts, or commercial practices alone.
 - Distinguish legal company names and registered ownership from brands, trade names, domains, and operational relationships.
 - Keep relevant uncertainties and denials with the claims they qualify. Record dates and historical context where available.
@@ -26,11 +27,13 @@ When reviewing the repository or proposing improvements, consider the following 
 
 - Expand existing records with additional evidence, historical context, documented connections, and relevant investigative findings.
 - Discover and evaluate new sources, including primary records, independent reporting, archived material, and relevant public discussions.
+- Follow relevant leads beyond existing citations. Examine original source material, historical versions, alternative names, related entities, and independently corroborating evidence where available.
 - Create new files when a subject warrants independent treatment under the repository’s existing structure.
 - Revise, correct, or update existing information when warranted by evidence or improved understanding.
 - Consolidate fragmented information where appropriate so the file dedicated to a subject contains its most comprehensive account, while other files retain relevant context and link to that account where useful.
 - Improve clarity and brevity without sacrificing substantive information, investigative reasoning, important qualifications, or supporting citations. Avoid unnecessary repetition, particularly within the same file.
 - Identify unresolved questions, contradictions, missing evidence, and promising leads for further investigation.
+- When proposing improvements, identify the specific files involved, explain the substantive benefit, and provide concrete proposed changes where practical. Group related improvements into meaningful batches and prioritize opportunities with the greatest investigative value.
 
 Prioritize meaningful investigative and editorial improvements over cosmetic changes. Exercise judgment based on the material available rather than treating these opportunities as a checklist. Do not propose changes solely for the sake of making changes.
 
@@ -40,6 +43,7 @@ Prioritize meaningful investigative and editorial improvements over cosmetic cha
 - Reuse existing references when appropriate; avoid duplicate footnotes, but do not discard a citation that supports a fact retained in a file.
 - Distinguish current website content from archived or historical versions, and identify the relevant observation or publication date.
 - Write clearly, professionally, and chronologically where useful. Avoid sensational wording, speculation, and repetitive disclaimers.
+- Preserve the repository’s investigative character and substantive assessments. Do not dilute supported findings, remove relevant criticism, or introduce artificial balance merely to achieve a more neutral tone.
 - Correct inaccuracies when evidence warrants it, regardless of whether the correction strengthens or weakens an existing conclusion.
 - Attribute investigative assessments clearly where necessary. Once the source and nature of an assessment are clear, avoid repeatedly restating attribution or qualifications unless needed to prevent misunderstanding.
 - Do not propose edits merely to add disclaimers, cross-references, introductory context, or stylistic refinements when the existing text is already accurate, understandable, and adequately supported.
