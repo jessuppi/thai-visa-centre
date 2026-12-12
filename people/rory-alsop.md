@@ -458,7 +458,7 @@ Travel Stack Exchange has therefore allowed questions involving local laws and r
 
 On July 21, 2026, Travel Stack Exchange contributor Franck Dernoncourt questioned why several useful travel questions had been deleted, including discussions about Thailand's Destination Thailand Visa (DTV), Hua Hin Airport, and travel to Vietnam.[^3]
 
-Moderator **JonathanReez** responded that moderators and Stack Exchange administrators suspected the content originated from a particular individual's alleged sockpuppet accounts. He stated that they would "rather just nuke their content from orbit" than evaluate individual posts for accuracy or usefulness, describing the approach as a "scorched Earth" campaign with "no ifs, no buts."
+Moderator [JonathanReez](../moderators/jonathanreez.md), subsequently known as **MilkLife**, responded that moderators and Stack Exchange administrators suspected the content originated from a particular individual's alleged sockpuppet accounts. He stated that they would "rather just nuke their content from orbit" than evaluate individual posts for accuracy or usefulness, describing the approach as a "scorched Earth" campaign with "no ifs, no buts."
 
 When community members suggested preserving valuable questions and answers, JonathanReez rejected the proposal, insisting that suspected contributions would be removed regardless of their content. He suggested that other users could recreate deleted questions instead.
 
