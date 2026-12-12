@@ -334,6 +334,24 @@ Vidor questioned why the justification had shifted between being opinion-based, 
 
 On February 8, fellow moderator Willeke advised Vidor to stop asking questions about Thai visas and visa agents, suggesting that his posts were intended to influence search engines rather than obtain answers. The accusation echoed the SEO manipulation allegations Alsop had made against Nickles in June 2025, despite the questions concerning different aspects of Thailand's immigration system.[^26]
 
+### Subsequent Removal of the Visa Agent Moderation Discussion
+
+By December 2026, Borsos Vidor's [original Meta discussion](https://travel.meta.stackexchange.com/questions/9006/is-it-legal-for-visa-agents-to-extend-your-visa-in-thailand) challenging the closure of his question about Thai visa agents had also been removed.[^26]
+
+The original URL explicitly attributes the removal to moderation.
+
+The discussion had contained several significant exchanges:
+
+- Alsop's warning that he would reclose the question if Vidor continued asking specifically about the activities of visa agents near Bangkok Immigration.
+- Willeke's accusation that Vidor was attempting to influence search engines.
+- Alsop's subsequent explanation that abrupt voting reversals could indicate the detection of voting rings.
+
+**The removal eliminated public access to both the original moderation challenge and the moderators' explanations of their own decisions.**
+
+Together with the removal of Ryan Vasiya's serial-downvoting complaint and his discussion concerning fraudulent cannabis paperwork, this establishes that at least three separate Thailand-related Meta discussions documented in this investigation were subsequently removed.[^13][^26][^33]
+
+The removal notices do not identify the responsible moderators or establish whether the deletions were coordinated.
+
 ## February 2026: Reopening Closed Questions
 
 On February 13, 2026, Rory Alsop responded to a Travel Stack Exchange discussion about whether community members should help improve and reopen closed questions. He acknowledged that users might rescue a post containing a "good core question," but added that if its author had ignored site guidance or was "rude in comments," the "likelihood drops to near zero."[^20]
