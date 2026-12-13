@@ -26,7 +26,7 @@ During the 2018 Travel Stack Exchange moderator election, Rory Alsop described h
 
 Alsop also described guidance and warnings as steps to take before suspending users. When asked how he would handle disagreements between moderators, he emphasized discussing the reasons behind decisions and acknowledged that either moderator could be mistaken.[^39]
 
-Those statements contrast with his later treatment of Thailand-related discussions. In June 2025, he removed links between related questions and an official Thai Immigration Bureau fraud warning while accusing Nickles of self-promotion.[^16][^17][^18] In February 2026, he publicly accused Borsos Vidor of lying about his suspension without explaining which statements he considered false.[^13]
+Those statements contrast with his later treatment of Thailand-related discussions. In June 2025, he removed or replaced ten internal hyperlinks across five Thailand immigration posts in under five minutes while accusing Nickles of self-promotion.[^16][^17][^18][^24][^25] In February 2026, he publicly accused Borsos Vidor of lying about his suspension without explaining which statements he considered false.[^13]
 
 ## Cybersecurity Background and Abuse Investigations
 
@@ -182,9 +182,9 @@ The accusation was particularly questionable given that a longstanding Meta disc
 
 On June 15, 2025, at 16:56 UTC, moderator Willeke locked Jesse Nickles's question about avoiding Thailand TDAC scams, marking it as a "content dispute." The question had previously appeared on Stack Exchange's Hot Network Questions list. Although the warning remained publicly visible, the lock prevented further answers and interaction.[^16]
 
-Between 17:09 and 17:13 UTC, Rory Alsop edited five of Nickles's TDAC posts in five consecutive minutes. At 17:09, he removed links to related Travel Stack Exchange questions and an embedded image from an answer about TDAC pricing, describing the changes as "Removed unneeded self-promoting links."[^17]
+Between 17:09 and 17:13 UTC, Rory Alsop removed or replaced ten internal hyperlinks across five of Nickles's TDAC posts.[^16][^17][^18][^24][^25] At 17:09, he removed three internal links from an answer about TDAC pricing, describing the changes as "Removed unneeded self-promoting links."[^17]
 
-The removed image was an official public warning from Thailand's Immigration Bureau, advising travelers to avoid fraudulent TDAC websites, protect their personal information, and use the government's free registration service. It was a government anti-fraud announcement, not advertising or self-promotion by Nickles.[^19]
+Alsop replaced a link to a Travel Stack Exchange discussion identifying Thailand's official TDAC website with a direct government URL. He removed two additional hyperlinks concerning registration instructions and the distinction between Thailand's TDAC and ETA programs. He also removed bold formatting from Nickles's recommendation to use the official government website.[^19][^82]
 
 At 17:10, Alsop edited Nickles's answer explaining that Thailand had no official TDAC mobile app. He removed a link to another Travel Stack Exchange question about completing the TDAC form, replacing it with a link to the government's official website.[^24]
 
@@ -194,7 +194,7 @@ These were not links to Nickles's own websites or commercial services. They poin
 
 At 17:12, Alsop edited the locked scam-warning question, replacing a link to another TDAC discussion with a direct link to Thailand's official immigration website. One minute later, he removed two more links to related Travel Stack Exchange questions from the warning's highest-scoring answer, again labeling the changes "removal of unnecessary self promotion."[^16][^18]
 
-At 17:23, Alsop warned Nickles that his activity was "skirting the wrong side" of Stack Exchange's spam rules and that he risked being blocked.[^5] The revision records show that Alsop removed legitimate links between related travel questions and an official government fraud warning while accusing their author of self-promotion and spam.
+At 17:23, ten minutes after completing the fifth edit, Alsop warned Nickles that his activity was "skirting the wrong side" of Stack Exchange's spam rules and that he risked being blocked.[^5] All ten hyperlinks removed or replaced during the preceding edits directed readers to other Travel Stack Exchange questions.[^16][^17][^18][^24][^25]
 
 ### Earlier Stack Exchange Guidance on Internal Linking and Self-Promotion
 
@@ -208,7 +208,7 @@ Travel Stack Exchange's own published guidance similarly emphasizes the relevanc
 
 **The links Alsop removed connected discussions about Thailand's entry requirements, immigration procedures, and fraudulent TDAC websites within Stack Exchange itself.** They did not direct readers to Nickles's commercial websites, solicit purchases, or advertise paid immigration services.[^16][^17][^18][^24][^25]
 
-The distinction is particularly significant given that Alsop also removed an official Thai Immigration Bureau fraud warning during the same sequence of edits.[^17][^19]
+Among the hyperlinks Alsop removed was one labeled "official TDAC website," which directed travelers to a separate Travel Stack Exchange discussion identifying Thailand's legitimate immigration portal.[^18] None of the ten internal hyperlinks directed readers to Nickles's personal websites, commercial services, or advertising.[^16][^17][^18][^24][^25]
 
 Although moderators retain discretion to remove redundant or irrelevant material, **the usefulness of an internal reference and whether its author is engaging in promotional spam are separate editorial questions.**
 
@@ -506,7 +506,7 @@ The incident illustrates how suspicions concerning an individual contributor can
 [^16]: https://travel.stackexchange.com/posts/198663/revisions
 [^17]: https://travel.stackexchange.com/posts/198997/revisions
 [^18]: https://travel.stackexchange.com/posts/198664/revisions
-[^19]: https://i.sstatic.net/gYEFsrHI.jpg
+[^19]: https://travel.stackexchange.com/revisions/14699be7-ba52-4d15-b0cc-8e172090a2fd/view-source
 [^20]: https://travel.meta.stackexchange.com/questions/9012/to-what-extent-do-we-proactively-edit-and-improve-others-closed-posts-without
 [^21]: https://travel.stackexchange.com/help/closed-questions
 [^22]: https://meta.stackexchange.com/help/site-moderators
@@ -569,3 +569,4 @@ The incident illustrates how suspicions concerning an individual contributor can
 [^79]: https://travel.stackexchange.com/help/promotion
 [^80]: https://meta.stackexchange.com/questions/125268/my-account-has-been-temporarily-suspended-what-does-that-mean
 [^81]: https://travel.meta.stackexchange.com/questions?tab=Trending — Earlier indexed listing for “Serial down-voting about topics involving Thailand (abuse)” by Ryan Vasiya, tagged `discussion` and `status-completed`. The live trending list changes over time.
+[^82]: https://travel.stackexchange.com/revisions/b29ca6b8-2a0d-4ce0-a2bb-f71cde95d1ea/view-source
