@@ -1,10 +1,12 @@
-# Extend O visa
+# Extend O visa (unverified research lead)
 
-- **Date:** December 14, 2020
-- **Platform:** Reddit (r/Thailand)
-- **Source:** https://www.reddit.com/r/Thailand/comments/kd0117/
+- **Date:** December 14, 2020 (unverified)
+- **Platform:** Reddit (r/Thailand; unverified)
+- **Source:** Parent submission not identified; previously recorded URL is unverified.
 
 ## Summary
+
+**Verification pending:** The original submission and its comments could not be retrieved. The previously recorded Reddit URL may identify the wrong record. The title, date, and summary below are retained solely as provisional research notes, not as verified evidence. Do not index this record until its parent submission and contents are confirmed.
 
 A Reddit discussion concerning the extension of a Non-Immigrant O visa attracted recommendations for commercial visa agencies.
 
@@ -18,4 +20,4 @@ Published approximately four months after the arrests, the discussion illustrate
 
 ## References
 
-1. https://www.reddit.com/r/Thailand/comments/kd0117/
+1. https://www.reddit.com/r/Thailand/comments/kd0117/ — Previously recorded URL; not verified as the parent thread.
