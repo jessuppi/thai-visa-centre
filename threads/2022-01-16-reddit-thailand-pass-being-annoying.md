@@ -2,7 +2,7 @@
 
 - **Date:** January 16, 2022
 - **Platform:** Reddit (r/ThailandTourism)
-- **Source:** https://www.reddit.com/r/ThailandTourism/comments/s5a5hh/
+- **Source:** https://www.reddit.com/r/ThailandTourism/comments/s5a5hh/thailand_pass_being_annoying/
 
 ## Summary
 
@@ -18,4 +18,4 @@ The purported connections with government personnel remain unverified, and the d
 
 ## References
 
-1. https://www.reddit.com/r/ThailandTourism/comments/s5a5hh/
+1. https://www.reddit.com/r/ThailandTourism/comments/s5a5hh/thailand_pass_being_annoying/
