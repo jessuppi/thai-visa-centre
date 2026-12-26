@@ -36,6 +36,14 @@ Both articles also direct readers toward the website's unnamed commercial partne
 
 This raises the possibility that the website functions partly as a reputation-management and SEO marketing vehicle for Thai Visa Centre, although common ownership or editorial control has not yet been independently established.
 
+## Selective Treatment of TDAC Operations
+
+The website's Thai Visa Centre review characterizes the agency's involvement in controversial commercial TDAC websites primarily through allegations published on TripAdvisor, Hucksters.net and other discussion platforms.[^3]
+
+However, in a [May 2025 ASEAN NOW discussion](../threads/2025-05-01-asean-now-fake-tdac-emerges.md), Thai Visa Centre publicly acknowledged operating [`tdac.in.th`](tdac.in.th.md) and announced an $8 early-submission service. The discussion also identifies both `tdac.in.th` and [`tdac.agents.co.th`](tdac.agents.co.th.md) as operations of [AGENTS CO., LTD.](../companies/agents-co-ltd.md).[^17]
+
+The review fails to distinguish adequately between allegations of misconduct and the documented operational relationships acknowledged by the businesses themselves.
+
 ## Contradictory Commercial Disclosures
 
 The website's editorial standards, dated May 22, 2026, explicitly deny receiving referral commissions or other payments from visa agencies.[^5]
@@ -88,3 +96,4 @@ This misleading distinction is particularly relevant given Thai Visa Centre's ex
 [^14]: `https://www.thai-visa-services.com/agency-reviews`
 [^15]: `https://www.thai-visa-services.com/agency-reviews/thailand-visa-agent-scams-2026`
 [^16]: `https://www.thnic.co.th/doc/policy/3LD-RegisGuides-Final-May2563-EN.pdf`
+[^17]: `https://aseannow.com/topic/1359413-fake-tdac-website-emerges-as-new-system-debuts-in-thailand/`
