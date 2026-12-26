@@ -96,6 +96,22 @@ A registered `.in.th` domain therefore does not establish the existence of a reg
 
 This misleading distinction is particularly relevant given Thai Visa Centre's extensive network of `.in.th` websites, including [`tdac.in.th`](tdac.in.th.md), [`dtv.in.th`](dtv.in.th.md), and [`90day.in.th`](90day.in.th.md), all of which may benefit from the perception of commercial legitimacy promoted by the guide.
 
+## Technical Infrastructure and ConnectEra
+
+An examination of the website's publicly accessible HTML on December 27, 2026, identified the following technical identifiers:
+
+- Google AdSense publisher ID: `ca-pub-7468064865649936`
+- Analytics script: `https://a.connecteraco.com/na`
+- Vercel Analytics and Speed Insights
+
+The analytics hostname belongs to ConnectEra, a commercial business specializing in website acquisition, search-engine optimization, advertising monetization and lead generation.[^18][^19]
+
+The same AdSense publisher ID has also been reported on `licensereciprocity.com`, an unrelated professional licensing information website.[^20]
+
+These findings establish a technical connection with ConnectEra's analytics infrastructure and suggest that Thai Visa Services may form part of a broader portfolio of monetized informational websites.
+
+Whether ConnectEra owns the website, operates it for a client, or has a commercial arrangement with Thai Visa Centre remains unresolved.
+
 ## References
 
 [^1]: `https://www.thai-visa-services.com/`
@@ -115,3 +131,6 @@ This misleading distinction is particularly relevant given Thai Visa Centre's ex
 [^15]: `https://www.thai-visa-services.com/agency-reviews/thailand-visa-agent-scams-2026`
 [^16]: `https://www.thnic.co.th/doc/policy/3LD-RegisGuides-Final-May2563-EN.pdf`
 [^17]: `https://aseannow.com/topic/1359413-fake-tdac-website-emerges-as-new-system-debuts-in-thailand/`
+[^18]: `https://connecteraco.com/`
+[^19]: `https://connecteraco.com/privacy`
+[^20]: `https://licensereciprocity.com.cutestat.com/`
