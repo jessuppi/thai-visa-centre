@@ -40,6 +40,12 @@ However, its terms of use, updated December 4, 2026, acknowledge that the websit
 
 Its privacy policy further confirms that prospective customers' contact details and immigration enquiries are forwarded to a single partner agency in Thailand, whose identity is not disclosed in the policy.[^7]
 
+The website's commercial services page advertises retirement visa renewals, DTV applications, Thailand Privilege memberships, work permits, visa extensions, TM30 filings and overstay assistance.[^13]
+
+Despite describing these services as being fulfilled by a partner agency, much of the marketing uses first-person language, presenting Thai Visa Services itself as the service provider.
+
+The page also advertises first-attempt DTV approval, contrasting with its own terms of use, which acknowledge that visa agencies cannot guarantee approval by Thai authorities.[^6]
+
 **These contradictory disclosures undermine the website's presentation of its agency reviews as commercially independent.**
 
 Identifying the website's operator and the recipient of its customer referrals remains a priority for establishing whether it forms part of the broader Thai Visa Centre marketing network.
@@ -58,3 +64,4 @@ Identifying the website's operator and the recipient of its customer referrals r
 [^10]: `https://www.hitkub.com/post/hua-hin-30-day-visa-free-cut-dtv-staying-longer-guide-2026`
 [^11]: `https://www.properties-away.com/visa-extension-koh-samui-immigration/`
 [^12]: `https://www.igrow.co/insights/posts/2026-09-02-which-thai-visa-lets-you-run-your-own-business/`
+[^13]: `https://www.thai-visa-services.com/services`
