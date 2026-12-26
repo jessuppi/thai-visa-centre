@@ -1,8 +1,38 @@
 # thai-visa-services.com
 
-`thai-visa-services.com` is a commercial immigration information website operating under the brand **Thai Visa Services**, presenting itself as an independent editorial resource covering Thailand's immigration system.
+`thai-visa-services.com` is a commercial immigration information and lead-generation website operating under the brand **Thai Visa Services**, presenting itself as an independent editorial resource covering Thailand's immigration system.
 
-The website is of investigative interest due to its coverage of [Thai Visa Centre](../brands/thai-visa-centre.md), its search-engine marketing strategy, and its undisclosed relationship with a commercial visa agency.
+Shared advertising identifiers and analytics infrastructure strongly associate the website with ConnectEra LLC, a commercial publishing and SEO business founded by Billy Reiner.
+
+The website is of investigative interest due to its selective coverage of [Thai Visa Centre](../brands/thai-visa-centre.md), its commercially oriented editorial practices and its relationship with an unidentified Thai visa agency.
+
+## Technical Infrastructure and ConnectEra
+
+An examination of the website's publicly accessible HTML on December 27, 2026, identified the following technical identifiers:
+
+- Google AdSense publisher ID: `ca-pub-7468064865649936`
+- Analytics script: `https://a.connecteraco.com/na`
+- Vercel Analytics and Speed Insights
+
+The analytics hostname belongs to ConnectEra, a commercial business specializing in website acquisition, search-engine optimization, advertising monetization and lead generation.[^18][^19]
+
+The same AdSense publisher ID has also been reported on `licensereciprocity.com`, an unrelated professional licensing information website.[^20]
+
+These findings establish a technical connection with ConnectEra's analytics infrastructure and suggest that Thai Visa Services may form part of a broader portfolio of monetized informational websites.
+
+The shared AdSense identifier is particularly significant because `licensereciprocity.com` explicitly identifies ConnectEra LLC as its owner and operator.[^21]
+
+ConnectEra was founded by Billy Reiner, an entrepreneur specializing in SEO, AI search visibility and commercial website monetization. Its documented publishing portfolio also includes `apostillecheck.com`, `instatecheck.com` and `wineshippinglaws.com`, all of which provide extensively structured informational content targeting specialized search queries.[^22][^23][^24]
+
+The combination of shared advertising infrastructure and ConnectEra-hosted analytics provides substantial evidence associating Thai Visa Services with ConnectEra's commercial publishing network, despite the website's lack of explicit ownership disclosure.
+
+Billy Reiner also identifies himself as the publisher and editor of `thailandultimate.com`, a website covering Thai immigration, living costs, healthcare, banking, taxation and other subjects relevant to expatriates.[^25]
+
+The website employs a similar data-driven publishing model, with articles generated from structured datasets and regularly updated reference material. Reiner's professional business profile also lists Bangkok as a business location.[^26]
+
+These activities demonstrate an established commercial interest in the Thai expatriate information market alongside ConnectEra's broader publishing portfolio.
+
+Whether ConnectEra owns the website, operates it for a client, or has a commercial arrangement with Thai Visa Centre remains unresolved.
 
 ## SEO and Lead Generation
 
@@ -95,34 +125,6 @@ However, THNIC's official domain registration guidelines explicitly permit Thai 
 A registered `.in.th` domain therefore does not establish the existence of a registered Thai company, much less its authorization to provide immigration services.
 
 This misleading distinction is particularly relevant given Thai Visa Centre's extensive network of `.in.th` websites, including [`tdac.in.th`](tdac.in.th.md), [`dtv.in.th`](dtv.in.th.md), and [`90day.in.th`](90day.in.th.md), all of which may benefit from the perception of commercial legitimacy promoted by the guide.
-
-## Technical Infrastructure and ConnectEra
-
-An examination of the website's publicly accessible HTML on December 27, 2026, identified the following technical identifiers:
-
-- Google AdSense publisher ID: `ca-pub-7468064865649936`
-- Analytics script: `https://a.connecteraco.com/na`
-- Vercel Analytics and Speed Insights
-
-The analytics hostname belongs to ConnectEra, a commercial business specializing in website acquisition, search-engine optimization, advertising monetization and lead generation.[^18][^19]
-
-The same AdSense publisher ID has also been reported on `licensereciprocity.com`, an unrelated professional licensing information website.[^20]
-
-These findings establish a technical connection with ConnectEra's analytics infrastructure and suggest that Thai Visa Services may form part of a broader portfolio of monetized informational websites.
-
-The shared AdSense identifier is particularly significant because `licensereciprocity.com` explicitly identifies ConnectEra LLC as its owner and operator.[^21]
-
-ConnectEra was founded by Billy Reiner, an entrepreneur specializing in SEO, AI search visibility and commercial website monetization. Its documented publishing portfolio also includes `apostillecheck.com`, `instatecheck.com` and `wineshippinglaws.com`, all of which provide extensively structured informational content targeting specialized search queries.[^22][^23][^24]
-
-The combination of shared advertising infrastructure and ConnectEra-hosted analytics provides substantial evidence associating Thai Visa Services with ConnectEra's commercial publishing network, despite the website's lack of explicit ownership disclosure.
-
-Billy Reiner also identifies himself as the publisher and editor of `thailandultimate.com`, a website covering Thai immigration, living costs, healthcare, banking, taxation and other subjects relevant to expatriates.[^25]
-
-The website employs a similar data-driven publishing model, with articles generated from structured datasets and regularly updated reference material. Reiner's professional business profile also lists Bangkok as a business location.[^26]
-
-These activities demonstrate an established commercial interest in the Thai expatriate information market alongside ConnectEra's broader publishing portfolio.
-
-Whether ConnectEra owns the website, operates it for a client, or has a commercial arrangement with Thai Visa Centre remains unresolved.
 
 ## References
 
