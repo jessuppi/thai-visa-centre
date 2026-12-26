@@ -116,6 +116,12 @@ ConnectEra was founded by Billy Reiner, an entrepreneur specializing in SEO, AI 
 
 The combination of shared advertising infrastructure and ConnectEra-hosted analytics provides substantial evidence associating Thai Visa Services with ConnectEra's commercial publishing network, despite the website's lack of explicit ownership disclosure.
 
+Billy Reiner also identifies himself as the publisher and editor of `thailandultimate.com`, a website covering Thai immigration, living costs, healthcare, banking, taxation and other subjects relevant to expatriates.[^25]
+
+The website employs a similar data-driven publishing model, with articles generated from structured datasets and regularly updated reference material. Reiner's professional business profile also lists Bangkok as a business location.[^26]
+
+These activities demonstrate an established commercial interest in the Thai expatriate information market alongside ConnectEra's broader publishing portfolio.
+
 Whether ConnectEra owns the website, operates it for a client, or has a commercial arrangement with Thai Visa Centre remains unresolved.
 
 ## References
@@ -144,3 +150,5 @@ Whether ConnectEra owns the website, operates it for a client, or has a commerci
 [^22]: `https://www.apostillecheck.com/about/`
 [^23]: `https://instatecheck.com/about/`
 [^24]: `https://wineshippinglaws.com/about/`
+[^25]: `https://www.thailandultimate.com/about`
+[^26]: `https://de.linkedin.com/company/billyreiner`
