@@ -50,6 +50,12 @@ Despite describing these services as being fulfilled by a partner agency, much o
 
 The page also advertises first-attempt DTV approval, contrasting with its own terms of use, which acknowledge that visa agencies cannot guarantee approval by Thai authorities.[^6]
 
+The website repeatedly describes its unnamed commercial partner as a licensed Thai visa agency. However, its own visa scam guide, published on May 22, 2026, acknowledges that Thailand has no centralized licensing system for visa-processing agencies.[^15]
+
+The commercial pages do not identify the partner agency's legal name, company registration number, licensing authority or the specific licence it claims to hold.
+
+This contradicts the website's own consumer protection recommendations, which emphasize verifying an agency's corporate registration and physical office address before purchasing immigration services.
+
 **These contradictory disclosures undermine the website's presentation of its agency reviews as commercially independent.**
 
 Identifying the website's operator and the recipient of its customer referrals remains a priority for establishing whether it forms part of the broader Thai Visa Centre marketing network.
@@ -70,3 +76,4 @@ Identifying the website's operator and the recipient of its customer referrals r
 [^12]: `https://www.igrow.co/insights/posts/2026-09-02-which-thai-visa-lets-you-run-your-own-business/`
 [^13]: `https://www.thai-visa-services.com/services`
 [^14]: `https://www.thai-visa-services.com/agency-reviews`
+[^15]: `https://www.thai-visa-services.com/agency-reviews/thailand-visa-agent-scams-2026`
