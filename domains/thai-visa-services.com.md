@@ -116,6 +116,14 @@ This contradicts the website's own consumer protection recommendations, which em
 
 Identifying the website's operator and the recipient of its customer referrals remains a priority for establishing whether it forms part of the broader Thai Visa Centre marketing network.
 
+## Commercial Lead Tracking
+
+The website's commercial service listings direct prospective customers to a centralized visa quotation tool using distinct UTM campaign identifiers, including `svc-dtv`, `svc-retirement`, `svc-ltr`, `svc-privilege` and `svc-extension`.[^13]
+
+This facilitates the attribution and measurement of customer acquisition across different immigration service categories.
+
+The quotation form collects prospective customers' contact information, requested visa category and current immigration circumstances, including whether they have overstayed. The recipient agency is not identified before submission.
+
 ## Misrepresentation of Thai Domain Registration Requirements
 
 The website's visa scam guide repeatedly claims that `.in.th` domains require verified Thai business registration, presenting the domain extension as an indicator of commercial legitimacy.[^15]
