@@ -60,6 +60,16 @@ This contradicts the website's own consumer protection recommendations, which em
 
 Identifying the website's operator and the recipient of its customer referrals remains a priority for establishing whether it forms part of the broader Thai Visa Centre marketing network.
 
+## Misrepresentation of Thai Domain Registration Requirements
+
+The website's visa scam guide repeatedly claims that `.in.th` domains require verified Thai business registration, presenting the domain extension as an indicator of commercial legitimacy.[^15]
+
+However, THNIC's official domain registration guidelines explicitly permit Thai citizens, foreigners holding valid Thai work permits and non-juristic entities to register `.in.th` domains.[^16]
+
+A registered `.in.th` domain therefore does not establish the existence of a registered Thai company, much less its authorization to provide immigration services.
+
+This misleading distinction is particularly relevant given Thai Visa Centre's extensive network of `.in.th` websites, including [`tdac.in.th`](tdac.in.th.md), [`dtv.in.th`](dtv.in.th.md), and [`90day.in.th`](90day.in.th.md), all of which may benefit from the perception of commercial legitimacy promoted by the guide.
+
 ## References
 
 [^1]: `https://www.thai-visa-services.com/`
@@ -77,3 +87,4 @@ Identifying the website's operator and the recipient of its customer referrals r
 [^13]: `https://www.thai-visa-services.com/services`
 [^14]: `https://www.thai-visa-services.com/agency-reviews`
 [^15]: `https://www.thai-visa-services.com/agency-reviews/thailand-visa-agent-scams-2026`
+[^16]: `https://www.thnic.co.th/doc/policy/3LD-RegisGuides-Final-May2563-EN.pdf`
