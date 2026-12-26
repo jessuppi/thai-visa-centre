@@ -1,0 +1,47 @@
+# thai-visa-services.com
+
+`thai-visa-services.com` is a commercial immigration information website operating under the brand **Thai Visa Services**, presenting itself as an independent editorial resource covering Thailand's immigration system.
+
+The website is of investigative interest due to its coverage of [Thai Visa Centre](../brands/thai-visa-centre.md), its search-engine marketing strategy, and its undisclosed relationship with a commercial visa agency.
+
+## SEO and Lead Generation
+
+By December 2026, the website advertised more than 271 informational pages, covering visa categories, immigration offices, Thai embassies, application procedures and government fees.[^1]
+
+Its extensive content structure appears designed to capture organic search traffic across a wide range of immigration-related queries and convert visitors into prospective visa agency customers through price calculators and quotation forms.
+
+Despite presenting itself as an independent publication, its content is attributed to a collective editorial team without identifying individual authors, their professional qualifications or the legal entity responsible for the website.[^2]
+
+## Thai Visa Centre and Siam Legal
+
+On May 22, 2026, the website published separate reviews of Thai Visa Centre and ThaiEmbassy.com, the latter operated by Siam Legal International.[^3][^4]
+
+The Thai Visa Centre article acknowledges historical criminal allegations and negative consumer reports while emphasizing positive customer reviews, the agency's commercial presence and its own responses to criticism.
+
+The placement of Thai Visa Centre alongside an established law firm in ostensibly independent comparative coverage may serve a reputational positioning function, presenting the businesses as comparable alternatives despite their substantially different professional credentials and corporate histories.
+
+Both articles also direct readers toward the website's unnamed commercial partner agency.
+
+This raises the possibility that the website functions partly as a reputation-management and SEO marketing vehicle for Thai Visa Centre, although common ownership or editorial control has not yet been independently established.
+
+## Contradictory Commercial Disclosures
+
+The website's editorial standards, dated May 22, 2026, explicitly deny receiving referral commissions or other payments from visa agencies.[^5]
+
+However, its terms of use, updated December 4, 2026, acknowledge that the website may receive introduction fees from its partner agency.[^6]
+
+Its privacy policy further confirms that prospective customers' contact details and immigration enquiries are forwarded to a single partner agency in Thailand, whose identity is not disclosed in the policy.[^7]
+
+**These contradictory disclosures undermine the website's presentation of its agency reviews as commercially independent.**
+
+Identifying the website's operator and the recipient of its customer referrals remains a priority for establishing whether it forms part of the broader Thai Visa Centre marketing network.
+
+## References
+
+[^1]: `https://www.thai-visa-services.com/`
+[^2]: `https://www.thai-visa-services.com/authors/editorial-team`
+[^3]: `https://www.thai-visa-services.com/agency-reviews/thai-visa-centre-review-2026`
+[^4]: `https://www.thai-visa-services.com/agency-reviews/is-thaiembassy-com-the-real-embassy`
+[^5]: `https://www.thai-visa-services.com/editorial-standards`
+[^6]: `https://www.thai-visa-services.com/terms`
+[^7]: `https://www.thai-visa-services.com/privacy-policy`
