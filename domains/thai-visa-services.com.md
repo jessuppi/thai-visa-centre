@@ -12,6 +12,14 @@ Its extensive content structure appears designed to capture organic search traff
 
 Despite presenting itself as an independent publication, its content is attributed to a collective editorial team without identifying individual authors, their professional qualifications or the legal entity responsible for the website.[^2]
 
+## Backlink Acquisition and Search Authority
+
+In September 2026, Thai Visa Services published a statistical resource covering Thailand's visa-exemption rules, featuring individually linkable statistics, reusable datasets and a suggested citation format. The website explicitly encourages third-party publishers to link back to the resource.[^8]
+
+This represents a deliberate SEO strategy to attract backlinks and establish the domain as an authoritative immigration information source.
+
+By December 2026, the website had already been cited by several external publications, including the German-language Wochenblitz, Hitkub Hua Hin, Properties Away and Singapore-based consultancy iGROW.[^9][^10][^11][^12]
+
 ## Thai Visa Centre and Siam Legal
 
 On May 22, 2026, the website published separate reviews of Thai Visa Centre and ThaiEmbassy.com, the latter operated by Siam Legal International.[^3][^4]
@@ -45,3 +53,8 @@ Identifying the website's operator and the recipient of its customer referrals r
 [^5]: `https://www.thai-visa-services.com/editorial-standards`
 [^6]: `https://www.thai-visa-services.com/terms`
 [^7]: `https://www.thai-visa-services.com/privacy-policy`
+[^8]: `https://www.thai-visa-services.com/statistics`
+[^9]: `https://www.wochenblitz.com/overstay-in-thailand-das-droht-wenn-der-stempel-ablaeuft/`
+[^10]: `https://www.hitkub.com/post/hua-hin-30-day-visa-free-cut-dtv-staying-longer-guide-2026`
+[^11]: `https://www.properties-away.com/visa-extension-koh-samui-immigration/`
+[^12]: `https://www.igrow.co/insights/posts/2026-09-02-which-thai-visa-lets-you-run-your-own-business/`
