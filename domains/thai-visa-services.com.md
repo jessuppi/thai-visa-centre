@@ -24,6 +24,10 @@ By December 2026, the website had already been cited by several external publica
 
 On May 22, 2026, the website published separate reviews of Thai Visa Centre and ThaiEmbassy.com, the latter operated by Siam Legal International.[^3][^4]
 
+Despite advertising reviews of every major Thai visa agency, the website's agency review directory contained only three articles as of December 27, 2026: a Thai Visa Centre review, a ThaiEmbassy.com review and a general visa scam guide.[^14]
+
+This selective coverage is particularly notable given the website's extensive catalog of immigration-related content. Thai Visa Centre and Siam Legal are the only two commercial operators given dedicated reviews, effectively positioning them as competing industry counterparts.
+
 The Thai Visa Centre article acknowledges historical criminal allegations and negative consumer reports while emphasizing positive customer reviews, the agency's commercial presence and its own responses to criticism.
 
 The placement of Thai Visa Centre alongside an established law firm in ostensibly independent comparative coverage may serve a reputational positioning function, presenting the businesses as comparable alternatives despite their substantially different professional credentials and corporate histories.
@@ -65,3 +69,4 @@ Identifying the website's operator and the recipient of its customer referrals r
 [^11]: `https://www.properties-away.com/visa-extension-koh-samui-immigration/`
 [^12]: `https://www.igrow.co/insights/posts/2026-09-02-which-thai-visa-lets-you-run-your-own-business/`
 [^13]: `https://www.thai-visa-services.com/services`
+[^14]: `https://www.thai-visa-services.com/agency-reviews`
