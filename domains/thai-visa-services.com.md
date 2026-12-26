@@ -36,6 +36,16 @@ Both articles also direct readers toward the website's unnamed commercial partne
 
 This raises the possibility that the website functions partly as a reputation-management and SEO marketing vehicle for Thai Visa Centre, although common ownership or editorial control has not yet been independently established.
 
+## Unverified Corporate History and Legal Identity
+
+The website's Thai Visa Centre review lists nearly two decades of claimed operating history among the agency's positive attributes and describes it as a registered operating business.[^3]
+
+However, [TVC. Visa Agent Co., Ltd.](../companies/tvc-visa-agent-co-ltd.md) was incorporated on August 18, 2020, shortly after the August 2020 police raid involving Thai Visa Centre.
+
+The review provides no historical corporate records substantiating the agency's claimed operating history, nor does it examine the distinction between the registered company and the Thai Visa Centre trade name used in customer contracts.
+
+Consequently, the review repeats the agency's commercial representations without adequately investigating its corporate history or identifying the legal entity responsible for its immigration services.
+
 ## Unsupported Claims of Trustpilot Vindication
 
 The website's Thai Visa Centre review states that Trustpilot reportedly confirmed the temporary removal and subsequent restoration of legitimate customer reviews following a coordinated reporting campaign.[^3]
