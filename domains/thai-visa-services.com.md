@@ -36,6 +36,14 @@ Both articles also direct readers toward the website's unnamed commercial partne
 
 This raises the possibility that the website functions partly as a reputation-management and SEO marketing vehicle for Thai Visa Centre, although common ownership or editorial control has not yet been independently established.
 
+## Unsupported Claims of Trustpilot Vindication
+
+The website's Thai Visa Centre review states that Trustpilot reportedly confirmed the temporary removal and subsequent restoration of legitimate customer reviews following a coordinated reporting campaign.[^3]
+
+However, the article provides no specific statement from Trustpilot substantiating this account. Its cited sources include Thai Visa Centre's own published response and its public Trustpilot profile.
+
+By presenting the agency's version of events as reportedly corroborated by Trustpilot, the article lends apparent independent credibility to claims originating from Thai Visa Centre's own reputation-management campaign, without providing corresponding independent evidence.
+
 ## Selective Treatment of TDAC Operations
 
 The website's Thai Visa Centre review characterizes the agency's involvement in controversial commercial TDAC websites primarily through allegations published on TripAdvisor, Hucksters.net and other discussion platforms.[^3]
