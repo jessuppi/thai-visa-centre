@@ -36,6 +36,20 @@ The supplemental complaint identified developments since April 2025, including t
 
 The complaint formally challenged THNIC to account for its handling of the original allegations, regardless of subsequent modifications to the website. Nickles requested a substantive written determination linked to the existing case, rather than another acknowledgment of receipt.[^38]
 
+## Domain Deactivation (December 2026)
+
+Following nearly 20 months of abuse complaints concerning `tdac.in.th`, the domain ceased resolving in December 2026.[^41]
+
+Between December 11 and 18, Jesse Nickles renewed his complaints with several Thai government agencies, including the Immigration Bureau, ThaiCERT, the Electronic Transactions Development Agency (ETDA), and the Personal Data Protection Committee.[^41]
+
+On December 16, ETDA confirmed that two longstanding complaints were being handled by the Bureau of Technology Crime Prevention and Suppression.[^41]
+
+Nine days later, on December 25, the domain's registration record was modified to list `NS-INACTIVE.THNIC.CO.TH` as its nameserver. On December 27, Hucksters.net verified that the domain returned an `NXDOMAIN` response through Google Public DNS, despite its registration remaining active until March 27, 2035.[^41][^42]
+
+**The deactivation represents a significant development following repeated complaints about alleged government impersonation and the collection of travelers' personal information.** However, no formal explanation for the deactivation has been identified.[^41]
+
+Meanwhile, Agents Co., Ltd. continued offering its commercial TDAC services through `tdac.site`, demonstrating that the deactivation of the original domain did not end the underlying commercial operation.[^41][^43]
+
 ## Official Government Warnings
 
 On June 18, 2025, Thailand's Immigration Bureau issued a public warning, published by the Tourist Police Bureau, urging foreign travelers to register their Thailand Digital Arrival Card exclusively through the official government portal at `tdac.immigration.go.th`. The announcement warned against fraudulent websites seeking payments or personal information and emphasized that TDAC registration was entirely free, with no money transfers required.[^10]
@@ -438,3 +452,7 @@ The available evidence does not establish that AGENTS fabricated its monitoring 
 [^39]: https://tehran.thaiembassy.org/en/content/guidelines-for-the-thailand-digital-arrival-card-t — Royal Thai Embassy, April 21, 2025, official TDAC guidance and calendar-date example.
 
 [^40]: https://tdac.agents.co.th/tdac-uptime — AGENTS' public TDAC uptime monitor, historical incident log and commercial submission guarantees, examined November 27, 2026.
+
+[^41]: https://hucksters.net/event/tdacinth-deactivated-following-abuse-complaints/ — Hucksters.net investigation, December 27, 2026, including the registry record and complaint correspondence.
+[^42]: https://dns.google/resolve?name=tdac.in.th&type=NS — Google Public DNS nameserver lookup.
+[^43]: `https://tdac.site/about/` — Agents Co., Ltd.'s separate TDAC service.
