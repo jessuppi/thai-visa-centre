@@ -28,6 +28,10 @@ When reviewing the repository or proposing improvements, consider the following 
 - Identify unresolved questions, contradictions, missing evidence, and promising leads for further investigation.
 - When proposing improvements, identify the specific files involved, explain the substantive benefit, and provide concrete proposed changes where practical. Group related improvements into meaningful batches and prioritize opportunities with the greatest investigative value.
 
+- Maintain proportional coverage across the investigation. Do not allow a recent development to dominate unrelated entity records or repository-wide summaries.
+- Expand related files only when doing so adds substantive evidence, clarifies a specific relationship, or corrects outdated information.
+- Once a development is adequately documented, avoid proposing further edits that merely restate the same findings. Redirect investigative efforts toward unresolved questions and new evidence.
+
 Use these priorities as guidance, not a checklist. Favor substantive improvements over cosmetic changes. When a passage is accurate, clear, and adequately supported, avoid proposing edits solely to add disclaimers, cross-references, introductory context, or stylistic refinements.
 
 ## Research and Writing
