@@ -1171,6 +1171,16 @@ Thai Visa Centre’s own legal archive reproduces that directory in a snapshot d
 
 The public materials reviewed establish that Thai Visa Centre advertises LTR consultation and that neither its brand nor those identified operating companies appears in the published Certified Agency list. They do not establish whether the consultation is limited to advice or document support, whether a listed agency handles representation, or whether a referral or commercial arrangement exists. They also do not establish that Thai Visa Centre or its companies have breached a requirement. The material leaves unclear who would represent a customer in an LTR application and whether another provider would be involved.
 
+## December 2026 TDAC Domain Deactivation and Continued Commercial Operations
+
+Nearly 20 months after the initial abuse complaint concerning [tdac.in.th](../domains/tdac.in.th.md), the domain ceased resolving in December 2026.[^138]
+
+The website had formed part of Thai Visa Centre's wider network of immigration platforms and was explicitly identified by the agency in May 2025 as being operated by [Agents Co., Ltd.](../companies/agents-co-ltd.md).[^1]
+
+Despite the deactivation, Agents continued offering substantially similar commercial TDAC services through [tdac.site](../domains/tdac.site.md).[^138][^139]
+
+**The loss of the original domain did not dismantle Thai Visa Centre's wider commercial immigration network.** The continued availability of alternative platforms establishes that domain-level intervention alone does not necessarily address the broader concerns surrounding commercial immigration assistance and travelers' personal information.
+
 ## References
 
 [^1]: `https://aseannow.com/topic/1359413-fake-tdac-website-emerges-as-new-system-debuts-in-thailand/`
@@ -1358,3 +1368,6 @@ The public materials reviewed establish that Thai Visa Centre advertises LTR con
 [^136]: https://www.bangkokbank.com/en/personal/my-family-and-me/bancassurance/bki/pa-1st/pa-1st-vip — Bangkok Bank, PA 1st VIP product page, showing the Plan 1 annual premium.
 
 [^137]: https://www.bangkokbank.com/en/Personal/My-Family-and-Me/Bancassurance/BKI — Bangkok Bank, non-life insurance page identifying Bangkok Insurance as insurer and Bangkok Bank as its insurance broker.
+
+[^138]: https://hucksters.net/event/tdacinth-deactivated-following-abuse-complaints/ — Hucksters.net investigation, December 27, 2026.
+[^139]: `https://tdac.site/about/` — Agents Co., Ltd.'s separate TDAC service.
