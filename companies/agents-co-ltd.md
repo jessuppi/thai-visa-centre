@@ -22,6 +22,20 @@ A THNIC WHOIS record dated October 24, 2026 also identifies AGENTS CO., LTD. as 
 
 The company's website describes 90day.in.th as an immigration reporting service and identifies [asq.in.th](../domains/asq.in.th.md) as its Ask Thailand community platform.[^4]
 
+## Continued TDAC Operations Across Multiple Domains
+
+Agents Co., Ltd. has operated its commercial Thailand Digital Arrival Card services through multiple domains:
+
+- [tdac.in.th](../domains/tdac.in.th.md)
+- [tdac.agents.co.th](../domains/tdac.agents.co.th.md)
+- [tdac.site](../domains/tdac.site.md)
+
+By November 2026, `tdac.in.th` redirected visitors to `tdac.agents.co.th`. In December 2026, the original domain ceased resolving following nearly 20 months of abuse complaints.[^53]
+
+However, the company's separate `tdac.site` website remained operational, continuing to advertise paid advance submissions and additional commercial travel services.[^53][^54]
+
+**The operation of substantially similar services across multiple domains limits the practical effectiveness of enforcement against any individual domain.** The deactivation of `tdac.in.th` does not establish that the company's underlying data collection, commercial activities, or regulatory arrangements have changed.
+
 ## Expansion Into Wholesale Telecommunications and Conflicting Corporate Identities
 
 In 2025, AGENTS CO., LTD. expanded into wholesale telecommunications through [esim.agents.co.th](../domains/esim.agents.co.th.md), a platform supplying electronic SIM cards to hotels, travel agencies, tour operators, and other businesses serving international travelers.
@@ -614,3 +628,6 @@ The documented similarities warrant examination of the businesses' shared manage
 [^51]: https://www.trustpilot.com/review/90day.in.th
 
 [^52]: https://www.trustpilot.com/review/weed.th
+
+[^53]: https://hucksters.net/event/tdacinth-deactivated-following-abuse-complaints/ — Hucksters.net investigation, December 27, 2026.
+[^54]: `https://tdac.site/about/` — Agents Co., Ltd.'s separate TDAC service.
