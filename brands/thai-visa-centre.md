@@ -1181,6 +1181,24 @@ Despite the deactivation, Agents continued offering substantially similar commer
 
 **The loss of the original domain did not dismantle Thai Visa Centre's wider commercial immigration network.** The continued availability of alternative platforms establishes that domain-level intervention alone does not necessarily address the broader concerns surrounding commercial immigration assistance and travelers' personal information.
 
+## Negative SEO Allegations and Commercial Competition (2025–2026)
+
+In [March 2025](../threads/2025-03-25-cambodia-expats-online-negative-seo.md), a Cambodia Expats Online contributor accused Thai Visa Centre of abusing Google's legal removal process to suppress immigration-related discussions, including content concerning competing visa agency Friendly Thai Visa.[^140]
+
+Although forum administrators questioned the evidence presented, an account named ThaiVisaCentre subsequently acknowledged requesting removal of the critical discussion or, alternatively, modification of its title.[^140][^141]
+
+In [March 2026](../threads/2026-03-17-reddit-thai-visa-agency-negative-seo.md), similar allegations surfaced on Reddit involving at least 15 competing Thai visa agencies and law firms. The highest-ranked comment singled out Thai Visa Centre as apparently unaffected by the alleged attacks. The comment was subsequently flagged as spam, and its author's account was banned, according to Hucksters.net.[^142][^143]
+
+### Commercial Importance of Search Visibility
+
+Bangkok digital marketing agency Phoenix Media published a case study describing its SEO campaign for Thai Visa Expert, one of the businesses identified as an alleged target. The agency reported achieving first-page Google rankings for 75% of its client's target keywords within six months.[^144]
+
+This illustrates the commercial investment involved in acquiring customers through organic search results.
+
+**The negative SEO allegations extend beyond attempts to suppress unfavorable publicity, raising concerns about potential interference with competing businesses' customer acquisition and market visibility.**
+
+The available evidence establishes public requests for the removal of critical content but does not independently establish responsibility for the alleged search-engine delistings.
+
 ## References
 
 [^1]: `https://aseannow.com/topic/1359413-fake-tdac-website-emerges-as-new-system-debuts-in-thailand/`
@@ -1371,3 +1389,9 @@ Despite the deactivation, Agents continued offering substantially similar commer
 
 [^138]: https://hucksters.net/event/tdacinth-deactivated-following-abuse-complaints/ — Hucksters.net investigation, December 27, 2026.
 [^139]: `https://tdac.site/about/` — Agents Co., Ltd.'s separate TDAC service.
+
+[^140]: `https://cambodiaexpatsonline.com/thailand-news-and-discussion/thai-visa-centre-doing-negative-seo-cambodia-expats-online-t60480.html`
+[^141]: `https://cambodiaexpatsonline.com/topic60480-40.html` — April 2, 2025 response by an account named ThaiVisaCentre.
+[^142]: https://archive.today/wwsVV — March 30, 2026 archived Reddit discussion.
+[^143]: `https://hucksters.net/event/thai-visa-centre-accused-of-negative-seo-attacks/`
+[^144]: `https://www.phoenixmedia.co.th/case-study-thai-visa-expert.html`
