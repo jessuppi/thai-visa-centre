@@ -1,4 +1,4 @@
-# Immigration officers reportedly warn against using THIM
+# Immigration officers telling tourists not to use THIM app
 
 - **Date:** June 7, 2026
 - **Platform:** Reddit (r/Bangkok)
