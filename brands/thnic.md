@@ -58,6 +58,20 @@ On the same date, Nickles separately submitted a formal complaint to the [THNIC 
 
 **Together, these five submissions sought individual domain assessments, examination of potentially related registrations, and independent oversight of the registrar's complaint-handling practices.** The requests were distinct: they did not assume that every reported domain violated THNIC's policies, but sought documented determinations applying the relevant provisions.
 
+## Deactivation of tdac.in.th (December 2026)
+
+Between December 11 and 18, 2026, Jesse Nickles renewed his complaints concerning immigration-related websites associated with Thai Visa Centre through several Thai government agencies.[^14]
+
+On December 16, ETDA confirmed that two longstanding complaints were being handled by the Bureau of Technology Crime Prevention and Suppression.[^14]
+
+On December 25, the registration record for [tdac.in.th](../domains/tdac.in.th.md) was modified to list `NS-INACTIVE.THNIC.CO.TH` as its nameserver. Two days later, the domain returned an `NXDOMAIN` response through Google Public DNS, despite its registration remaining active until March 27, 2035.[^14][^15]
+
+**The domain ceased resolving nearly 20 months after THNIC acknowledged the original phishing complaint on April 18, 2025.**[^2][^14]
+
+The deactivation raises questions about what ultimately prompted the change, whether THNIC exercised its enforcement powers under Section 17, and why the earlier complaints remained without a documented determination for so long.
+
+No formal explanation for the deactivation has been identified.[^14]
+
 ## Enforcement Powers and Unanswered Policy Questions
 
 THNIC's November 10, 2026 response raises questions about how it interprets and applies its own Domain Name Registration Policy. Although THNIC stated that it could not suspend `tvc.co.th` without an explicit court or competent government order, Sections 12.4 and 12.5 expressly authorize the registrar to investigate complaints concerning domain use and, in specified circumstances, suspend services. Section 12.11 requires domain holders to act in good faith, while Sections 14.1.4.2 and 14.2 provide additional authority concerning domains used in bad faith.[^4][^5]
@@ -87,3 +101,6 @@ Despite the eighteen-month interval and involvement of different representatives
 [^11]: Email to THNIC, November 12, 2026, *Formal Domain Abuse Complaint – agents.co.th and tdac.agents.co.th – Section 12.11*.
 [^12]: Email to THNIC, November 12, 2026, *Formal Abuse Complaint – 90day.in.th – Publication of Disputed Criminal Allegations and Bad-Faith Domain Use*.
 [^13]: Email to THNIC Foundation, November 12, 2026, *Formal Complaint – Request for Independent Review of T.H.NIC Registrar Policy Enforcement*.
+
+[^14]: https://hucksters.net/event/tdacinth-deactivated-following-abuse-complaints/ — Hucksters.net investigation, December 27, 2026, including the registry record and complaint correspondence.
+[^15]: https://dns.google/resolve?name=tdac.in.th&type=NS
