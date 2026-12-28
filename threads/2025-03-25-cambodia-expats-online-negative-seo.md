@@ -1,4 +1,4 @@
-# Thai Visa Centre Doing Negative SEO to Cambodia Expats Online
+# Thai Visa Centre doing negative SEO to Cambodia Expats Online
 
 - **Date:** March 25–April 5, 2025
 - **Platform:** Cambodia Expats Online
