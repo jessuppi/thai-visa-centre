@@ -1,4 +1,4 @@
-# Dozens of Thailand Threads Flagged by Sock Puppets
+# Dozens of Thailand threads flagged by sock puppets
 
 - **Date:** May 17, 2026
 - **Platform:** Reddit (r/InfoTravelThailand)
