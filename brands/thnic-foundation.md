@@ -12,6 +12,18 @@ Nickles challenged the registrar's November 10, 2026 position that it could not 
 
 **The complaint specifically requested a written determination addressing the registrar's handling of the April 2025 phishing report concerning `tdac.in.th`, as well as the broader pattern of complaints, referrals, and unresolved enforcement questions.** It represented a formal escalation to the organization responsible for the policies the registrar had been asked to enforce.[^4]
 
+## Foundation Correspondence and Subsequent Domain Deactivation
+
+On November 14, 2026, the THNIC Foundation acknowledged Jesse Nickles's request for an independent review of the registrar's handling of domain abuse complaints. Further correspondence followed on December 7.[^16]
+
+On December 25, the registration record for [tdac.in.th](../domains/tdac.in.th.md) was modified to list an inactive THNIC nameserver. The domain subsequently ceased resolving.[^16][^17]
+
+**The deactivation occurred approximately six weeks after the formal escalation to the Foundation and nearly 20 months after the original phishing complaint.**[^4][^16]
+
+The development raises questions about whether the Foundation intervened, instructed its appointed registrar to reconsider the complaint, or otherwise exercised its oversight responsibilities.
+
+Although the domain's deactivation is documented, the precise role of the Foundation and the basis for the registry modification remain unconfirmed.[^16]
+
 ## International Delegation and Public-Interest Responsibilities
 
 The Internet Assigned Numbers Authority (IANA) identifies the THNIC Foundation as the designated manager of both Thailand's `.th` and `.ไทย` country-code top-level domains.[^5][^6]
@@ -184,3 +196,6 @@ The available evidence does not establish whether the conference participants di
 [^14]: https://thnic.or.th/en/news-stop-cyberbullying-day-2025_/ — THNIC Foundation, June 19, 2025, *THNIC Joins Efforts to Stop Online Bullying in Age of AI*.
 
 [^15]: https://thnic.or.th/en/news-thailand-safe-web-forum_/ — THNIC Foundation, September 19, 2025, reporting on the September 13 Thailand Safe Web Forum.
+
+[^16]: https://hucksters.net/event/tdacinth-deactivated-following-abuse-complaints/ — Hucksters.net investigation, December 27, 2026, including correspondence with the Foundation and registry observations.
+[^17]: https://dns.google/resolve?name=tdac.in.th&type=NS
