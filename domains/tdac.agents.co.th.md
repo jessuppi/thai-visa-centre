@@ -6,6 +6,16 @@ The company's [agents.co.th](agents.co.th.md) website also identifies `tdac.agen
 
 The statement documents the agency's claimed operational relationship with the websites. It does not independently establish their legal ownership, precise launch dates, or any official government affiliation.
 
+## Domain Redirection and Subsequent Deactivation
+
+By November 2026, visitors to [tdac.in.th](tdac.in.th.md) were being redirected to `tdac.agents.co.th`, allowing [Agents Co., Ltd.](../companies/agents-co-ltd.md) to retain traffic from its original TDAC domain.[^32]
+
+On December 25, 2026, the original domain's registration record was modified to list an inactive THNIC nameserver, rendering the redirection ineffective once the domain ceased resolving.[^32][^33]
+
+Agents Co., Ltd. also operates [tdac.site](tdac.site.md), which remained available following the deactivation.[^32][^34]
+
+**The use of multiple domain names allows the company to maintain its commercial TDAC operations despite the loss of individual domains.** It also highlights the limitations of investigating individual domain registrations without examining the associated operator and its wider network.
+
 ## Formal THNIC Domain Abuse Complaint (November 2026)
 
 On November 12, 2026, Jesse Nickles submitted a formal abuse complaint to [THNIC](../brands/thnic.md) concerning `tdac.agents.co.th` and its parent domain, [agents.co.th](agents.co.th.md). The complaint identified [Agents Co., Ltd.](../companies/agents-co-ltd.md), registration number 0115562031107, as the publicly identified operator of a private Thailand Digital Arrival Card (TDAC) submission service offering paid assistance, including an $8 (270 THB) early-submission option. Applications submitted outside the government's permitted registration window remain pending until they can be forwarded for official processing.[^3]
@@ -472,3 +482,7 @@ This is an individual user-submitted report, not independently verified evidence
 [^29]: https://www.scam-detector.com/validator/agents-co-th-review/
 
 [^30]: `https://tdac.agents.co.th/zh-CN?page=9` — Commercial TDAC page displaying user comments about eSIM service failures; reviewed November 29, 2026.
+
+[^32]: https://hucksters.net/event/tdacinth-deactivated-following-abuse-complaints/ — Hucksters.net investigation, December 27, 2026.
+[^33]: https://dns.google/resolve?name=tdac.in.th&type=NS
+[^34]: `https://tdac.site/about/` — Agents Co., Ltd.'s separate TDAC service.
