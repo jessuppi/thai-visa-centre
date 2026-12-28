@@ -1,4 +1,4 @@
-# Grace @ Thai Visa Centre back
+# grace @ thai visa centre back
 
 - **Date:** August 12, 2020
 - **Platform:** ASEAN NOW (formerly ThaiVisa.com)
