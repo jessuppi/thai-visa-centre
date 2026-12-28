@@ -4,6 +4,9 @@
 
 *Inclusion in this repository does not necessarily indicate ownership, affiliation, or wrongdoing. Some individuals and websites are included because they appear in relevant historical reporting or other evidence.*
 
+> [!IMPORTANT]
+> On December 25, 2026, THNIC deactivated [tdac.in.th](domains/tdac.in.th.md), following nearly two years of abuse complaints and my renewed correspondence with multiple Thai government agencies throughout December. The domain had been reported for alleged government impersonation and the collection of sensitive traveler information. Although THNIC has not publicly explained its decision, the deactivation represents a significant development in this ongoing investigation.
+
 > [!NOTE]
 > In November 2026, I submitted a [formal complaint to Singapore's Competition and Consumer Commission](https://www.scribd.com/document/1095353640/Thai-Visa-Centre-Thaiger-ASEAN-NOW-CCCS-Complaint) concerning The Thaiger, ASEAN NOW, and their promotion of Thai Visa Centre. The complaint raises concerns about misleading commercial promotion, censorship of criticism, and unofficial TDAC services. These are allegations submitted for regulatory review, not findings by the Commission.
 
