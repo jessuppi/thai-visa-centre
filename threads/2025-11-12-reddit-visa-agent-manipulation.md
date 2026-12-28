@@ -1,4 +1,4 @@
-# Aggressive Reddit manipulation by Thai visa agents
+# aggressive Reddit manipulation by Thai visa agents
 
 - **Date:** November 12, 2025
 - **Platform:** Reddit (r/Thailand)
