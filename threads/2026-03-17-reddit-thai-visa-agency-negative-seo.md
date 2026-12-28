@@ -1,4 +1,4 @@
-# Negative SEO Attacks on Thai Law Firms and Visa Agents
+# Negative SEO attacks on Thai law firms and visa agents
 
 - **Date:** March 17, 2026
 - **Platform:** Reddit (r/ThailandTourism)
