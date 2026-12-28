@@ -1,4 +1,4 @@
-# Somsak signs order requiring doctor's prescription for cannabis
+# Somsak signs order requiring doctor’s prescription for cannabis
 
 - **Date:** June 24, 2025
 - **Platform:** Reddit (r/Thailand)
