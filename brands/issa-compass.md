@@ -425,6 +425,28 @@ The republication of these recommendations through Thai Visa Centre's affiliated
 
 The available evidence does not establish that the individual contributors received compensation or that their reported customer experiences were fabricated.
 
+## Inconsistent Customer Statistics and Commercial Growth Claims
+
+Throughout 2026, Issa Compass published substantially different figures describing the scale of its commercial immigration platform.
+
+| Publication | Advertised figure |
+|---|---:|
+| April 2026 press release[^28] | 100,000+ users |
+| October 2026 press release[^29] | 10,000+ clients |
+| November 2026 press release[^30] | 100,000+ clients |
+
+In April 2026, the company's CEO also characterized its reported user volume as consultations.[^28] Subsequent promotional releases instead referred to clients, without explaining whether these figures represented paying customers, registered accounts, consultations, or completed visa applications.[^29][^30]
+
+### Undisclosed Statistical Definitions
+
+Issa Compass does not provide sufficient supporting data to reconcile these figures or establish how many customers successfully completed its commercial visa services.
+
+The October figure of more than 10,000 clients does not necessarily contradict the subsequent claim of more than 100,000 clients, since both figures represent minimum totals rather than exact counts.
+
+**The underlying concern is the inconsistent use of statistical categories to promote the company's commercial growth without disclosing how those categories are defined or measured.**
+
+These distinctions are particularly relevant when assessing the company's advertised visa approval rates, revenue growth, market adoption and attractiveness to prospective investors.
+
 ## References
 
 [^1]: `https://www.issacompass.com/`
@@ -471,6 +493,12 @@ The available evidence does not establish that the individual contributors recei
 [^26]: [Apple App Store — Issa Compass](https://apps.apple.com/us/app/issa-compass/id6544788009)
 
 [^27]: [Apple Developer — App Privacy Details](https://developer.apple.com/app-store/app-privacy-details/)
+
+[^28]: `https://www.einpresswire.com/article/904516197/issa-compass-surpasses-100-000-users-scales-ai-powered-visa-platform-following-funding-round`
+
+[^29]: `https://www.streetinsider.com/GetNews/Issa+Compass+Expands+Real-Time+Verification+to+All+Visas+in+94+Thai+Embassies+and+Consulates+Globally%2C+Including+DTV%2C+LTR+Visa+and+more/27168885.html`
+
+[^30]: `https://www.streetinsider.com/GetNews/Issa+Compass%2C+an+Online+Visa+Platform%2C+Hits+4.8+on+Google+and+4.6+on+Trustpilot/27301965.html`
 
 ## Additional Sources
 
