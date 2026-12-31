@@ -1199,6 +1199,16 @@ This illustrates the commercial investment involved in acquiring customers throu
 
 The available evidence establishes public requests for the removal of critical content but does not independently establish responsibility for the alleged search-engine delistings.
 
+## December 2026 Rebranding as Visas.Center
+
+By December 31, 2026, Thai Visa Centre had publicly announced its transition to the [Visas.Center](visas-center.md) brand and migration from `tvc.co.th` to [visas.center](../domains/visas.center.md).[^145]
+
+The announcement promotes an expansion into international visa services during 2027 while retaining the existing Thai operation.
+
+The website explicitly identifies Agents Co., Ltd. as its sister company, further corroborating the acknowledged operational relationship between Thai Visa Centre and the separately registered technology and immigration-services company.[^145]
+
+The announcement follows the December 25 deactivation of `tdac.in.th`, although a causal relationship between the deactivation and the rebranding has not been established.
+
 ## References
 
 [^1]: `https://aseannow.com/topic/1359413-fake-tdac-website-emerges-as-new-system-debuts-in-thailand/`
@@ -1395,3 +1405,4 @@ The available evidence establishes public requests for the removal of critical c
 [^142]: https://archive.today/wwsVV — March 30, 2026 archived Reddit discussion.
 [^143]: `https://hucksters.net/event/thai-visa-centre-accused-of-negative-seo-attacks/`
 [^144]: `https://www.phoenixmedia.co.th/case-study-thai-visa-expert.html`
+[^145]: https://visas.center/ — Rebranding announcement and company history, observed December 31, 2026.
