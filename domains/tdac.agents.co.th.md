@@ -16,6 +16,16 @@ Agents Co., Ltd. also operates [tdac.site](tdac.site.md), which remained availab
 
 **The use of multiple domain names allows the company to maintain its commercial TDAC operations despite the loss of individual domains.** It also highlights the limitations of investigating individual domain registrations without examining the associated operator and its wider network.
 
+By December 31, 2026, `tdac.agents.co.th` itself redirected to [tdac.site](tdac.site.md), where Agents Co., Ltd. continued advertising commercial TDAC assistance, revised submission fees, passport-document uploads and related airport services.[^35]
+
+The documented sequence of domain changes is therefore:
+
+- `tdac.in.th` — Previously redirected to `tdac.agents.co.th` before its December 25, 2026 deactivation.
+- `tdac.agents.co.th` — Subsequently observed redirecting to `tdac.site`.
+- `tdac.site` — Active commercial TDAC submission platform linked to the new Visas.Center brand.
+
+The migration demonstrates continuity of the underlying commercial operation across multiple domain names. Whether the latest redirect resulted from regulatory intervention or an independently planned commercial restructuring remains unconfirmed.
+
 ## Formal THNIC Domain Abuse Complaint (November 2026)
 
 On November 12, 2026, Jesse Nickles submitted a formal abuse complaint to [THNIC](../brands/thnic.md) concerning `tdac.agents.co.th` and its parent domain, [agents.co.th](agents.co.th.md). The complaint identified [Agents Co., Ltd.](../companies/agents-co-ltd.md), registration number 0115562031107, as the publicly identified operator of a private Thailand Digital Arrival Card (TDAC) submission service offering paid assistance, including an $8 (270 THB) early-submission option. Applications submitted outside the government's permitted registration window remain pending until they can be forwarded for official processing.[^3]
@@ -486,3 +496,4 @@ This is an individual user-submitted report, not independently verified evidence
 [^32]: https://hucksters.net/event/tdacinth-deactivated-following-abuse-complaints/ — Hucksters.net investigation, December 27, 2026.
 [^33]: https://dns.google/resolve?name=tdac.in.th&type=NS
 [^34]: `https://tdac.site/about/` — Agents Co., Ltd.'s separate TDAC service.
+[^35]: https://tdac.agents.co.th/ — Redirect to tdac.site, observed December 31, 2026.
