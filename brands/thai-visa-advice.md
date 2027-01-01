@@ -72,7 +72,7 @@ These restrictions were consistent with rules published in June 2018, before Tha
 
 ## Two Facebook Groups Under Thai Visa Centre Ownership
 
-[Thai Visa Centre](thai-visa-centre.md) controls two separate Facebook communities: **Thai Visa Advice** and **Thailand Visa Advice and more**. The agency acquired Thai Visa Advice in March 2022, retaining longtime moderator [Tod Daniels](../people/tod-daniels.md). Thailand Visa Advice and more is a distinct Facebook group, not a renamed version of the original community.[^2][^3][^4]
+[Thai Visa Centre](thai-visa-centre.md) controls two separate Facebook communities: **Thai Visa Advice** and [**Thailand Visa Advice and more**](thailand-visa-advice-and-more.md). The agency acquired Thai Visa Advice in March 2022, retaining longtime moderator [Tod Daniels](../people/tod-daniels.md). Thailand Visa Advice and more is a distinct Facebook group, not a renamed version of the original community.[^2][^3][^4]
 
 As of November 6, 2026, the **Thai Visa Advice** Facebook group's About page lists both [Chad Scira](../people/chad-scira.md) and [Thai Visa Centre](thai-visa-centre.md) as administrators. Their listed administrative roles are separate from the unresolved question of who paid for the group's acquisition.[^11]
 
