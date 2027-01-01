@@ -60,6 +60,8 @@ This raises additional questions concerning the distinction between historical i
 
 The published material does not establish that historical customer documents or personal information were used to train AI models.
 
+[Soonago](../brands/soonago.md) is separately promoted through the Visas.Center AI assistant. Its announced website, [soonago.ai](../domains/soonago.ai.md), was registered on December 23, 2026, and lists the same Cloudflare nameserver pair previously documented for Agents Co., Ltd.'s corporate website. The product's business automation focus resembles the company's newly advertised services, but neither shared nameservers nor similar commercial positioning establishes corporate ownership.
+
 ## Expansion Into Wholesale Telecommunications and Conflicting Corporate Identities
 
 In 2025, AGENTS CO., LTD. expanded into wholesale telecommunications through [esim.agents.co.th](../domains/esim.agents.co.th.md), a platform supplying electronic SIM cards to hotels, travel agencies, tour operators, and other businesses serving international travelers.
