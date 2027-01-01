@@ -1,6 +1,8 @@
 # THNIC Foundation
 
-**Thai Network Information Center Foundation (THNIC Foundation)** is a Thai nonprofit organization responsible for administering Thailand's `.th` and `.ไทย` domain namespaces and establishing their registration policies. On April 1, 2008, the Foundation appointed [T.H.NIC Co., Ltd.](../companies/t-h-nic-co-ltd.md) as the official domain registrar and Thai Name Server Co., Ltd. as the registry operator.[^1]
+**Thai Network Information Center Foundation (THNIC Foundation)** is a Thai nonprofit organization responsible for administering Thailand's `.th` and `.ไทย` domain namespaces and establishing their registration policies. On April 1, 2008, the Foundation appointed [T.H.NIC Co., Ltd.](../companies/t-h-nic-co-ltd.md) as the official domain registrar and [Thai Name Server Co., Ltd.](../companies/thai-name-server-co-ltd.md) as the registry operator.[^1]
+
+The registry operator maintains the domain registration database and authoritative DNS infrastructure, distinct from the registrar's administration of individual domain registrations and the Foundation's policy-setting responsibilities.[^19]
 
 The Foundation's Domain Name Registration Policy includes provisions governing complaints, bad-faith domain use, phishing, and domain suspension or revocation. These provisions have become central to questions concerning [THNIC](thnic.md)'s handling of abuse complaints submitted in April 2025 and October–November 2026, particularly its failure to explain why its published enforcement powers were not exercised or considered applicable.[^2][^3]
 
@@ -213,3 +215,5 @@ The available evidence does not establish whether the conference participants di
 [^17]: https://dns.google/resolve?name=tdac.in.th&type=NS
 
 [^18]: Multi-agency investigation request submitted by Jesse Nickles, December 31, 2026, concerning tvc.co.th, suspected immigration database disclosure, corporate ownership and THNIC accountability (non-public correspondence retained by the complainant).
+
+[^19]: https://thnic.or.th/doc/THNICFReport2024ENG.pdf — THNIC Foundation, 2024 annual report, registry and registrar responsibilities.
