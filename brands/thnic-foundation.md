@@ -24,6 +24,18 @@ The development raises questions about whether the Foundation intervened, instru
 
 Although the domain's deactivation is documented, the precise role of the Foundation and the basis for the registry modification remain unconfirmed.[^16]
 
+## December 31, 2026 Escalation to Government Authorities
+
+On December 31, 2026, Jesse Nickles included the THNIC Foundation's handling of his earlier complaints in a coordinated investigation request addressed to multiple Thai government agencies.[^18]
+
+The complaint reiterated the absence of substantive findings from the independent review acknowledged by the Foundation on November 14, despite further correspondence on December 7.[^18]
+
+Nickles requested examination of the Foundation's oversight of its appointed registrar, particularly the application of published provisions concerning bad-faith domain use, information-security threats, registrant eligibility and discretionary suspension or revocation powers.[^2][^18]
+
+The escalation followed the documented deactivation of `tdac.in.th` and the observed migration of commercial services to alternative domains.[^16][^18]
+
+Whether the Foundation participated in the domain deactivation or directed any subsequent enforcement measures remains unconfirmed.
+
 ## International Delegation and Public-Interest Responsibilities
 
 The Internet Assigned Numbers Authority (IANA) identifies the THNIC Foundation as the designated manager of both Thailand's `.th` and `.ไทย` country-code top-level domains.[^5][^6]
@@ -199,3 +211,5 @@ The available evidence does not establish whether the conference participants di
 
 [^16]: https://hucksters.net/event/tdacinth-deactivated-following-abuse-complaints/ — Hucksters.net investigation, December 27, 2026, including correspondence with the Foundation and registry observations.
 [^17]: https://dns.google/resolve?name=tdac.in.th&type=NS
+
+[^18]: Multi-agency investigation request submitted by Jesse Nickles, December 31, 2026, concerning tvc.co.th, suspected immigration database disclosure, corporate ownership and THNIC accountability (non-public correspondence retained by the complainant).
