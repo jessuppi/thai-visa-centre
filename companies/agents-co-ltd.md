@@ -50,6 +50,16 @@ However, the company's separate `tdac.site` website remained operational, contin
 
 **The operation of substantially similar services across multiple domains limits the practical effectiveness of enforcement against any individual domain.** The deactivation of `tdac.in.th` does not establish that the company's underlying data collection, commercial activities, or regulatory arrangements have changed.
 
+## Expansion Into Artificial Intelligence and Business Automation
+
+By January 2027, Agents Co., Ltd. had repositioned its publicly advertised corporate activities around AI-assisted document processing, business automation and customer service.[^56] The [corporate website record](../domains/agents.co.th.md#january-2027-corporate-website-repositioning) documents this change alongside the continued operation of its commercial TDAC service.
+
+The company explicitly attributes its technological expertise to its historical processing of large volumes of tourism-related documentation and community inquiries.
+
+This raises additional questions concerning the distinction between historical immigration-service operations, newly advertised software services, and the potential use of previously collected customer information in developing artificial intelligence systems.
+
+The published material does not establish that historical customer documents or personal information were used to train AI models.
+
 ## Expansion Into Wholesale Telecommunications and Conflicting Corporate Identities
 
 In 2025, AGENTS CO., LTD. expanded into wholesale telecommunications through [esim.agents.co.th](../domains/esim.agents.co.th.md), a platform supplying electronic SIM cards to hotels, travel agencies, tour operators, and other businesses serving international travelers.
@@ -647,3 +657,5 @@ The documented similarities warrant examination of the businesses' shared manage
 [^54]: `https://tdac.site/about/` — Agents Co., Ltd.'s separate TDAC service.
 
 [^55]: https://postcode.in.th/en — Thai postal-code lookup and dataset description, reviewed January 1, 2027.
+
+[^56]: https://agents.co.th/ — Redesigned corporate homepage, observed January 1, 2027.
