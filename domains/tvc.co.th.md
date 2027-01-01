@@ -128,6 +128,28 @@ On October 21, 2026, Jesse Nickles complained to [THNIC](../brands/thnic.md) abo
 
 On October 29, THNIC representative [Suthida Tepaloon](../people/suthida-tepaloon.md) confirmed that the complaint had been forwarded to the domain registrant with a request to review and update the disputed webpage. On November 5, she confirmed that THNIC's executive management and Legal Team were reviewing the matter. On November 10, she stated that THNIC would maintain the domain's operation unless presented with an explicit court order or official order from a competent Thai government authority directing its suspension. As of November 12, THNIC had not confirmed whether the registrant had responded or removed the disputed content.[^1]
 
+## December 2026 Multi-Agency Investigation Request
+
+On December 31, 2026, Jesse Nickles submitted a coordinated investigation request to Thai cybercrime, data protection, immigration, anti-corruption and corporate regulatory authorities concerning the suspected unauthorized disclosure of immigration photographs subsequently published on `tvc.co.th`.[^742]
+
+The complaint requested preservation and examination of original immigration database records, access logs and disclosure histories to establish the source of the photographs and identify any government officials or private individuals involved.[^742]
+
+Nickles also requested examination of the beneficial ownership and operational relationships between:
+
+- [Agents Co., Ltd.](../companies/agents-co-ltd.md)
+- [TVC. Visa Agent Co., Ltd.](../companies/tvc-visa-agent-co-ltd.md)
+- [TVC Co., Ltd.](../companies/tvc-co-ltd.md)
+
+The submission cited relevant provisions of Thailand's Personal Data Protection Act, Criminal Code, Computer Crime Act and Foreign Business Act.[^742]
+
+### ThaiCERT Referral and ETDA Complaint Registration
+
+Later that day, the National Cyber Security Agency (NCSA), through ThaiCERT, recommended that the suspected unauthorized access and disclosure of immigration data be referred to the Cyber Crime Investigation Bureau (CCIB) for investigation and potential legal action.[^743]
+
+The Electronic Transactions Development Agency's Online Fraud and Complaint Center subsequently assigned complaint reference **WO271236562420**, confirming that its officers would coordinate with the relevant authorities.[^744]
+
+These responses establish the receipt and administrative handling of the complaint. They do not yet establish the origin of the photographs, official misconduct, unlawful corporate arrangements or the opening of a formal criminal investigation.
+
 ## Thai Visa Centre's Review Statistics Contain Unexplained Discrepancies
 
 Thai Visa Centre promotes a 4.9-star reputation based on thousands of supposedly verified customer reviews. Its published figures, however, cannot be reconciled from the information supplied by the company.
@@ -12642,3 +12664,9 @@ The available evidence does not establish that applicants have made unnecessary 
 [^740]: https://phrae.immigration.go.th/wp-content/uploads/2024/06/Immigration_Act_B.E._2522.pdf — Immigration Act B.E. 2522, Sections 12 and 22.
 
 [^741]: https://tvc.co.th/id/law/documents/act2522k — Thai Visa Centre's archived consolidated Immigration Act.
+
+[^742]: Multi-agency investigation request submitted by Jesse Nickles, December 31, 2026, concerning tvc.co.th, suspected immigration database disclosure, corporate ownership and THNIC accountability (non-public correspondence retained by the complainant).
+
+[^743]: ThaiCERT/NCSA response to Jesse Nickles, December 31, 2026, recommending contact with the Cyber Crime Investigation Bureau (non-public correspondence retained by the complainant).
+
+[^744]: ETDA Online Fraud and Complaint Center response, December 31, 2026, assigning complaint reference WO271236562420 and confirming coordination with relevant authorities (non-public correspondence retained by the complainant).
