@@ -58,19 +58,41 @@ On the same date, Nickles separately submitted a formal complaint to the [THNIC 
 
 **Together, these five submissions sought individual domain assessments, examination of potentially related registrations, and independent oversight of the registrar's complaint-handling practices.** The requests were distinct: they did not assume that every reported domain violated THNIC's policies, but sought documented determinations applying the relevant provisions.
 
-## Deactivation of tdac.in.th (December 2026)
+## December 2026–January 2027 Domain Deactivations and Multi-Agency Intervention
 
-Between December 11 and 18, 2026, Jesse Nickles renewed his complaints concerning immigration-related websites associated with Thai Visa Centre through several Thai government agencies.[^14]
+Between December 11 and 18, 2026, Jesse Nickles renewed his complaints concerning immigration-related websites associated with Thai Visa Centre and Agents Co., Ltd. through several Thai government agencies.[^14]
 
 On December 16, ETDA confirmed that two longstanding complaints were being handled by the Bureau of Technology Crime Prevention and Suppression.[^14]
 
-On December 25, the registration record for [tdac.in.th](../domains/tdac.in.th.md) was modified to list `NS-INACTIVE.THNIC.CO.TH` as its nameserver. Two days later, the domain returned an `NXDOMAIN` response through Google Public DNS, despite its registration remaining active until March 27, 2035.[^14][^15]
+The subsequent developments include:
 
-**The domain ceased resolving nearly 20 months after THNIC acknowledged the original phishing complaint on April 18, 2025.**[^2][^14]
+| Date | Documented development |
+|---|---|
+| December 22, 2026 | The registration record for [90day.in.th](../domains/90day.in.th.md) listed `NS-INACTIVE.THNIC.CO.TH` as its nameserver. |
+| December 25, 2026 | The registration record for [tdac.in.th](../domains/tdac.in.th.md) was modified to list the same inactive THNIC nameserver. |
+| December 27, 2026 | Public DNS queries confirmed that `tdac.in.th` returned NXDOMAIN despite retaining an active domain registration until March 27, 2035.[^14][^15] |
+| December 31, 2026 | ThaiCERT and ETDA responded to renewed complaints concerning [tvc.co.th](../domains/tvc.co.th.md), suspected unauthorized disclosure of immigration photographs, and THNIC's enforcement responsibilities.[^16][^17] |
+| January 1, 2027 | Further investigations established that eleven associated registered domains and one immigration-services subdomain were inactive or no longer resolving. See the [domain records](../readme.md#domains). |
 
-The deactivation raises questions about what ultimately prompted the change, whether THNIC exercised its enforcement powers under Section 17, and why the earlier complaints remained without a documented determination for so long.
+The documented DNS changes affected websites previously reported to THNIC for alleged government impersonation, misleading commercial practices, unauthorized publication of personal information, and defamation.
 
-No formal explanation for the deactivation has been identified.[^14]
+### Inter-Agency Coordination
+
+Correspondence received during December 2026 documents complaint handling by ETDA's Online Complaint Center, the Bureau of Technology Crime Prevention and Suppression, and the National Cyber Security Agency through ThaiCERT.
+
+ThaiCERT subsequently recommended referring the suspected immigration database disclosure to the Cyber Crime Investigation Bureau (CCIB).
+
+ETDA assigned complaint reference `WO271236562420` to the December 31 investigation request and confirmed that its officers would coordinate with relevant authorities.[^16][^17]
+
+### Outstanding Questions Concerning THNIC Accountability
+
+Despite the substantial number of affected domains, no formal explanation has been identified establishing which authorities initiated the DNS changes, what policy violations were determined, or whether administrative or criminal investigations remain ongoing.
+
+The documented inactive nameserver assignments raise further questions concerning THNIC's application of its enforcement powers, particularly given its earlier responses directing complainants toward external authorities.
+
+**The first documented TDAC domain deactivation occurred nearly 20 months after THNIC acknowledged the original phishing complaint on April 18, 2025.**[^2][^14]
+
+The chronology establishes that multiple domain deactivations followed longstanding complaints and renewed government correspondence. It does not independently establish which agency ordered each intervention or whether THNIC acted voluntarily.
 
 ## Enforcement Powers and Unanswered Policy Questions
 
@@ -104,3 +126,6 @@ Despite the eighteen-month interval and involvement of different representatives
 
 [^14]: https://hucksters.net/event/tdacinth-deactivated-following-abuse-complaints/ — Hucksters.net investigation, December 27, 2026, including the registry record and complaint correspondence.
 [^15]: https://dns.google/resolve?name=tdac.in.th&type=NS
+
+[^16]: ThaiCERT/NCSA response to Jesse Nickles, December 31, 2026, recommending referral to CCIB (private correspondence).
+[^17]: ETDA Online Complaint Center response, December 31, 2026, complaint reference WO271236562420 (private correspondence).
