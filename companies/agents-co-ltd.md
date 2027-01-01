@@ -22,6 +22,20 @@ A THNIC WHOIS record dated October 24, 2026 also identifies AGENTS CO., LTD. as 
 
 The company's website describes 90day.in.th as an immigration reporting service and identifies [asq.in.th](../domains/asq.in.th.md) as its Ask Thailand community platform.[^4]
 
+### Additional Domain Registrations
+
+Historical reverse-WHOIS results identify five domains associated with AGENTS CO., LTD.:[^5]
+
+- [agents.co.th](../domains/agents.co.th.md) — January 2020
+- [90day.in.th](../domains/90day.in.th.md) — October 2025
+- [ask.in.th](../domains/ask.in.th.md) — December 2025
+- `postcode.in.th` — December 2025
+- [thim.in.th](../domains/thim.in.th.md) — May 2026
+
+The postcode.in.th website provides a bilingual Thai postal-code directory based on an open-source geographic dataset. Its connection to immigration-related commercial activities remains unestablished.[^55]
+
+These historical records do not necessarily represent the company's complete or current domain portfolio.
+
 ## Continued TDAC Operations Across Multiple Domains
 
 Agents Co., Ltd. has operated its commercial Thailand Digital Arrival Card services through multiple domains:
@@ -631,3 +645,5 @@ The documented similarities warrant examination of the businesses' shared manage
 
 [^53]: https://hucksters.net/event/tdacinth-deactivated-following-abuse-complaints/ — Hucksters.net investigation, December 27, 2026.
 [^54]: `https://tdac.site/about/` — Agents Co., Ltd.'s separate TDAC service.
+
+[^55]: https://postcode.in.th/en — Thai postal-code lookup and dataset description, reviewed January 1, 2027.
