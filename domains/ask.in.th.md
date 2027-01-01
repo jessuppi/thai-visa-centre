@@ -1,6 +1,6 @@
 # ask.in.th
 
-`ask.in.th` operates under the Ask Thailand brand, publishing discussions concerning immigration, tourism, accommodation and commercial visa services.
+`ask.in.th` operates under the [Ask Thailand](../brands/ask-thailand.md) brand, publishing discussions concerning immigration, tourism, accommodation and commercial visa services.
 
 Historical reverse-WHOIS records associate the domain with [Agents Co., Ltd.](../companies/agents-co-ltd.md), dating its registration to December 2025.[^1]
 
