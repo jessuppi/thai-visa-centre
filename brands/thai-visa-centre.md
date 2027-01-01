@@ -1171,15 +1171,19 @@ Thai Visa Centre’s own legal archive reproduces that directory in a snapshot d
 
 The public materials reviewed establish that Thai Visa Centre advertises LTR consultation and that neither its brand nor those identified operating companies appears in the published Certified Agency list. They do not establish whether the consultation is limited to advice or document support, whether a listed agency handles representation, or whether a referral or commercial arrangement exists. They also do not establish that Thai Visa Centre or its companies have breached a requirement. The material leaves unclear who would represent a customer in an LTR application and whether another provider would be involved.
 
-## December 2026 TDAC Domain Deactivation and Continued Commercial Operations
+## December 2026–January 2027 Domain Deactivations and Commercial Migration
 
-Nearly 20 months after the initial abuse complaint concerning [tdac.in.th](../domains/tdac.in.th.md), the domain ceased resolving in December 2026.[^138]
+Following nearly two years of abuse complaints and renewed correspondence with Thai government agencies throughout December 2026, eleven domains associated with Thai Visa Centre and Agents Co., Ltd. became inactive or ceased resolving by January 1, 2027.[^138] See the [domain records](../readme.md#domains).
 
-The website had formed part of Thai Visa Centre's wider network of immigration platforms and was explicitly identified by the agency in May 2025 as being operated by [Agents Co., Ltd.](../companies/agents-co-ltd.md).[^1]
+These included the agency's former primary website, [tvc.co.th](../domains/tvc.co.th.md), its commercial referral domain [tvc.in.th](../domains/tvc.in.th.md), numerous unofficial immigration-related websites, and both domains associated with its Ask Thailand discussion platform.
 
-Despite the deactivation, Agents continued offering substantially similar commercial TDAC services through [tdac.site](../domains/tdac.site.md).[^138][^139]
+The private immigration-services portal [evisa.tvc.co.th](../domains/evisa.tvc.co.th.md) also ceased resolving.
 
-**The loss of the original domain did not dismantle Thai Visa Centre's wider commercial immigration network.** The continued availability of alternative platforms establishes that domain-level intervention alone does not necessarily address the broader concerns surrounding commercial immigration assistance and travelers' personal information.
+However, Thai Visa Centre had already announced its transition to [Visas.Center](visas-center.md), while [Agents Co., Ltd.](../companies/agents-co-ltd.md) continued providing commercial TDAC services through [tdac.site](../domains/tdac.site.md).[^1][^139][^145]
+
+The authorities have not publicly confirmed the reasons for the individual DNS changes or established that the underlying businesses have ceased operating.
+
+**These developments document a substantial contraction of the network's historical domain infrastructure, alongside the continued operation of its commercial services under alternative domains and branding.**
 
 ## Negative SEO Allegations and Commercial Competition (2025–2026)
 
