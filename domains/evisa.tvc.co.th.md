@@ -401,6 +401,13 @@ The company should provide directly accessible privacy and contractual notices a
 
 The available evidence does not establish that existing customers have never received appropriate privacy notices or that the company has violated the PDPA in particular transactions.
 
+## January 2027 DNS Deactivation
+
+As of January 1, 2027, `evisa.tvc.co.th` returns NXDOMAIN alongside its parent domain, [tvc.co.th](tvc.co.th.md).[^13]
+
+It remains unclear whether the immigration-services platform has migrated elsewhere and how previously collected customer documents and immigration records are being retained or transferred.
+
+
 ## References
 
 [^1]: `https://evisa.tvc.co.th/`
@@ -420,3 +427,5 @@ The available evidence does not establish that existing customers have never rec
 [^11]: https://tvc.co.th/client-portal-ios — Official iPhone and iPad client portal installation guide, retrieved November 27, 2026.
 
 [^12]: https://www.mdes.go.th/law/detail/1905-Personal-Data-Protection-Act--B-E--2562--2019- — Ministry of Digital Economy and Society, English translation of the Personal Data Protection Act, particularly Sections 23 and 37, pages 9 and 16.
+
+[^13]: https://dns.google/resolve?name=evisa.tvc.co.th&type=A — Google Public DNS lookup, January 1, 2027.
