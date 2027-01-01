@@ -8,6 +8,14 @@ The company's [agents.co.th](agents.co.th.md) website also identifies `asq.in.th
 
 These records establish the company's stated contractual role and the shared contact information. They do not independently establish legal ownership of either domain during the earlier pandemic period.
 
+## Domain Registration
+
+According to a November 9, 2026 THNIC WHOIS record, `asq.in.th` was registered on January 30, 2021.[^40]
+
+The domain uses the same Cloudflare nameserver pair as [agents.co.th](agents.co.th.md), [tvc.co.th](tvc.co.th.md), and [thim.in.th](thim.in.th.md): `heather.ns.cloudflare.com` and `justin.ns.cloudflare.com`.
+
+Although the public registration record does not disclose the holder's identity, the website's published contractual documents separately identify AGENTS CO., LTD. as its operator.
+
 ## March–July 2021 Commercial Travel Communities
 
 On March 29, 2021, Thai Visa Centre used its designated Forum Sponsor account on ThaiVisa.com to promote its ASQ hotel-booking platform and an associated Facebook community named **ASQ Hotels & Reviews**.[^16]
@@ -570,3 +578,5 @@ The evidence does not establish deliberate manipulation of the summary, but illu
 [^38]: https://asq.in.th/question/what-are-the-best-options-and-agencies-for-applying-for-a-non-o-retirement-visa-in-udon-thani-thailand
 
 [^39]: https://ask.in.th/question/what-are-the-best-options-and-costs-for-applying-for-a-retirement-visa-in-thailand
+
+[^40]: https://www.whois.com/whois/asq.in.th — THNIC WHOIS record captured November 9, 2026.
