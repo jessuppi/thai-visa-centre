@@ -10,7 +10,7 @@ The assistant's attribution opens a promotional panel describing technology inte
 
 The panel invites selected companies to participate in commercial technology partnerships and provides the following contact details:
 
-- Website: https://soonago.ai/ (announced as forthcoming).
+- Website: [soonago.ai](../domains/soonago.ai.md) (announced as forthcoming).
 - Email: abouttime@soonago.ai.
 
 This commercial positioning closely resembles the January 2027 repositioning of [Agents Co., Ltd.](../companies/agents-co-ltd.md) toward AI-assisted business software and customer-service automation.
