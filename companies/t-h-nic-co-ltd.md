@@ -119,9 +119,28 @@ The available evidence does not establish that any of the reported immigration-r
 
 Nevertheless, preventive reservation deserves consideration as a means of reducing future confusion between government immigration services and privately operated commercial websites.
 
+## December 2026 Regulatory Escalation
+
+On December 31, 2026, Jesse Nickles requested that Thai authorities independently examine T.H.NIC Co., Ltd.'s handling of repeated abuse complaints involving websites associated with Thai Visa Centre.[^6]
+
+The complaint specifically raised questions concerning:
+
+- The registrar's interpretation of its discretionary enforcement powers.
+- Its handling of reports of suspected unauthorized disclosures of immigration records.
+- Verification of domain holders and their continuing corporate eligibility.
+- The relationship between previous domain abuse reports and subsequent domain deactivations or redirects.
+
+T.H.NIC Co., Ltd. issued an automated acknowledgment stating that its staff would review the correspondence. No substantive decision concerning this latest complaint had been identified as of December 31.[^7]
+
+Nickles also informed the authorities that he was preparing additional police complaints and an appropriately redacted public chronology of the registrar's handling of the reported incidents.[^6]
+
 [^1]: https://thnic.or.th/en/registryregistrar-eng/
 [^2]: https://thnic.or.th/doc/thPolicy-EN-MAR2024.pdf
 [^3]: THNIC correspondence, February 27–May 1, 2025 and October 21–November 12, 2026 (private correspondence; cases QWK-ZGJNX-001, VRK-ZLCQS-392, SKW-BDLDD-392, and QLL-SSKGH-073).
 [^4]: Formal complaints submitted by Jesse Nickles to `abuse@thnic.co.th` and the THNIC Foundation on November 12, 2026, concerning `tdac.in.th`, `agents.co.th`, `tdac.agents.co.th`, `90day.in.th`, multiple immigration-related domain registrations, and independent review of registrar enforcement (private correspondence).
 
 [^5]: https://guideline.thnic.co.th/home — T.H.NIC Co., Ltd., Domain Name Registration Guidelines, particularly Sections 2.2, 2.5 and 2.6, examined November 26, 2026.
+
+[^6]: Multi-agency investigation request submitted by Jesse Nickles, December 31, 2026, concerning tvc.co.th, suspected immigration database disclosure, corporate ownership and THNIC accountability (non-public correspondence retained by the complainant).
+
+[^7]: Automated T.H.NIC Co., Ltd. acknowledgment of the December 31, 2026 investigation request (non-public correspondence retained by the complainant).
