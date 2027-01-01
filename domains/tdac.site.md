@@ -31,21 +31,36 @@ If any passport in a group belongs to an existing Thai Visa Centre customer, the
 
 Thailand's official government TDAC submission service remains free.[^4]
 
-## Passport Uploads and Retention of Personal Information
+## Passport Uploads, AI Processing and Data Protection
 
-The redesigned platform invites customers to upload photographs or PDF copies of passports, flight tickets and booking documents.[^1]
+The website encourages travelers to upload passports, airline tickets and accommodation documents to simplify completion of their Thailand Digital Arrival Card (TDAC).[^1]
 
-The website states that uploaded documents and application answers are retained for reuse and that customers can delete them following submission.
+Its privacy policy, updated December 26, 2026, discloses several additional data-processing arrangements:[^6]
 
-This functionality raises additional questions concerning:
+- External providers extract information from uploaded documents.
+- Passport and travel information may be submitted to an external accuracy-checking service even when travelers complete the application manually.
+- External language services may process conversations and relevant application answers, potentially including health and contact information.
+- Certain personal information may be processed by external voice transcription and speech synthesis services.
+- Personal information may be shared with affiliated companies under common control for marketing purposes.
 
-- Retention periods for passport documents and immigration information.
-- Verification of permanent deletion, including backup copies.
-- Access to documents associated with family or group submissions.
-- Data sharing between Agents Co., Ltd. and related commercial operations.
-- The identity and responsibilities of the relevant data controllers.
+The policy also describes application deletion functionality, document retention, temporary upload cleanup and measures intended to limit retention by external service providers.[^6]
 
-The advertised deletion functionality does not independently establish how customer information is stored, shared or ultimately destroyed.
+However, several questions remain:
+
+- Which external companies process travelers' personal information?
+- In which countries is this information processed and stored?
+- What contractual restrictions govern retention, secondary use and AI model training?
+- How is permanent deletion verified, including backup copies?
+- Who can access documents associated with family or group submissions?
+- Which affiliated companies receive personal information for marketing purposes?
+- Which entities act as data controllers?
+- What safeguards apply to sensitive health information?
+
+The website's separate data protection policy, dated April 2, 2025, describes contractual safeguards and restrictions concerning third-party processing of personal information.[^7]
+
+Thailand's Personal Data Protection Act (PDPA) establishes requirements concerning data minimization, transparency, overseas data transfers and the responsibilities of personal data processors.[^8]
+
+The published policies describe the operator's stated practices but do not independently establish whether those safeguards are implemented or whether the processing complies with applicable legislation.
 
 ## Integration With Visas.Center
 
@@ -60,3 +75,6 @@ These developments document continued commercial operations following the deacti
 [^3]: https://hucksters.net/event/tdacinth-deactivated-following-abuse-complaints/
 [^4]: https://tdac.immigration.go.th/
 [^5]: https://tdac.agents.co.th/ — Redirect to tdac.site, observed December 31, 2026.
+[^6]: https://tdac.site/policy/privacy/ — TDAC Privacy Policy, updated December 26, 2026.
+[^7]: https://tdac.site/policy/data-protection/ — TDAC Data Protection Policy, updated April 2, 2025.
+[^8]: https://mdes.go.th/law/detail/3577-Personal-Data-Protection-Act-B-E--2562--2019 — Thailand Personal Data Protection Act B.E. 2562 (2019), Ministry of Digital Economy and Society.
