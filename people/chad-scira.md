@@ -84,6 +84,18 @@ Nickles identifies the repeated appearance of promotional accounts across relate
 
 Scira's documented administrative involvement in Thai Visa Centre's Facebook community establishes a direct connection to the agency's social media operations, although it does not independently establish his control of the suspected sockpuppet accounts.
 
+## December 2026–January 2027 Commercial Restructuring
+
+By January 1, 2027, eleven domains and one subdomain associated with [Thai Visa Centre](../brands/thai-visa-centre.md) and [Agents Co., Ltd.](../companies/agents-co-ltd.md) had become inactive or ceased resolving following longstanding abuse complaints and renewed correspondence with Thai government agencies. See the [domain records](../readme.md#domains).
+
+Commercial immigration services nevertheless continued through [Visas.Center](../brands/visas-center.md) and [tdac.site](../domains/tdac.site.md).
+
+These developments coincided with the repositioning of Agents Co., Ltd. toward AI-assisted business automation and the emergence of [Soonago](../brands/soonago.md), whose [domain](../domains/soonago.ai.md) was registered on December 23, 2026, using the same Cloudflare nameserver pair previously documented for several associated websites.
+
+Given Scira's historically documented association with Thai Visa Centre, these developments warrant further examination of his current operational responsibilities, software development activities and potential commercial interests.
+
+The available evidence does not independently establish his ownership or control of the newly introduced brands, companies or domains.
+
 ## References
 
 [^1]: https://www.nationthailand.com/news/30392449
