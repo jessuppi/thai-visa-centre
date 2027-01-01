@@ -140,6 +140,18 @@ Public company-record services report that TVC. Visa Agent Co., Ltd.’s latest 
 
 This differs from the company’s broad registered business category for commission-agent services described above. The filing description does not identify the company’s revenue sources or establish whether it provided visa services, held any particular licence, or acted improperly. It documents the business category and description reported in its latest filing.
 
+## January 2027 Domain Deactivation and Corporate Accountability
+
+As of January 1, 2027, [tvc.co.th](../domains/tvc.co.th.md) returns NXDOMAIN despite previously being defended by THNIC on the basis of its correspondence to the registered name TVC. Visa Agent Co., Ltd.
+
+Thai Visa Centre subsequently continued advertising immigration services under the [Visas.Center](../brands/visas-center.md) brand.
+
+The replacement website does not independently establish whether TVC. Visa Agent Co., Ltd. remains responsible for the agency's commercial operations.
+
+Outstanding questions concern existing customer contracts, advance payments, refund obligations, historical immigration records and the identity of the legal entity contracting with new customers.
+
+The domain deactivation and rebranding do not establish that the company's existing legal or contractual obligations have been extinguished.
+
 ## References
 
 [^1]: https://www.dataforthai.com/company/0115563017485/
