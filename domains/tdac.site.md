@@ -62,6 +62,26 @@ Thailand's Personal Data Protection Act (PDPA) establishes requirements concerni
 
 The published policies describe the operator's stated practices but do not independently establish whether those safeguards are implemented or whether the processing complies with applicable legislation.
 
+### Session Recording and Behavioral Analytics
+
+The December 2026 privacy policy discloses the use of third-party session recording technology on the TDAC application form and selected informational pages.[^6]
+
+The recordings include navigation behavior, clicks, scrolling, pointer movements and device information.
+
+The operator states that text is masked before transmission and that form fields, health declaration controls, photographs and uploaded documents are excluded. Session recording respects Global Privacy Control (GPC), although conventional Do Not Track signals do not affect the selection of analytics and advertising tags.
+
+The identity of the session recording provider, its retention periods and the effectiveness of the stated masking mechanisms remain independently unverified.
+
+### Personal Data Sharing Between Affiliated Companies
+
+Both the privacy policy and the separate data protection policy expressly permit personal information to be shared with companies under common ownership or control for marketing and promotional purposes.[^6][^7]
+
+Neither policy identifies the specific affiliated companies covered by this arrangement or explicitly excludes passport and health information from this marketing-related provision.
+
+This warrants further examination given the documented commercial integration between Agents Co., Ltd., Thai Visa Centre and Visas.Center.
+
+The policy language establishes that such sharing is contemplated, but does not independently establish which companies have received personal information or which categories of information have actually been shared.
+
 ## Integration With Visas.Center
 
 The redesigned TDAC platform links directly to [visas.center](visas.center.md), the announced successor website of Thai Visa Centre, and promotes associated VIP airport arrival services.[^1]
