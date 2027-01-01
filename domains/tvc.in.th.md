@@ -33,6 +33,10 @@ These historical publications establish that `tvc.in.th` functioned as a commerc
 
 They do not establish that the agency circumvented banking requirements or falsely represented itself as a government-appointed visa agent.
 
+## January 2027 DNS Deactivation
+
+As of January 1, 2027, `tvc.in.th` returns NXDOMAIN, interrupting its previously documented redirect chain through `thaivisacentre.com` to `tvc.co.th`.[^4]
+
 ## References
 
 - `https://tvc.in.th/`
@@ -46,3 +50,5 @@ They do not establish that the agency circumvented banking requirements or false
 [^2]: https://aseannow.com/topic/1282832-agent-wanted-to-open-bank-account/ — January 7–8, 2023.
 
 [^3]: https://aseannow.com/topic/1305125-recommended-firmcompany-to-purchase-thai-elite-visa/ — August 30, 2023.
+
+[^4]: https://dns.google/resolve?name=tvc.in.th&type=NS — Google Public DNS lookup, January 1, 2027.
