@@ -8,6 +8,17 @@ In a [May 2025 ASEAN NOW discussion](../threads/2025-05-01-asean-now-fake-tdac-e
 
 The company's website identifies **AGENTS CO., LTD.**, registered in Thailand on **December 12, 2019**, under company registration number **0115562031107**. These details are provided by the company itself and do not independently establish historical domain ownership or government affiliation.[^1]
 
+## Domain Registration
+
+A THNIC WHOIS record captured December 5, 2026 identifies AGENTS CO., LTD. as the registered holder of `agents.co.th`.[^13]
+
+- Registration date: January 7, 2020
+- Expiration date: January 6, 2035
+- Registrar: [T.H.NIC Co., Ltd.](../companies/t-h-nic-co-ltd.md)
+- Nameservers: `heather.ns.cloudflare.com` and `justin.ns.cloudflare.com`
+
+The registration record independently corroborates the company's identification as the operator of its corporate website.
+
 ## Formal THNIC Domain Abuse Complaint (November 2026)
 
 On November 12, 2026, Jesse Nickles submitted a formal complaint to [THNIC](../brands/thnic.md) requesting an investigation into the use of `agents.co.th` and its lower-level domain, [tdac.agents.co.th](tdac.agents.co.th.md). The complaint concerned a privately operated Thailand Digital Arrival Card submission service associated with [Agents Co., Ltd.](../companies/agents-co-ltd.md), including an $8 early-submission option and the collection of travelers' passport details, identity information, and travel records.[^4]
@@ -397,3 +408,5 @@ The available evidence does not establish that particular travelers have suffere
 [^11]: https://agents.co.th/tdac-apply/about/ — Commercial TDAC service description, including group submissions and privacy-focused document distribution, reviewed November 27, 2026.
 
 [^12]: https://mdes.go.th/law/detail/3577-Personal-Data-Protection-Act-B-E--2562--2019 — Ministry of Digital Economy and Society, English translation of Thailand's Personal Data Protection Act, particularly Sections 25 and 32, pages 10 and 14.
+
+[^13]: https://www.whois.com/whois/agents.co.th — THNIC WHOIS record captured December 5, 2026.
