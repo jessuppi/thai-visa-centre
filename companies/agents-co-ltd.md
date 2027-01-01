@@ -36,19 +36,19 @@ The postcode.in.th website provides a bilingual Thai postal-code directory based
 
 These historical records do not necessarily represent the company's complete or current domain portfolio.
 
-## Continued TDAC Operations Across Multiple Domains
+## December 2026–January 2027 Domain Deactivations and Continued Operations
 
-Agents Co., Ltd. has operated its commercial Thailand Digital Arrival Card services through multiple domains:
+Between December 22, 2026 and January 1, 2027, numerous immigration-related domains associated with Agents Co., Ltd. ceased resolving, including [90day.in.th](../domains/90day.in.th.md), [tdac.in.th](../domains/tdac.in.th.md), [dtv.in.th](../domains/dtv.in.th.md), [eta.in.th](../domains/eta.in.th.md), [ltr.in.th](../domains/ltr.in.th.md), and [thim.in.th](../domains/thim.in.th.md).[^53]
 
-- [tdac.in.th](../domains/tdac.in.th.md)
-- [tdac.agents.co.th](../domains/tdac.agents.co.th.md)
-- [tdac.site](../domains/tdac.site.md)
+The company's associated Ask Thailand discussion platforms, [asq.in.th](../domains/asq.in.th.md) and [ask.in.th](../domains/ask.in.th.md), also ceased resolving.
 
-By November 2026, `tdac.in.th` redirected visitors to `tdac.agents.co.th`. In December 2026, the original domain ceased resolving following nearly 20 months of abuse complaints.[^53]
+Despite these developments, Agents Co., Ltd. continues operating commercial TDAC services through [tdac.site](../domains/tdac.site.md), incorporating AI-assisted document processing, passport uploads and additional travel services.[^54]
 
-However, the company's separate `tdac.site` website remained operational, continuing to advertise paid advance submissions and additional commercial travel services.[^53][^54]
+Its corporate website, [agents.co.th](../domains/agents.co.th.md), has simultaneously been repositioned around artificial intelligence and business automation.[^56]
 
-**The operation of substantially similar services across multiple domains limits the practical effectiveness of enforcement against any individual domain.** The deactivation of `tdac.in.th` does not establish that the company's underlying data collection, commercial activities, or regulatory arrangements have changed.
+The company's published policies continue permitting personal data processing by external service providers and marketing-related information sharing with affiliated companies. See the [TDAC site's privacy disclosures](../domains/tdac.site.md#passport-uploads-ai-processing-and-data-protection).
+
+**The disappearance of these domains does not establish that the company's underlying commercial operations, customer databases or regulatory arrangements have been terminated.**
 
 ## Expansion Into Artificial Intelligence and Business Automation
 
