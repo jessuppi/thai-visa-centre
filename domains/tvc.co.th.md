@@ -12,6 +12,17 @@ However, no Thai company registration under the exact name **Thai Visa Centre** 
 
 Elsewhere on the page, the agency acknowledges operating [aq.in.th](aq.in.th.md) and [tp.in.th](tp.in.th.md) during the COVID-19 pandemic. This establishes a publicly acknowledged operational connection without independently proving historical domain ownership.[^3]
 
+### Registration Timing and Shared Nameservers
+
+Historical WHOIS records date the registration of `tvc.co.th` to August 19, 2020, just one day after the incorporation of [TVC. Visa Agent Co., Ltd.](../companies/tvc-visa-agent-co-ltd.md) and 15 days after the August 2020 police raid involving Thai Visa Centre.[^745]
+
+An October 2, 2026 registration record lists the same two Cloudflare nameservers recorded for [agents.co.th](agents.co.th.md), [thim.in.th](thim.in.th.md), and [asq.in.th](asq.in.th.md) in October–December 2026:[^745][^746][^747][^748]
+
+- `heather.ns.cloudflare.com`
+- `justin.ns.cloudflare.com`
+
+These records provide additional chronological and technical context for the documented relationships between Thai Visa Centre and its associated websites, although shared nameservers alone do not establish common ownership.
+
 ### Legally Binding Agreements Do Not Identify the Registered Contracting Entity
 
 Thai Visa Centre's published Terms & Conditions expressly describe themselves as a legally binding agreement between customers and **THAI VISA CENTRE**. The agreement covers website services, billing, payments, liability limitations, and disputes.[^519]
@@ -12670,3 +12681,11 @@ The available evidence does not establish that applicants have made unnecessary 
 [^743]: ThaiCERT/NCSA response to Jesse Nickles, December 31, 2026, recommending contact with the Cyber Crime Investigation Bureau (non-public correspondence retained by the complainant).
 
 [^744]: ETDA Online Fraud and Complaint Center response, December 31, 2026, assigning complaint reference WO271236562420 and confirming coordination with relevant authorities (non-public correspondence retained by the complainant).
+
+[^745]: https://www.whoxy.com/whois/tvc.co.th — Saved WHOIS record captured October 2, 2026, reviewed January 1, 2027.
+
+[^746]: https://www.whois.com/whois/agents.co.th — THNIC WHOIS record captured December 5, 2026.
+
+[^747]: https://www.whoxy.com/whois/thim.in.th — Saved WHOIS record captured October 24, 2026.
+
+[^748]: https://www.whois.com/whois/asq.in.th — THNIC WHOIS record captured November 9, 2026.
