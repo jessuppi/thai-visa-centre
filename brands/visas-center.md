@@ -6,6 +6,8 @@ Its website, [visas.center](../domains/visas.center.md), announces the migration
 
 The website identifies [Agents Co., Ltd.](../companies/agents-co-ltd.md) as a sister company involved in developing its immigration technology.[^1]
 
+The website's AI assistant identifies its underlying technology as [Soonago Engine](soonago.md). Its attribution promotes business automation partnerships and directs prospective partners to [soonago.ai](../domains/soonago.ai.md). The relationship between Soonago, Agents Co., Ltd. and the legal entity operating Visas.Center remains unverified.
+
 The registration status of the brand and the precise legal entity responsible for its commercial activities remain unverified.
 
 ## Continued Operations Following Domain Deactivations
