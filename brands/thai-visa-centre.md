@@ -1181,6 +1181,15 @@ The private immigration-services portal [evisa.tvc.co.th](../domains/evisa.tvc.c
 
 However, Thai Visa Centre had already announced its transition to [Visas.Center](visas-center.md), while [Agents Co., Ltd.](../companies/agents-co-ltd.md) continued providing commercial TDAC services through [tdac.site](../domains/tdac.site.md).[^1][^139][^145]
 
+### Chronology of Recent Developments
+
+- **December 11–18, 2026:** Renewed complaints were submitted to multiple Thai government agencies, as documented in the [tdac.in.th record](../domains/tdac.in.th.md).
+- **December 16, 2026:** ETDA confirmed that two longstanding complaints were being handled by the Bureau of Technology Crime Prevention and Suppression.
+- **December 25, 2026:** The `tdac.in.th` registry record was updated to list an inactive THNIC nameserver.
+- **December 27, 2026:** NXDOMAIN status was verified for `tdac.in.th`.[^138]
+- **December 31, 2026:** Thai Visa Centre's migration to Visas.Center was publicly documented.[^145] ThaiCERT recommended referral to the Cyber Crime Investigation Bureau, and ETDA registered a further complaint, as recorded in the [tvc.co.th investigation record](../domains/tvc.co.th.md).
+- **January 1, 2027:** Eleven historical domains were documented as inactive or non-resolving, while successor platforms remained operational. See the [domain records](../readme.md#domains).
+
 The authorities have not publicly confirmed the reasons for the individual DNS changes or established that the underlying businesses have ceased operating.
 
 **These developments document a substantial contraction of the network's historical domain infrastructure, alongside the continued operation of its commercial services under alternative domains and branding.**
