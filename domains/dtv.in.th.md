@@ -465,6 +465,10 @@ These omissions could affect application timing, international travel arrangemen
 
 The available evidence does not establish that applicants have suffered financial losses because of these omissions.
 
+## January 2027 DNS Deactivation
+
+As of January 1, 2027, public DNS queries for `dtv.in.th` return NXDOMAIN. This follows comparable DNS changes affecting several other immigration-related domains registered by Agents Co., Ltd. The precise date and reason for its removal from public DNS remain unconfirmed.[^31]
+
 ## References
 
 [^1]: `https://dtv.in.th/`
@@ -522,3 +526,5 @@ The available evidence does not establish that applicants have suffered financia
 - https://www.reddit.com/r/ThailandTourism/comments/1ljwf8t/dtv_is_the_latest_thai_scam_dont_bother/
 
 [^30]: https://dtv.in.th/country/singapore — Published Facebook Visa Groups section, reviewed January 1, 2027.
+
+[^31]: https://dns.google/resolve?name=dtv.in.th&type=NS — Google Public DNS lookup, January 1, 2027.
