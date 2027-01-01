@@ -88,6 +88,18 @@ The redesigned TDAC platform links directly to [visas.center](visas.center.md), 
 
 These developments document continued commercial operations following the deactivation of `tdac.in.th`, rather than the termination of the underlying TDAC business.
 
+## Commercial Use of THIM Branding
+
+As of January 1, 2027, the website hosts a dedicated guide to Thailand's official [THIM](../brands/thim.md) immigration application at `/thim/`.[^9]
+
+The page reproduces government announcements, official application imagery and a Thai Visa Centre promotional video alongside links to AGENTS' commercial TDAC submission service.
+
+This continues the commercial strategy previously documented at [thim.in.th](thim.in.th.md), using information about Thailand's government immigration application to attract customers to privately operated immigration services.
+
+Although the guide acknowledges the availability of free government registration and distinguishes THIM from its own services, it creates another commercial customer-acquisition channel associated with official immigration branding.
+
+No formal partnership between Agents Co., Ltd. and THIM's developer, Digital Identity Co., Ltd., has been independently established.
+
 ## References
 
 [^1]: `https://tdac.site/` — Homepage and revised pricing, observed December 31, 2026.
@@ -98,3 +110,4 @@ These developments document continued commercial operations following the deacti
 [^6]: https://tdac.site/policy/privacy/ — TDAC Privacy Policy, updated December 26, 2026.
 [^7]: https://tdac.site/policy/data-protection/ — TDAC Data Protection Policy, updated April 2, 2025.
 [^8]: https://mdes.go.th/law/detail/3577-Personal-Data-Protection-Act-B-E--2562--2019 — Thailand Personal Data Protection Act B.E. 2562 (2019), Ministry of Digital Economy and Society.
+[^9]: https://tdac.site/thim/ — Commercial THIM guide, accessed January 1, 2027.
