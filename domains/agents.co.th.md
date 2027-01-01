@@ -2,7 +2,7 @@
 
 `agents.co.th` presents itself as the corporate website of [Agents Co., Ltd.](../companies/agents-co-ltd.md), a Thai company offering tourism technology and travel-assistance services.[^1]
 
-The website promotes Thailand Digital Arrival Card (TDAC) submissions, eSIM distribution, and immigration reporting services. It links to [tdac.agents.co.th](tdac.agents.co.th.md) for TDAC applications and [90day.in.th](90day.in.th.md) for 90-day reporting services.[^1][^2]
+Before its January 2027 repositioning, the website promoted Thailand Digital Arrival Card (TDAC) submissions, eSIM distribution, and immigration reporting services. It linked to [tdac.agents.co.th](tdac.agents.co.th.md) for TDAC applications and [90day.in.th](90day.in.th.md) for 90-day reporting services.[^1][^2]
 
 In a [May 2025 ASEAN NOW discussion](../threads/2025-05-01-asean-now-fake-tdac-emerges.md), [Thai Visa Centre](../brands/thai-visa-centre.md) publicly identified both tdac.agents.co.th and [tdac.in.th](tdac.in.th.md) as websites operated by Agents Co., Ltd.[^3]
 
@@ -18,6 +18,39 @@ A THNIC WHOIS record captured December 5, 2026 identifies AGENTS CO., LTD. as th
 - Nameservers: `heather.ns.cloudflare.com` and `justin.ns.cloudflare.com`
 
 The registration record independently corroborates the company's identification as the operator of its corporate website.
+
+## January 2027 Corporate Website Repositioning
+
+By January 1, 2027, Agents Co., Ltd. had substantially redesigned its corporate website, replacing its previous emphasis on commercial immigration, travel and telecommunications services with business software, artificial intelligence and operational automation.[^14]
+
+The redesigned website advertises:
+
+- AI-assisted document verification.
+- Automated customer communications.
+- Business record reconciliation.
+- Group document processing.
+- Integration with existing business software.
+
+The company describes its historical tourism operations as the foundation of its automation expertise.
+
+Several previously prominent commercial activities are now presented in generalized or historical terms. Its wholesale distribution system, previously associated with its [eSIM platform](esim.agents.co.th.md), is described as a past partner program.
+
+The redesigned homepage no longer prominently identifies its individual immigration platforms or displays its previously advertised travel-business licence. However, the company continues to display the same corporate registration number, 0115562031107.[^14]
+
+### Timing and Continued Commercial Operations
+
+The website repositioning was observed shortly after several developments affecting websites associated with Agents Co., Ltd. and Thai Visa Centre:
+
+- December 22, 2026: An inactive THNIC nameserver was recorded for [90day.in.th](90day.in.th.md).
+- December 25, 2026: The registration record for [tdac.in.th](tdac.in.th.md) was modified to list an inactive THNIC nameserver.
+- December 2026: Thai Visa Centre announced its migration toward [Visas.Center](visas.center.md).
+- December 31, 2026: The commercial TDAC platform was consolidated under [tdac.site](tdac.site.md).
+
+Despite the changes to its corporate homepage, tdac.site continued identifying AGENTS CO., LTD. as its operator on January 1, 2027.[^15]
+
+The evidence therefore establishes a change in corporate presentation, rather than the confirmed termination of the company's commercial immigration activities.
+
+Whether this repositioning was related to the preceding regulatory complaints and domain interventions remains unconfirmed.
 
 ## Formal THNIC Domain Abuse Complaint (November 2026)
 
@@ -410,3 +443,7 @@ The available evidence does not establish that particular travelers have suffere
 [^12]: https://mdes.go.th/law/detail/3577-Personal-Data-Protection-Act-B-E--2562--2019 — Ministry of Digital Economy and Society, English translation of Thailand's Personal Data Protection Act, particularly Sections 25 and 32, pages 10 and 14.
 
 [^13]: https://www.whois.com/whois/agents.co.th — THNIC WHOIS record captured December 5, 2026.
+
+[^14]: https://agents.co.th/ — Redesigned corporate homepage, observed January 1, 2027.
+
+[^15]: https://tdac.site/ — Commercial TDAC service identifying AGENTS CO., LTD., observed January 1, 2027.
