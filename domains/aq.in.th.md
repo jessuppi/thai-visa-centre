@@ -560,6 +560,10 @@ SafetyWing’s current ambassador-program materials describe ambassadors as affi
 
 The link was posted by `wml22`, not Thai Visa Centre. Thai Visa Centre’s forum account later replied in the same discussion with insurance guidance, but the available record does not establish that Thai Visa Centre, AGENTS CO., LTD., AQ.in.th, or ASEANNOW received compensation or was affiliated with the referral link.
 
+## January 2027 DNS Deactivation
+
+As of January 1, 2027, `aq.in.th` returns NXDOMAIN. Thai Visa Centre previously acknowledged operating this domain commercially during the COVID-19 pandemic.[^27]
+
 ## References
 
 [^25]: `https://aseannow.com/topic/1225576-has-anyone-used-asqinth-to-book-a-sandbox-hotel-package-and-can-anyone-confirm-the-page-info-is-correct-about-eligibility-requirements-that-some-of-the-low-prices-arent-a-scam/` — Forum discussion and SafetyWing link posted July 27, 2021.
@@ -611,3 +615,5 @@ The link was posted by `wml22`, not Thai Visa Centre. Thai Visa Centre’s forum
 [^23]: https://aseannow.com/topic/1249642-visa-application-requires-covid-insurance-asq-hotel/ — ThaiVisaCentre, February 10, 2022.
 
 [^24]: https://aseannow.com/topic/1250209-thailandpass-requires-insurance-that-covers-quarantine-of-close-contacts/page/3/ — ThaiVisaCentre, February 14, 2022.
+
+[^27]: https://dns.google/resolve?name=aq.in.th&type=NS — Google Public DNS lookup, January 1, 2027.
