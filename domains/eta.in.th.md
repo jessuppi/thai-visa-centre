@@ -187,6 +187,10 @@ The operator should distinguish established tax legislation from speculation con
 
 The available evidence does not establish that Thai immigration registration systems are incapable of supporting future tax enforcement, or that any traveler has incurred additional tax liabilities because of AGENTS' published guidance.
 
+## January 2027 DNS Deactivation
+
+As of January 1, 2027, `eta.in.th` no longer resolves in public DNS. The domain had previously been the subject of multiple abuse complaints submitted to THNIC. Whether the DNS change resulted directly from those complaints remains unconfirmed.[^25]
+
 ## References
 
 [^1]: Email to THNIC, February 27, 2025, subject *eta.in.th and dtv.in.th and asq.in.th abuse* (private correspondence).
@@ -223,3 +227,5 @@ The available evidence does not establish that Thai immigration registration sys
 [^23]: https://tvc.co.th/law/documents/fin-rd-revenue-code-s38-64 — Thai Visa Centre legal archive, government source captured November 22, 2026.
 
 [^24]: https://mfa.go.th/en/content/presscon300524-2 — Ministry of Foreign Affairs, May 30, 2024, announcement concerning proposed visa and travel facilitation measures.
+
+[^25]: https://dns.google/resolve?name=eta.in.th&type=NS — Google Public DNS lookup, January 1, 2027.
