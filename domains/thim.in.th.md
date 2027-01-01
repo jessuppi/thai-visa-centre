@@ -238,6 +238,18 @@ The website should prominently identify the official THIM Privacy Notice and dis
 
 The available evidence does not establish that AGENTS receives THIM biometric records, participates in government risk scoring or has access to the application's location information.
 
+## January 2027 DNS Deactivation and Continued Commercial Operations
+
+As of January 1, 2027, public DNS queries for `thim.in.th` return an NXDOMAIN response.[^21]
+
+The domain's historical registration records previously identified AGENTS CO., LTD. as its registrant and Cloudflare as its DNS provider.[^1]
+
+Despite the domain becoming inaccessible, substantially similar commercial THIM guidance remains available at [tdac.site](tdac.site.md), where it continues to promote AGENTS' privately operated TDAC submission services.[^22]
+
+This development follows the December 25, 2026 deactivation of [tdac.in.th](tdac.in.th.md), another domain registered by AGENTS CO., LTD.
+
+The precise date and reason for the removal of `thim.in.th` from public DNS have not yet been independently established.
+
 ## References
 
 [^1]: https://www.whoxy.com/thim.in.th
@@ -273,3 +285,7 @@ The available evidence does not establish that AGENTS receives THIM biometric re
 [^19]: https://support.google.com/android/answer/9457058 — Google's official Android application installation and security guidance.
 
 [^20]: https://thim.immigration.go.th/privacy-notice — Immigration Bureau, THIM Privacy Notice, version 3.0, October 9, 2026, particularly Sections III, IV, XII and XIV.
+
+[^21]: https://dns.google/resolve?name=thim.in.th&type=NS — Google Public DNS lookup, January 1, 2027.
+
+[^22]: https://tdac.site/thim/ — Commercial THIM guide, accessed January 1, 2027.
