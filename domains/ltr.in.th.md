@@ -544,6 +544,10 @@ AGENTS should incorporate these restrictions into its published application inst
 
 The available evidence does not establish that particular customers have missed appointments or lost their qualification endorsements because of these omissions.
 
+## January 2027 DNS Deactivation
+
+As of January 1, 2027, public DNS queries for `ltr.in.th` return NXDOMAIN, alongside several other immigration-related domains associated with Agents Co., Ltd. and Thai Visa Centre. The reason for its removal from public DNS remains unconfirmed.[^33]
+
 ## References
 
 [^1]: `https://ltr.in.th/`
@@ -598,3 +602,5 @@ The available evidence does not establish that particular customers have missed 
 [^31]: https://ltr.boi.go.th/page/required-documents.html — BOI's official directory of current LTR application documents.
 
 [^32]: https://ltr.boi.go.th/page/visa-issuance-info.html — Board of Investment, official visa issuance instructions, Section 4, Work Permit Application and Issuance.
+
+[^33]: https://dns.google/resolve?name=ltr.in.th&type=NS — Google Public DNS lookup, January 1, 2027.
