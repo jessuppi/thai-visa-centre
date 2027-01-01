@@ -10,7 +10,7 @@ On November 12, 2026, Nickles submitted four additional formal complaints reques
 
 The THNIC Foundation formally designated two separate commercial entities on April 1, 2008:
 
-- Thai Name Server as the registry operator.
+- [Thai Name Server Co., Ltd.](thai-name-server-co-ltd.md) as the registry operator.
 - T.H.NIC Co., Ltd. as the registrar.[^1]
 
 The Foundation's Domain Name Registration Policy, revised in March 2024 and effective July 1, 2024, distinguishes the registrar's administrative and enforcement responsibilities from the registry operator's technical responsibilities.[^2]
