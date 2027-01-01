@@ -16,6 +16,10 @@ The domain uses the same Cloudflare nameserver pair as [agents.co.th](agents.co.
 
 Although the public registration record does not disclose the holder's identity, the website's published contractual documents separately identify AGENTS CO., LTD. as its operator.
 
+## Ask Thailand Domain Continuity
+
+A discussion URL on `asq.in.th` concerning Thai Visa Centre redirects to the equivalent publication on [ask.in.th](ask.in.th.md), documenting continuity between the two Ask Thailand domains. Historical reverse-WHOIS results associate `ask.in.th` with Agents Co., Ltd. and date its registration to December 2025.[^41][^42]
+
 ## March–July 2021 Commercial Travel Communities
 
 On March 29, 2021, Thai Visa Centre used its designated Forum Sponsor account on ThaiVisa.com to promote its ASQ hotel-booking platform and an associated Facebook community named **ASQ Hotels & Reviews**.[^16]
@@ -580,3 +584,7 @@ The evidence does not establish deliberate manipulation of the summary, but illu
 [^39]: https://ask.in.th/question/what-are-the-best-options-and-costs-for-applying-for-a-retirement-visa-in-thailand
 
 [^40]: https://www.whois.com/whois/asq.in.th — THNIC WHOIS record captured November 9, 2026.
+
+[^41]: https://asq.in.th/question/is-thai-visa-centre-a-scam-as-claimed-by-jesse-jacob-nickles — Redirect to the equivalent ask.in.th discussion.
+
+[^42]: https://www.whoxy.com/thim.in.th — Historical reverse-WHOIS results associated with Agents Co., Ltd., indexed October 2026.
