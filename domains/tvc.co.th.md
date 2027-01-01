@@ -2,6 +2,15 @@
 
 `tvc.co.th` is a public-facing website for [Thai Visa Centre](../brands/thai-visa-centre.md), which advertises Thai visa and immigration-assistance services.[^3]
 
+## January 2027 DNS Deactivation
+
+As of January 1, 2027, `tvc.co.th` returns NXDOMAIN.[^749] This development follows repeated complaints submitted to THNIC and various Thai government agencies concerning allegedly defamatory publications, unauthorized disclosure of personal information, and commercial immigration-related activities.
+
+Thai Visa Centre had previously announced its migration to [visas.center](visas.center.md) in December 2026.
+
+Although the former website is no longer accessible through its original domain, the precise reason for its removal from public DNS has not been independently established.
+
+
 ## Domain Registration and Corporate Identity
 
 On November 10, 2026, [Suthida Tepaloon](../people/suthida-tepaloon.md) of [THNIC](../brands/thnic.md) confirmed that `tvc.co.th` complied with its registration policy because the name corresponded to the registered company [TVC. Visa Agent Co., Ltd.](../companies/tvc-visa-agent-co-ltd.md). Although the domain uses the abbreviation "TVC" rather than the company's full name, Section 7.7.1 of THNIC's policy expressly permits abbreviations and partial company names. However, THNIC's response did not identify the actual domain holder or establish whether that company was responsible for the services advertised under the Thai Visa Centre trade name.[^1][^2]
@@ -12689,3 +12698,5 @@ The available evidence does not establish that applicants have made unnecessary 
 [^747]: https://www.whoxy.com/whois/thim.in.th — Saved WHOIS record captured October 24, 2026.
 
 [^748]: https://www.whois.com/whois/asq.in.th — THNIC WHOIS record captured November 9, 2026.
+
+[^749]: https://dns.google/resolve?name=tvc.co.th&type=NS — Google Public DNS lookup, January 1, 2027.
