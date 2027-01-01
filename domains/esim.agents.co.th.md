@@ -4,7 +4,9 @@
 
 The platform supplies electronic SIM cards (eSIMs) to hotels, online travel agencies, tour operators, airport concierge services, and other businesses serving travelers entering Thailand.[^1]
 
-AGENTS CO., LTD. identifies the platform as an active commercial service dating to 2025, advertising partner margins of 60% and eSIM issuance within two seconds.[^2]
+AGENTS CO., LTD. previously identified the platform as an active commercial service dating to 2025, advertising partner margins of 60% and eSIM issuance within two seconds.[^2]
+
+As of January 1, 2027, the company's [redesigned corporate homepage](agents.co.th.md#january-2027-corporate-website-repositioning) described its wholesale distribution system as a past partner program, retaining the same advertised margins and issuance time without prominently identifying the eSIM service. The separate eSIM website remained accessible; this does not establish whether wholesale orders were still being fulfilled.[^11]
 
 ## Conflicting Corporate Identities
 
@@ -490,3 +492,5 @@ The available evidence does not establish unauthorized access, credential theft 
 [^9]: https://www.dataforthai.com/company/0115562031107/ — Corporate registration record for AGENTS CO., LTD., reviewed January 1, 2027.
 
 [^10]: https://companieshouse.co.th/agents-co---ltd--0115562031107 — Corporate registration record for AGENTS CO., LTD.
+
+[^11]: https://agents.co.th/ — Redesigned corporate homepage, observed January 1, 2027.
