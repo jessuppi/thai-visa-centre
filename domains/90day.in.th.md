@@ -20,6 +20,16 @@ Nickles also requested that THNIC register the matter as a separate complaint fr
 
 The complaint extended the registrar's examination beyond `tvc.co.th` to a separately registered domain allegedly distributing the same disputed criminal narrative. It raised the question of whether THNIC would independently assess potentially abusive domain use across multiple websites associated with the same business network.[^4]
 
+## December 2026 Inactive Nameserver Record
+
+Historical THNIC WHOIS records reproduced by Whoxy identify [Agents Co., Ltd.](../companies/agents-co-ltd.md) as the registered holder of `90day.in.th`, originally registered on October 14, 2025.[^32]
+
+An October 2, 2026 WHOIS record lists the Cloudflare nameservers `JAIME.NS.CLOUDFLARE.COM` and `WALK.NS.CLOUDFLARE.COM`. A subsequent record captured December 22, 2026 lists `NS-INACTIVE.THNIC.CO.TH` instead, while recording an active registration with an expiration date of October 14, 2027.[^32][^33]
+
+**The inactive nameserver was recorded following the November 12 abuse complaint and three days before a comparable registry modification affecting [tdac.in.th](tdac.in.th.md).**
+
+The timing and similarities warrant examination of whether these developments resulted from related enforcement decisions. The current DNS resolution of `90day.in.th`, the precise reasons for the nameserver changes and the parties authorizing them remain independently unconfirmed.
+
 ## Non-Expiring Reporting Credits and Restrictive Refund Terms
 
 [Agents Co., Ltd.](../companies/agents-co-ltd.md), the operator of `90day.in.th`, markets prepaid immigration-reporting credits that **never expire** and can be transferred between customers. Its published pricing charges **500 baht per individual report**, reduced to **375 baht per report** when purchasing packages of four or more. The service handles Thailand's routine 90-day immigration reporting through in-person submissions and tracked delivery of the resulting documents.[^5][^6]
@@ -603,3 +613,7 @@ The announcement does not explain the additional authorization or document-verif
 [^30]: https://aseannow.com/topic/1377910-thai-visa-centre-bangna-grace/ — November 6, 2025.
 
 [^31]: https://aseannow.com/topic/1255500-agent-for-residence-certificate-bangkok/ — April 2, 2022.
+
+[^32]: https://www.whoxy.com/90day.in.th — Historical THNIC WHOIS record captured October 2, 2026, indexed by Whoxy.
+
+[^33]: https://www.whoxy.com/whois/90day.in.th — Saved WHOIS record captured December 22, 2026, reviewed January 1, 2027.
