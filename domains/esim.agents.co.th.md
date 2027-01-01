@@ -34,6 +34,18 @@ No separate registration number for eSIM Agents Co., Ltd. is provided in the rev
 
 The discrepancy leaves uncertainty about which legal entity contracts with wholesale customers, receives payments, controls personal information, and assumes responsibility for telecommunications services.
 
+### Unverified Separate Corporate Registration
+
+As of January 1, 2027, publicly indexed corporate records identify registration number 0115562031107 with AGENTS CO., LTD. (บริษัท เอเจนท์ จำกัด).[^9][^10]
+
+Searches for eSIM Agents Co., Ltd. and plausible Thai-language equivalents did not identify a corresponding independent corporate registration in the publicly indexed sources reviewed. The official Department of Business Development registry could not be accessed to complete an authoritative name search.
+
+Nevertheless, the wholesale platform's Privacy Policy expressly represents eSIM Agents Co., Ltd. as a registered Thai company responsible for processing customers' personal information.[^4]
+
+The discrepancy raises questions about whether eSIM Agents Co., Ltd. is a separately incorporated business, an incorrectly identified contracting entity, or an unregistered commercial name used by AGENTS CO., LTD.
+
+An authoritative determination from Thailand's Department of Business Development remains necessary. The absence of a matching indexed record does not establish that the company is unregistered.
+
 ## Customer Funds and Restrictive Refund Conditions
 
 The platform operates through prepaid wholesale account balances.
@@ -474,3 +486,7 @@ The available evidence does not establish unauthorized access, credential theft 
 [^7]: `https://esim.agents.co.th/for-hotels` — Hotel-specific promotional page claiming more than 500 participating hotels.
 
 [^8]: `https://esim.agents.co.th/for-otas` — Travel-agency promotional page describing white-label distribution and customer email processing.
+
+[^9]: https://www.dataforthai.com/company/0115562031107/ — Corporate registration record for AGENTS CO., LTD., reviewed January 1, 2027.
+
+[^10]: https://companieshouse.co.th/agents-co---ltd--0115562031107 — Corporate registration record for AGENTS CO., LTD.
