@@ -18,6 +18,16 @@ The latter company has been identified by [THNIC](../brands/thnic.md) in connect
 
 Although the similar company names warrant examination, **the available records do not establish whether TVC CO., LTD. shared ownership or management with these businesses**. Historical shareholder and director filings would be needed to establish any corporate relationship.
 
+## Subsequent Commercial Restructuring
+
+TVC Co., Ltd. was dissolved and its liquidation completed several months before Thai Visa Centre announced its transition to [Visas.Center](../brands/visas-center.md) in December 2026.
+
+The subsequent emergence of [Soonago](../brands/soonago.md) and the repositioning of [Agents Co., Ltd.](agents-co-ltd.md) toward business software and AI automation provide additional context for examining the commercial network's historical technology-related activities.
+
+However, no evidence has been identified establishing that TVC Co., Ltd. participated in the development of these replacement platforms or transferred intellectual property, software infrastructure, or customer information to the businesses concerned.
+
+Its relationship to the other TVC-associated entities remains unverified.
+
 ## References
 
 [^1]: https://www.dataforthai.com/company/0105568195331/
