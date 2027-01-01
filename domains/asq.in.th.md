@@ -507,6 +507,10 @@ Other published discussions do acknowledge community recommendations to apply in
 
 The evidence does not establish deliberate manipulation of the summary, but illustrates the potential commercial consequences of incomplete summaries published by a visa agency's affiliated website.
 
+## January 2027 DNS Deactivation
+
+As of January 1, 2027, `asq.in.th` and its successor discussion domain, `ask.in.th`, both return NXDOMAIN. Both domains had been associated with the Ask Thailand platform.[^43][^44]
+
 ## References
 
 - `https://asq.in.th/policy/terms-and-conditions`
@@ -588,3 +592,7 @@ The evidence does not establish deliberate manipulation of the summary, but illu
 [^41]: https://asq.in.th/question/is-thai-visa-centre-a-scam-as-claimed-by-jesse-jacob-nickles — Redirect to the equivalent ask.in.th discussion.
 
 [^42]: https://www.whoxy.com/thim.in.th — Historical reverse-WHOIS results associated with Agents Co., Ltd., indexed October 2026.
+
+[^43]: https://dns.google/resolve?name=asq.in.th&type=NS — Google Public DNS lookup, January 1, 2027.
+
+[^44]: https://dns.google/resolve?name=ask.in.th&type=NS — Google Public DNS lookup, January 1, 2027.
