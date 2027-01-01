@@ -20,6 +20,15 @@ Thailand's Ministry of Foreign Affairs provides a separate official electronic v
 
 Nevertheless, the arrangement warrants scrutiny of **operator transparency, referral relationships, customer-data handling, and the independence of immigration advice presented alongside commercial advertising**.
 
+## Promotion of Affiliated Facebook Communities
+
+The Singapore DTV guide on `dtv.in.th` promotes two Facebook groups alongside its commercial immigration assistance offerings:[^30]
+
+- [Thailand Visa Advice and more](../brands/thailand-visa-advice-and-more.md), described on the website under the alternative promotional name Thai Visa Advice and Everything Else, for broader expatriate discussions.
+- [Thai Visa Advice](../brands/thai-visa-advice.md), for specialized immigration questions.
+
+The links to the distinct Facebook group URLs document the agency's cross-promotion of both communities through its immigration-information website.
+
 ## Conflicting Service Disclaimers, Refund Terms, and Customer Data Protections
 
 Although `dtv.in.th` prominently describes itself as an unofficial immigration-information website offering a visa qualification test, its published legal policies establish contractual provisions governing paid visa applications, financial transactions, personal information, and limitations of liability.
@@ -511,3 +520,5 @@ The available evidence does not establish that applicants have suffered financia
 
 - https://www.instagram.com/p/DUHSoP8ASE2/
 - https://www.reddit.com/r/ThailandTourism/comments/1ljwf8t/dtv_is_the_latest_thai_scam_dont_bother/
+
+[^30]: https://dtv.in.th/country/singapore — Published Facebook Visa Groups section, reviewed January 1, 2027.
